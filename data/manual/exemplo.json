@@ -1,0 +1,16 @@
+{
+  "_comentario": "Modelo de arquivo manual. Cadastre uma fonte do tipo 'manual' em shared/catalog-config.ts apontando para o seu arquivo, preencha com produtos reais e rode: npm run sync -- --offline && npm run images. Preços em reais (use null para 'a combinar'). Categorias válidas: conjuntos, sutias, calcinhas, bodies, camisolas, baby-dolls, pijamas, robes, fitness-praia, masculino, acessorios, outros.",
+  "products": [
+    {
+      "name": "NOME DO PRODUTO",
+      "sku": "REF-0000",
+      "category": "conjuntos",
+      "description": "Opcional — só se a marca fornecer.",
+      "tags": ["Lançamento"],
+      "images": ["https://exemplo.com/foto-geral.jpg"],
+      "colors": [
+        { "name": "Preto", "hex": "#000000", "sku": "REF-0000 PRETO", "price": 89.9, "sizes": ["P", "M", "G", "GG"], "images": ["https://exemplo.com/foto-preto.jpg"] }
+      ]
+    }
+  ]
+}

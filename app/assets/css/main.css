@@ -1,0 +1,180 @@
+:root {
+  /* Cores da marca (panfleto ludi.lingerie) */
+  --wine-900: #4a0f24;
+  --wine-800: #5e1530;
+  --wine: #7a1d3c;
+  --rose: #b03c62; /* rosé para textos (contraste AA) */
+  --rose-600: #b8436a; /* botões rosé com texto branco (AA) */
+  --rose-500: #d45c80; /* rosé do panfleto — detalhes decorativos */
+  --rose-200: #f3c9d6;
+  --rose-100: #f9e1e8;
+  --blush: #fcf1f4;
+  --cream: #fffbfa;
+  --white: #ffffff;
+  --ink: #2b1a22;
+  --ink-soft: #57434c;
+  --muted: #765f69;
+  --line: #ecdbe1;
+  --line-strong: #dcc3cc;
+  --whatsapp: #15803d;
+  --whatsapp-dark: #116632;
+  --danger: #b4233f;
+
+  --font-sans: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgb(74 15 36 / 6%), 0 2px 8px rgb(74 15 36 / 5%);
+  --shadow: 0 6px 24px rgb(74 15 36 / 10%);
+  --shadow-lg: 0 18px 60px rgb(74 15 36 / 22%);
+
+  --header-h: 64px;
+  --container: 1200px;
+  --gutter: 16px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 28px; --header-h: 72px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.15; }
+p { margin: 0; }
+ul { margin: 0; padding: 0; list-style: none; }
+
+:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection { background: var(--rose-200); color: var(--wine-900); }
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+
+.skip-link {
+  position: absolute; left: 12px; top: -48px; z-index: 100;
+  background: var(--wine); color: #fff; padding: 10px 16px; border-radius: var(--radius-sm);
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 12px; }
+
+/* Títulos editoriais */
+.eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+.display {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.display em { font-style: italic; color: var(--rose); }
+
+.section { padding-block: 56px; }
+@media (min-width: 768px) { .section { padding-block: 88px; } }
+
+.section-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+.section-head h2 { font-size: clamp(30px, 5vw, 44px); }
+.section-head .link { font-size: 14px; font-weight: 500; color: var(--wine); white-space: nowrap; border-bottom: 1px solid currentColor; }
+
+/* Botões */
+.btn {
+  --btn-bg: var(--wine);
+  --btn-fg: #fff;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 46px; padding: 0 22px;
+  border: 1px solid transparent; border-radius: var(--radius-pill);
+  background: var(--btn-bg); color: var(--btn-fg);
+  font-weight: 500; font-size: 14.5px; letter-spacing: 0.01em;
+  transition: background 0.2s, transform 0.15s var(--ease), box-shadow 0.2s, color 0.2s;
+  -webkit-tap-highlight-color: transparent;
+  white-space: nowrap;
+}
+.btn:hover { --btn-bg: var(--wine-800); }
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn-rose { --btn-bg: var(--rose-600); }
+.btn-rose:hover { --btn-bg: var(--rose); }
+.btn-light { --btn-bg: #fff; --btn-fg: var(--wine); }
+.btn-light:hover { --btn-bg: var(--blush); }
+.btn-outline { --btn-bg: transparent; --btn-fg: var(--wine); border-color: var(--line-strong); }
+.btn-outline:hover { --btn-bg: var(--blush); }
+.btn-ghost-light { --btn-bg: transparent; --btn-fg: #fff; border-color: rgb(255 255 255 / 45%); }
+.btn-ghost-light:hover { --btn-bg: rgb(255 255 255 / 10%); }
+.btn-whatsapp { --btn-bg: var(--whatsapp); }
+.btn-whatsapp:hover { --btn-bg: var(--whatsapp-dark); }
+.btn-block { width: 100%; }
+.btn-lg { min-height: 52px; font-size: 15.5px; }
+
+/* Campos */
+.field { display: grid; gap: 6px; }
+.field label { font-size: 13px; font-weight: 500; color: var(--ink-soft); }
+.input {
+  width: 100%; min-height: 46px; padding: 10px 14px;
+  border: 1px solid var(--line-strong); border-radius: var(--radius-sm);
+  background: #fff; font-size: 16px; /* 16px evita zoom no iOS */
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 3px rgb(201 79 118 / 16%); }
+.input[aria-invalid='true'] { border-color: var(--danger); }
+textarea.input { min-height: 76px; resize: vertical; }
+.field-error { font-size: 12.5px; color: var(--danger); }
+
+/* Grade de produtos */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 12px;
+}
+@media (min-width: 720px) { .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 20px; } }
+@media (min-width: 1080px) { .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

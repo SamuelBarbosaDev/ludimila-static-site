@@ -1,0 +1,8 @@
+/* Fontes auto-hospedadas (subconjunto latin), sem requisições a terceiros.
+   Poppins: a mesma família do material da marca. Cormorant: títulos editoriais. */
+@import '@fontsource/poppins/latin-300.css';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+@import '@fontsource/cormorant-garamond/latin-500.css';
+@import '@fontsource/cormorant-garamond/latin-500-italic.css';

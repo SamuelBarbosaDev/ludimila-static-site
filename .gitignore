@@ -1,0 +1,15 @@
+node_modules
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+logs
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+# Imagens geradas por `npm run images` (recriadas no CI, com cache)
+public/img/

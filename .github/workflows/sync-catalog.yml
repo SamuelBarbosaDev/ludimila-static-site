@@ -1,0 +1,59 @@
+name: Atualizar catálogo
+
+# Busca preços, cores e tamanhos atualizados nos catálogos de origem.
+# Se algo mudou, grava data/*.json no repositório e publica o site.
+on:
+  schedule:
+    - cron: '0 9 * * *' # todo dia às 06:00 (horário de Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Sincronizar catálogos
+        run: npm run sync
+        env:
+          # Opcional: secret com o celular da revendedora na Nu Auge (senão usa o de shared/catalog-config.ts).
+          NUAUGE_CELULAR: ${{ secrets.NUAUGE_CELULAR }}
+
+      - name: Gravar alterações
+        id: commit
+        run: |
+          # generatedAt muda sempre; só conta como alteração se os produtos mudaram.
+          if git diff --quiet -I'"generatedAt"' -- data/; then
+            echo "Catálogo sem alterações."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "chore(catalogo): atualização automática dos produtos"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
