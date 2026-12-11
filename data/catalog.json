@@ -1,6 +1,1451 @@
 {
- "generatedAt": "2026-12-09T23:52:55.815Z",
+ "generatedAt": "2026-12-11T02:15:52.950Z",
  "products": [
+  {
+   "id": "heisig-1042-7d9202",
+   "slug": "sout-int-rendado-det-lateral-em-argola-1042",
+   "name": "SOUT INT RENDADO DET LATERAL EM ARGOLA CAL RENDADA DET EM TULE - 739",
+   "sku": "1042",
+   "category": "conjuntos",
+   "tags": [
+    "Lançamento"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 9099,
+   "colors": [
+    {
+     "id": "pink",
+     "name": "Pink",
+     "swatch": {
+      "type": "image",
+      "image": "dc7e090a2d8999af"
+     },
+     "sku": "1042",
+     "price": 9099,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "dc7e090a2d8999af",
+      "4521f5d603343d54"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "c567d2b24c9c22ac"
+     },
+     "sku": "1042",
+     "price": 9099,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "c567d2b24c9c22ac"
+     ]
+    }
+   ],
+   "images": [
+    "dc7e090a2d8999af"
+   ],
+   "order": 0
+  },
+  {
+   "id": "heisig-797-te-queiro-408a80",
+   "slug": "espartilho-em-tule-detalhe-em-renda-797-te-queiro",
+   "name": "ESPARTILHO EM TULE DETALHE EM RENDA",
+   "sku": "797 TE QUEIRO",
+   "category": "bodies",
+   "tags": [
+    "Sensual"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 16694,
+   "colors": [
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "5c8556fb7b102abc"
+     },
+     "sku": "797 TE QUEIRO",
+     "price": 16694,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "5c8556fb7b102abc"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 1
+  },
+  {
+   "id": "heisig-460-c1c86b",
+   "slug": "conjunto-com-base-reforcada-e-com-calcinha-460",
+   "name": "CONJUNTO COM BASE REFORÇADA E COM CALCINHA FIO RENDADA.",
+   "sku": "460",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8491,
+   "colors": [
+    {
+     "id": "racy",
+     "name": "Racy",
+     "swatch": {
+      "type": "image",
+      "image": "b97679fd8b14fc37"
+     },
+     "sku": "460 RACY",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "b97679fd8b14fc37"
+     ]
+    },
+    {
+     "id": "cafe",
+     "name": "Cafe",
+     "swatch": {
+      "type": "image",
+      "image": "c393acad9c7f17a7"
+     },
+     "sku": "460 CAFÉ",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "c393acad9c7f17a7",
+      "ca623a7058e3f756"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "1afd0aa0bc34759c"
+     },
+     "sku": "460 PRETO",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "1afd0aa0bc34759c",
+      "1af3a2ad45174be7",
+      "11b37eb615aa466a"
+     ]
+    },
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "460 BRANCO",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "e7a217e40412cc8d",
+      "e517a93b6c2da947",
+      "43ab800f61919a5d"
+     ]
+    },
+    {
+     "id": "odalisca",
+     "name": "Odalisca",
+     "swatch": {
+      "type": "image",
+      "image": "3208f072557de1ae"
+     },
+     "sku": "460 ODALISCA",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "GG"
+     ],
+     "images": [
+      "3208f072557de1ae",
+      "f304c3328a0d1c24"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "fd99a6c7f1344a32"
+     },
+     "sku": "460 RUBI",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "fd99a6c7f1344a32",
+      "1d9232747e22069e",
+      "383fcf2e5b9c7716"
+     ]
+    },
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "f4ae69a690823699"
+     },
+     "sku": "460",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "f4ae69a690823699"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "bd8462a788aa6fc4"
+     },
+     "sku": "460",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "bd8462a788aa6fc4"
+     ]
+    },
+    {
+     "id": "nude",
+     "name": "Nude",
+     "swatch": {
+      "type": "image",
+      "image": "a07638214ff81a90"
+     },
+     "sku": "460",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "a07638214ff81a90",
+      "da7ea8a662dd19e4",
+      "412fd14b9ffcf1c0"
+     ]
+    },
+    {
+     "id": "chronos",
+     "name": "Chronos",
+     "swatch": {
+      "type": "image",
+      "image": "3259ecd929aac5d2"
+     },
+     "sku": "460",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "3259ecd929aac5d2"
+     ]
+    },
+    {
+     "id": "heranca",
+     "name": "Herança",
+     "swatch": {
+      "type": "image",
+      "image": "e5ccc22fce3f8b1f"
+     },
+     "sku": "460",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "e5ccc22fce3f8b1f"
+     ]
+    },
+    {
+     "id": "castanho",
+     "name": "Castanho",
+     "swatch": {
+      "type": "image",
+      "image": "8e12881c38c3a77f"
+     },
+     "sku": "460 CASTANHO",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "8e12881c38c3a77f"
+     ]
+    }
+   ],
+   "images": [
+    "a07638214ff81a90",
+    "41cf3b408b15f520",
+    "02f8d026bdc8466e"
+   ],
+   "order": 2
+  },
+  {
+   "id": "heisig-1065-33fcec",
+   "slug": "conj-alta-sustentacao-hotpaint-reforcado-cal-fio-1065",
+   "name": "CONJ ALTA SUSTENTACAO HOTPAINT REFORCADO CAL FIO DUPL PALA LARG",
+   "sku": "1065",
+   "category": "conjuntos",
+   "tags": [
+    "Lançamento"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 11833,
+   "colors": [
+    {
+     "id": "chocolate",
+     "name": "Chocolate",
+     "swatch": {
+      "type": "image",
+      "image": "f60b61068b4d616a"
+     },
+     "sku": "1065 CHOCOLATE",
+     "price": 11833,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "f60b61068b4d616a",
+      "e817bc5b7ed23d41"
+     ]
+    },
+    {
+     "id": "carmim",
+     "name": "Carmim",
+     "swatch": {
+      "type": "hex",
+      "value": "#712F26"
+     },
+     "sku": "1065 CARMIM",
+     "price": 11833,
+     "sizes": [
+      "M",
+      "GG"
+     ],
+     "images": [
+      "bee636da60ba6bdd",
+      "453ad5324592e1ac"
+     ]
+    },
+    {
+     "id": "submarine",
+     "name": "Submarine",
+     "swatch": {
+      "type": "image",
+      "image": "5c520b03f11275c9"
+     },
+     "sku": "1065 SUBMARINE",
+     "price": 11833,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "5c520b03f11275c9",
+      "c204913e3e44e1ee",
+      "8484447d44afcc40"
+     ]
+    },
+    {
+     "id": "mousse",
+     "name": "Mousse",
+     "swatch": {
+      "type": "image",
+      "image": "07d7f7bbab41592f"
+     },
+     "sku": "1065 MOUSSE",
+     "price": 11833,
+     "sizes": [
+      "M",
+      "GG"
+     ],
+     "images": [
+      "07d7f7bbab41592f",
+      "022ba2e869236ef3"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "02b06da4462fd9ef"
+     },
+     "sku": "1065 PRETO",
+     "price": 11833,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "02b06da4462fd9ef",
+      "7a0d5a5a561dafca"
+     ]
+    },
+    {
+     "id": "nude",
+     "name": "Nude",
+     "swatch": {
+      "type": "image",
+      "image": "3769a39dce968e0c"
+     },
+     "sku": "1065 NUDE",
+     "price": 11833,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "3769a39dce968e0c",
+      "25e9e9672cb3179f",
+      "d5973adbc0a18675",
+      "c52ace77cc848c2f",
+      "c2933e5ee0a7ccfc"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 4
+  },
+  {
+   "id": "heisig-773-d4fcb8",
+   "slug": "conjunto-recorte-bj-meio-renda-cal-fio-773",
+   "name": "CONJUNTO RECORTE BJ MEIO RENDA CAL FIO RENDADO RECORTE TRIANGULAR ATRAS",
+   "sku": "773",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 9706,
+   "colors": [
+    {
+     "id": "cafe",
+     "name": "Cafe",
+     "swatch": {
+      "type": "image",
+      "image": "141023a619084b2c"
+     },
+     "sku": "773 CAFÉ",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "141023a619084b2c"
+     ]
+    },
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "773 BRANCO",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "ad7eab1d0c898f0e",
+      "c2b3d2d26f2f4a4c",
+      "f74c5916480bd39c"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "163e9f01c3324461"
+     },
+     "sku": "773 ROSEWOOD",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "GG"
+     ],
+     "images": [
+      "163e9f01c3324461",
+      "e139d8fde20fc1ce"
+     ]
+    },
+    {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "98dd83b41d959633"
+     },
+     "sku": "773",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "98dd83b41d959633",
+      "cdc614f8f202b82a"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "97b1d6de5042cb20"
+     },
+     "sku": "773",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "97b1d6de5042cb20",
+      "430d20d9cde1304c",
+      "2cfa5b7f90a855c0"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "a276a5c2f510bdf4"
+     },
+     "sku": "773 PRETO",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "a276a5c2f510bdf4",
+      "177143120bf23f3c"
+     ]
+    },
+    {
+     "id": "odalisca",
+     "name": "Odalisca",
+     "swatch": {
+      "type": "image",
+      "image": "487f99b6a9ace962"
+     },
+     "sku": "773 ODALISCA",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "487f99b6a9ace962",
+      "7b92697da567451e"
+     ]
+    }
+   ],
+   "images": [
+    "97b1d6de5042cb20"
+   ],
+   "order": 5
+  },
+  {
+   "id": "heisig-951-0dc7a9",
+   "slug": "sout-rend-rec-bj-bas-tec-cal-951",
+   "name": "SOUT REND REC BJ BAS TEC CAL FIO FRENT REND FRANZ LAT",
+   "sku": "951",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8339,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "a68fea046a90472c"
+     },
+     "sku": "951 SUN KISSES",
+     "price": 9858,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "a68fea046a90472c",
+      "7b6dc68b6c50cb29"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "43e9994ec8fb0ebc"
+     },
+     "sku": "951 PRETO",
+     "price": 8339,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "43e9994ec8fb0ebc",
+      "b6020ed64bad4d8d"
+     ]
+    },
+    {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "44910cdf6950a9e3"
+     },
+     "sku": "951 AZUL BEBE",
+     "price": 8339,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "44910cdf6950a9e3",
+      "54c4341b5c077231"
+     ]
+    },
+    {
+     "id": "odalisca",
+     "name": "Odalisca",
+     "swatch": {
+      "type": "image",
+      "image": "9cef79829bc82ad8"
+     },
+     "sku": "951 ODALISCA",
+     "price": 8339,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "9cef79829bc82ad8",
+      "3719fe4a64ccf1fa"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "1fc19f7d348f562f"
+     },
+     "sku": "951 ROSEWOOD",
+     "price": 8339,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "1fc19f7d348f562f",
+      "6033181a716507aa"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "2a8094b9a1945049"
+     },
+     "sku": "951",
+     "price": 8339,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "2a8094b9a1945049",
+      "b1eb471e25540b3e"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 6
+  },
+  {
+   "id": "heisig-981-3efa36",
+   "slug": "baby-doll-suede-alca-fina-981",
+   "name": "BABY DOLL SUEDE ALCA FINA",
+   "sku": "981",
+   "category": "pijamas",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8658,
+   "colors": [
+    {
+     "id": "preto-sunkisses",
+     "name": "Preto Sunkisses",
+     "swatch": {
+      "type": "image",
+      "image": "81d39cce4d8d5816"
+     },
+     "sku": "981 PRETO SUNKISSES",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "81d39cce4d8d5816"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "d506b1ab9f0dbf9a"
+     },
+     "sku": "981 ROSEWOOD",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "d506b1ab9f0dbf9a"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "84aa54fd2ff3139c"
+     },
+     "sku": "981 RUBI",
+     "price": 8658,
+     "sizes": [
+      "M",
+      "GG"
+     ],
+     "images": [
+      "95b9c72dc2be8bc4"
+     ]
+    },
+    {
+     "id": "mousse",
+     "name": "Mousse",
+     "swatch": {
+      "type": "image",
+      "image": "d257448dd7e1ecf8"
+     },
+     "sku": "981 MOUSSE",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "d257448dd7e1ecf8"
+     ]
+    },
+    {
+     "id": "preto-bico-hawai",
+     "name": "Preto Bico Hawai",
+     "swatch": {
+      "type": "image",
+      "image": "8f2fc74d0390a62e"
+     },
+     "sku": "981 PRETO BICO HAWAI",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "8f2fc74d0390a62e"
+     ]
+    },
+    {
+     "id": "suzi",
+     "name": "Suzi",
+     "swatch": {
+      "type": "image",
+      "image": "9a5e86f520d55536"
+     },
+     "sku": "981 SUZI",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "9a5e86f520d55536"
+     ]
+    },
+    {
+     "id": "pto-etero",
+     "name": "Pto Etero",
+     "swatch": {
+      "type": "image",
+      "image": "fc6277edf1c7778c"
+     },
+     "sku": "981 PTO ETERO",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "fc6277edf1c7778c"
+     ]
+    },
+    {
+     "id": "flame",
+     "name": "Flame",
+     "swatch": {
+      "type": "image",
+      "image": "90c39614f15045f5"
+     },
+     "sku": "981 FLAME",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "90c39614f15045f5"
+     ]
+    },
+    {
+     "id": "agua-de-cheiro",
+     "name": "Agua De Cheiro",
+     "swatch": {
+      "type": "image",
+      "image": "9617b4e95b947f3b"
+     },
+     "sku": "981 AGUA DE CHEIRO",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "9617b4e95b947f3b"
+     ]
+    },
+    {
+     "id": "era",
+     "name": "Era",
+     "swatch": {
+      "type": "image",
+      "image": "af404a245ae676eb"
+     },
+     "sku": "981 ERA",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "af404a245ae676eb"
+     ]
+    },
+    {
+     "id": "atalaia-preto",
+     "name": "Atalaia Preto",
+     "swatch": {
+      "type": "image",
+      "image": "7233ea14feba849d"
+     },
+     "sku": "981 ATALAIA PRETO",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "7233ea14feba849d"
+     ]
+    },
+    {
+     "id": "atalaia-branco",
+     "name": "Atalaia Branco",
+     "swatch": {
+      "type": "image",
+      "image": "a892a6510fe38bf3"
+     },
+     "sku": "981 ATALAIA BRANCO",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "a892a6510fe38bf3"
+     ]
+    },
+    {
+     "id": "pto-sandia",
+     "name": "Pto Sandia",
+     "swatch": {
+      "type": "image",
+      "image": "df505f1a2c2d80ba"
+     },
+     "sku": "981 PTO SANDIA",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "df505f1a2c2d80ba"
+     ]
+    },
+    {
+     "id": "atalaia",
+     "name": "Atalaia",
+     "swatch": {
+      "type": "image",
+      "image": "7bccfa73648621b9"
+     },
+     "sku": "981 ATALAIA",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "7bccfa73648621b9"
+     ]
+    },
+    {
+     "id": "atalaia-marfim",
+     "name": "Atalaia Marfim",
+     "swatch": {
+      "type": "image",
+      "image": "552a05c044942f50"
+     },
+     "sku": "981 ATALAIA MARFIM",
+     "price": 8658,
+     "sizes": [
+      "M"
+     ],
+     "images": [
+      "552a05c044942f50"
+     ]
+    },
+    {
+     "id": "sandia-mousse",
+     "name": "Sandia Mousse",
+     "swatch": {
+      "type": "image",
+      "image": "81a1f02f27782f8f"
+     },
+     "sku": "981 SANDIA MOUSSE",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "81a1f02f27782f8f"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 7
+  },
+  {
+   "id": "heisig-778-a7b985",
+   "slug": "conjunto-plissado-detalhe-em-renda-cal-lateral-778",
+   "name": "CONJUNTO PLISSADO DETALHE EM RENDA CAL LATERAL EM RENDA FIO DUPLO",
+   "sku": "778",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8491,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "a65fb70c0ba69e21"
+     },
+     "sku": "778 SUN KISSES",
+     "price": 10010,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "a65fb70c0ba69e21",
+      "c9d4da69d7273fe3",
+      "6e69ce04858dd5cf"
+     ]
+    },
+    {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "6edc60a60546b79a"
+     },
+     "sku": "778 AZUL BEBE",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "6edc60a60546b79a",
+      "982a9762fd49cd77"
+     ]
+    },
+    {
+     "id": "odalisca",
+     "name": "Odalisca",
+     "swatch": {
+      "type": "image",
+      "image": "e88a02f5b313722c"
+     },
+     "sku": "778 ODALISCA",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "e88a02f5b313722c",
+      "70408def13600208"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "6440d103c2fc05d6"
+     },
+     "sku": "778 ROSEWOOD",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "6440d103c2fc05d6",
+      "e916a277b9965d41"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "378dc5cc605d7d0f"
+     },
+     "sku": "778",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "378dc5cc605d7d0f",
+      "f328e40c8980501a",
+      "3eaf00f42bc2277b"
+     ]
+    },
+    {
+     "id": "pantera",
+     "name": "Pantera",
+     "swatch": {
+      "type": "image",
+      "image": "f6b7f71cc384c019"
+     },
+     "sku": "778",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "f6b7f71cc384c019"
+     ]
+    },
+    {
+     "id": "azulejo",
+     "name": "Azulejo",
+     "swatch": {
+      "type": "image",
+      "image": "9c27795c85c4bb16"
+     },
+     "sku": "778",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "9c27795c85c4bb16"
+     ]
+    },
+    {
+     "id": "heranca",
+     "name": "Herança",
+     "swatch": {
+      "type": "image",
+      "image": "e5ccc22fce3f8b1f"
+     },
+     "sku": "778",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "e5ccc22fce3f8b1f"
+     ]
+    },
+    {
+     "id": "lichia",
+     "name": "Lichia",
+     "swatch": {
+      "type": "image",
+      "image": "00f112337c762053"
+     },
+     "sku": "778",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "00f112337c762053"
+     ]
+    },
+    {
+     "id": "menta",
+     "name": "Menta",
+     "swatch": {
+      "type": "image",
+      "image": "3eef7921ac1c0f13"
+     },
+     "sku": "778",
+     "price": 8491,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "3eef7921ac1c0f13"
+     ]
+    }
+   ],
+   "images": [
+    "378dc5cc605d7d0f",
+    "4e7716ffa636921e"
+   ],
+   "order": 8
+  },
+  {
+   "id": "heisig-740-90aee3",
+   "slug": "conjunto-base-esp-detalhe-renda-cal-calesson-740",
+   "name": "CONJUNTO BASE ESP DETALHE RENDA CAL CALESSON DETALHE RENDA",
+   "sku": "740",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 7732,
+   "colors": [
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "a173ce63440050ad"
+     },
+     "sku": "740 RUBI",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "a173ce63440050ad",
+      "3d423022654c1628"
+     ]
+    },
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "f4ae69a690823699"
+     },
+     "sku": "740 TE QUERO",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "06dc121f167933d8",
+      "4fc45a4c76478815"
+     ]
+    },
+    {
+     "id": "nude",
+     "name": "Nude",
+     "swatch": {
+      "type": "image",
+      "image": "7feef5a4f402732a"
+     },
+     "sku": "740 NUDE",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "M"
+     ],
+     "images": [
+      "7feef5a4f402732a",
+      "c5e285d14a881e7e"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "bd8462a788aa6fc4"
+     },
+     "sku": "740 ROSEWOOD",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "4d2129d41698854a"
+     ]
+    },
+    {
+     "id": "odalisca",
+     "name": "Odalisca",
+     "swatch": {
+      "type": "image",
+      "image": "20838b00e74879f8"
+     },
+     "sku": "740 ODALISCA",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "20838b00e74879f8",
+      "f35cae4abdcdaa4d"
+     ]
+    },
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "740",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "3d345086c92fd52d",
+      "515e6fa9f3abc6af",
+      "bb28cea523c3dfa4"
+     ]
+    },
+    {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "33393b9953dec690"
+     },
+     "sku": "740",
+     "price": 7732,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "33393b9953dec690"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "ad979e83862d73d5"
+     },
+     "sku": "740 PRETO",
+     "price": 7732,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "ad979e83862d73d5"
+     ]
+    }
+   ],
+   "images": [
+    "3d345086c92fd52d",
+    "dae9b31ae0d1cc9a",
+    "6848605a99e3a430",
+    "925062c89ccc2291",
+    "6720b4fbc80d6c49",
+    "fc88a036e6d88ff4",
+    "e99b42c3eab4958c"
+   ],
+   "order": 9
+  },
   {
    "id": "heisig-052-559332",
    "slug": "calcinha-fio-dental-sexy-com-regulagem-ajustavel-052",
@@ -281,7 +1726,7 @@
     "d5ee49826dc06c28",
     "b6d2249d7f4c17a9"
    ],
-   "order": 0
+   "order": 10
   },
   {
    "id": "heisig-989-2e49e4",
@@ -316,6 +1761,26 @@
      ]
     },
     {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "a08093d443877b5f"
+     },
+     "sku": "989 AZUL BEBE",
+     "price": 8491,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "a08093d443877b5f",
+      "a9c39ad5d5f56a2f"
+     ]
+    },
+    {
      "id": "preto",
      "name": "Preto",
      "swatch": {
@@ -334,26 +1799,6 @@
       "cfa43344003ba980",
       "6fd0d82745d8e1de",
       "a61c742177ea2d4d"
-     ]
-    },
-    {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "a08093d443877b5f"
-     },
-     "sku": "989 AZUL BEBE",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "a08093d443877b5f",
-      "a9c39ad5d5f56a2f"
      ]
     },
     {
@@ -413,64 +1858,28 @@
     "f43bbd5a3b300c08",
     "287dd1eb89664e23"
    ],
-   "order": 1
+   "order": 11
   },
   {
-   "id": "heisig-740-90aee3",
-   "slug": "conjunto-base-esp-detalhe-renda-cal-calesson-740",
-   "name": "CONJUNTO BASE ESP DETALHE RENDA CAL CALESSON DETALHE RENDA",
-   "sku": "740",
+   "id": "heisig-460-a69715",
+   "slug": "sout-base-esp-ren-3-prega-bj-460",
+   "name": "SOUT BASE ESP REN 3 PREGA BJ CAL FIO REN PREGA FRENT -SUN KISSES",
+   "sku": "460",
    "category": "conjuntos",
    "tags": [],
    "line": "ousada",
    "source": "heisig",
-   "priceFrom": 7732,
+   "priceFrom": 10618,
    "colors": [
     {
-     "id": "rubi",
-     "name": "Rubi",
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
      "swatch": {
       "type": "image",
-      "image": "a173ce63440050ad"
+      "image": "baaa114a1fcedcc8"
      },
-     "sku": "740 RUBI",
-     "price": 7732,
-     "sizes": [
-      "P",
-      "M"
-     ],
-     "images": [
-      "a173ce63440050ad",
-      "3d423022654c1628"
-     ]
-    },
-    {
-     "id": "nude",
-     "name": "Nude",
-     "swatch": {
-      "type": "image",
-      "image": "7feef5a4f402732a"
-     },
-     "sku": "740 NUDE",
-     "price": 7732,
-     "sizes": [
-      "P",
-      "M"
-     ],
-     "images": [
-      "7feef5a4f402732a",
-      "c5e285d14a881e7e"
-     ]
-    },
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "bd8462a788aa6fc4"
-     },
-     "sku": "740 ROSEWOOD",
-     "price": 7732,
+     "sku": "460 SUN KISSES",
+     "price": 10618,
      "sizes": [
       "P",
       "M",
@@ -478,7 +1887,166 @@
       "GG"
      ],
      "images": [
-      "4d2129d41698854a"
+      "baaa114a1fcedcc8",
+      "4f3c8b22b85ad63c"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 12
+  },
+  {
+   "id": "heisig-946-8f5be2",
+   "slug": "sout-rend-det-tec-bj-abert-cost-946",
+   "name": "SOUT REND DET TEC BJ ABERT COST CAL REND C REGULAGEM - SUN KISSES",
+   "sku": "946",
+   "category": "sutias",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 10010,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "982e624d8c14d044"
+     },
+     "sku": "946 SUN KISSES",
+     "price": 10010,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "982e624d8c14d044",
+      "4ead05b5498a126c"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 13
+  },
+  {
+   "id": "heisig-936-884576",
+   "slug": "cropped-tec-base-rend-bj-remov-cal-936",
+   "name": "CROPPED TEC BASE REND BJ REMOV CAL FIO DUPLO DET LAT RENDA- SUN KISSES",
+   "sku": "936",
+   "category": "sutias",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 10770,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "c3c7bd063a4f6140"
+     },
+     "sku": "936 SUN KISSES",
+     "price": 10770,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "c3c7bd063a4f6140",
+      "e2500ce21d9d58a5"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 14
+  },
+  {
+   "id": "heisig-949-a8872f",
+   "slug": "sout-s-bj-tule-e-renda-recort-949",
+   "name": "SOUT S BJ TULE E RENDA RECORT MEI CAL REND DET TULE",
+   "sku": "949",
+   "category": "sutias",
+   "tags": [
+    "Lançamento"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 9555,
+   "colors": [
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "2e4c2760b47dda7a"
+     },
+     "sku": "949",
+     "price": 9555,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "2e4c2760b47dda7a",
+      "30bab29aa6c81036",
+      "3617fd694b8a12d3"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "cd2c71d764bf6ffd"
+     },
+     "sku": "949",
+     "price": 9555,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "cd2c71d764bf6ffd",
+      "c9b6b5f60940faa0"
+     ]
+    }
+   ],
+   "images": [
+    "cd2c71d764bf6ffd"
+   ],
+   "order": 15
+  },
+  {
+   "id": "heisig-591-5d4de4",
+   "slug": "conjunto-com-base-espuma-tule-e-renda-591",
+   "name": "CONJUNTO COM BASE ESPUMA TULE E RENDA DETALHE ABERTO EM TULE CALCINHA RENDA FIO",
+   "sku": "591",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 10770,
+   "colors": [
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "591",
+     "price": 10770,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "2250ad0d0b2dc470",
+      "e9829cb747b62bb3"
      ]
     },
     {
@@ -486,10 +2054,10 @@
      "name": "Te Quero",
      "swatch": {
       "type": "image",
-      "image": "f4ae69a690823699"
+      "image": "364dae8441a59f2c"
      },
-     "sku": "740 TE QUERO",
-     "price": 7732,
+     "sku": "591",
+     "price": 10770,
      "sizes": [
       "P",
       "M",
@@ -497,8 +2065,370 @@
       "GG"
      ],
      "images": [
-      "06dc121f167933d8",
-      "4fc45a4c76478815"
+      "364dae8441a59f2c"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "320b96a06a00b42d"
+     },
+     "sku": "591",
+     "price": 10770,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "320b96a06a00b42d",
+      "614c53a0699c5b7d"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "b38bbaebec029163"
+     },
+     "sku": "591",
+     "price": 10770,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "b38bbaebec029163",
+      "fa8ed08c88917ceb"
+     ]
+    }
+   ],
+   "images": [
+    "b38bbaebec029163",
+    "f5ac5b089a93d44d",
+    "42fa9fe1ce019c42"
+   ],
+   "order": 17
+  },
+  {
+   "id": "heisig-604-268322",
+   "slug": "sout-basico-meio-trancado-c-elast-na-604",
+   "name": "SOUT BASICO MEIO TRANCADO C ELAST NA BASE CAL PALA CINTU - SUNKISSES",
+   "sku": "604",
+   "category": "conjuntos",
+   "tags": [
+    "Básico"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8643,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "c9519de0ab28f1da"
+     },
+     "sku": "604 SUN KISSES",
+     "price": 8643,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "c9519de0ab28f1da",
+      "a393361dccdfd69d"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 18
+  },
+  {
+   "id": "heisig-884-2fc677",
+   "slug": "sout-s-bj-rendado-cal-rendada-frente-884",
+   "name": "SOUT S BJ RENDADO CAL RENDADA FRENTE ATRAS FIO DUPLO DE REGULAGEM",
+   "sku": "884",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 9251,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "21dcb932a7e6cf77"
+     },
+     "sku": "884 SUN KISSES",
+     "price": 9251,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "21dcb932a7e6cf77",
+      "94de20c75bc661d7",
+      "b555b905f65daafb"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 19
+  },
+  {
+   "id": "heisig-773-20f3f6",
+   "slug": "sout-recorte-bj-meio-renda-cal-fio-773",
+   "name": "SOUT RECORTE BJ MEIO RENDA CAL FIO RENDADO RECORTE TRIANGULAR ATRAS- SUN KISSES",
+   "sku": "773",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 9706,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "d1512169afcfb8e2"
+     },
+     "sku": "773 SUN KISSES",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "d1512169afcfb8e2",
+      "5f8dcac428f7a204",
+      "e5137e6bd4c3a415"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 20
+  },
+  {
+   "id": "heisig-728-764094",
+   "slug": "conjunto-renda-bj-removivel-3-tira-frente-728",
+   "name": "CONJUNTO RENDA BJ REMOVIVEL 3 TIRA FRENTE CAL FIO RENDA DET ATRAS",
+   "sku": "728",
+   "category": "sutias",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8187,
+   "colors": [
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "728 BRANCO",
+     "price": 8187,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "48a7a8b5f17bb97a",
+      "1de62183806b3280"
+     ]
+    },
+    {
+     "id": "atalaia",
+     "name": "Atalaia",
+     "swatch": {
+      "type": "image",
+      "image": "34686a98d1e6a463"
+     },
+     "sku": "728",
+     "price": 8187,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "34686a98d1e6a463"
+     ]
+    },
+    {
+     "id": "bikini",
+     "name": "Bikini",
+     "swatch": {
+      "type": "image",
+      "image": "b23a7063bda36b66"
+     },
+     "sku": "728",
+     "price": 8187,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "b23a7063bda36b66"
+     ]
+    },
+    {
+     "id": "heranca",
+     "name": "Herança",
+     "swatch": {
+      "type": "image",
+      "image": "e5ccc22fce3f8b1f"
+     },
+     "sku": "728",
+     "price": 8187,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "e5ccc22fce3f8b1f"
+     ]
+    }
+   ],
+   "images": [
+    "2677979969c104a3",
+    "baa395d83264729b",
+    "fe5cd2651235883d",
+    "1aedb57c844eef9e",
+    "097b4acc594f32a0",
+    "f64c43417af6a3ab",
+    "9e91aefa5d2f1aa0",
+    "8e3cea79eefa8442",
+    "079d55f3f8532297",
+    "bc3b5aa52bd21e4d"
+   ],
+   "order": 21
+  },
+  {
+   "id": "heisig-943-450b3b",
+   "slug": "sout-s-bj-int-rend-bas-tule-943",
+   "name": "SOUT S BJ INT REND BAS TULE DET MEIO CAL FIO DUPLO C TIRAS NA CINT",
+   "sku": "943",
+   "category": "sutias",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 7580,
+   "colors": [
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "943",
+     "price": 7580,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "f0d6e175651d5da0",
+      "474ca8edea0df538",
+      "28f5666384b78d57",
+      "65b243d5d96717a4"
+     ]
+    },
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "f76015c1bf62bf70"
+     },
+     "sku": "943",
+     "price": 7580,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "f76015c1bf62bf70"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "2625389e9c016adf"
+     },
+     "sku": "943",
+     "price": 7580,
+     "sizes": [
+      "P",
+      "M",
+      "GG"
+     ],
+     "images": [
+      "2625389e9c016adf",
+      "f88113eace1add6a",
+      "77e2e79b38de25a9"
+     ]
+    }
+   ],
+   "images": [
+    "f0d6e175651d5da0"
+   ],
+   "order": 22
+  },
+  {
+   "id": "heisig-812-903534",
+   "slug": "conjunto-bojo-plissado-elast-reforcado-base-liso-812",
+   "name": "CONJUNTO BOJO PLISSADO ELAST REFORCADO BASE LISO CAL ASA DELTA PALA DUPLA",
+   "sku": "812",
+   "category": "conjuntos",
+   "tags": [
+    "Básico"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 7428,
+   "colors": [
+    {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "35c96653bfbe34a1"
+     },
+     "sku": "812 AZUL BEBE",
+     "price": 7428,
+     "sizes": [
+      "P",
+      "M",
+      "GG"
+     ],
+     "images": [
+      "35c96653bfbe34a1",
+      "093e7ac1cecc2e92",
+      "e76cb0cdb109c2fe",
+      "0e8d79e14933f3c7",
+      "63e3c8a3b5ce1e54",
+      "dd0bd0d7da80e2b9"
      ]
     },
     {
@@ -506,17 +2436,69 @@
      "name": "Odalisca",
      "swatch": {
       "type": "image",
-      "image": "20838b00e74879f8"
+      "image": "9f97d7193a976e5d"
      },
-     "sku": "740 ODALISCA",
-     "price": 7732,
+     "sku": "812 ODALISCA",
+     "price": 7428,
+     "sizes": [
+      "P",
+      "M",
+      "GG"
+     ],
+     "images": [
+      "9f97d7193a976e5d",
+      "beddd80e19133dd5",
+      "410fb809f8ddecd7",
+      "d1f7943ad2f21a5e",
+      "7abad1615704d7d2",
+      "a1a7564272e0964b"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "411065e2a48b1f35"
+     },
+     "sku": "812 RUBI",
+     "price": 7428,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "411065e2a48b1f35",
+      "8f0057cbfb0555fa",
+      "e2065dc9263ae3b7",
+      "d75d4c498d38dcde",
+      "82c425e9760148ce",
+      "0e74891307a8014f",
+      "fdaa0ad66e5b79e2",
+      "2a39dd71643eec16",
+      "24a5fe87b10cb517",
+      "cb4d41ebb8e45a44"
+     ]
+    },
+    {
+     "id": "chocolate",
+     "name": "Chocolate",
+     "swatch": {
+      "type": "image",
+      "image": "348bdcaa3bc3fd86"
+     },
+     "sku": "812 CHOCOLATE",
+     "price": 7428,
      "sizes": [
       "P",
       "GG"
      ],
      "images": [
-      "20838b00e74879f8",
-      "f35cae4abdcdaa4d"
+      "348bdcaa3bc3fd86",
+      "3cf6797b04bce5cd",
+      "7293323a9b806d6a",
+      "15387a65551ba0c3",
+      "1adcf9d7a8f41c7a",
+      "67b7c62421c6c2a2"
      ]
     },
     {
@@ -526,8 +2508,8 @@
       "type": "hex",
       "value": "#FFFFFF"
      },
-     "sku": "740",
-     "price": 7732,
+     "sku": "812",
+     "price": 7428,
      "sizes": [
       "P",
       "M",
@@ -535,25 +2517,46 @@
       "GG"
      ],
      "images": [
-      "3d345086c92fd52d",
-      "515e6fa9f3abc6af",
-      "bb28cea523c3dfa4"
+      "3e965b485810b223"
      ]
     },
     {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
+     "id": "rosewood",
+     "name": "Rosewood",
      "swatch": {
       "type": "image",
-      "image": "33393b9953dec690"
+      "image": "fe1fcd897daf4bd5"
      },
-     "sku": "740",
-     "price": 7732,
+     "sku": "812",
+     "price": 7428,
      "sizes": [
-      "P"
+      "P",
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
-      "33393b9953dec690"
+      "fe1fcd897daf4bd5"
+     ]
+    },
+    {
+     "id": "nude",
+     "name": "Nude",
+     "swatch": {
+      "type": "image",
+      "image": "c2d5b6253d02866c"
+     },
+     "sku": "812",
+     "price": 7428,
+     "sizes": [
+      "P",
+      "M",
+      "GG"
+     ],
+     "images": [
+      "c2d5b6253d02866c",
+      "9104909d00da273e",
+      "10ff0e466f0f59c6"
      ]
     },
     {
@@ -561,28 +2564,25 @@
      "name": "Preto",
      "swatch": {
       "type": "image",
-      "image": "ad979e83862d73d5"
+      "image": "ac0cbfd09166d002"
      },
-     "sku": "740 PRETO",
-     "price": 7732,
+     "sku": "812",
+     "price": 7428,
      "sizes": [
-      "P"
+      "M"
      ],
      "images": [
-      "ad979e83862d73d5"
+      "ac0cbfd09166d002",
+      "9c88d4d74a1d7f17",
+      "293b3163025dea8e"
      ]
     }
    ],
    "images": [
-    "3d345086c92fd52d",
-    "dae9b31ae0d1cc9a",
-    "6848605a99e3a430",
-    "925062c89ccc2291",
-    "6720b4fbc80d6c49",
-    "fc88a036e6d88ff4",
-    "e99b42c3eab4958c"
+    "ac0cbfd09166d002",
+    "61e8999e37dc9ac5"
    ],
-   "order": 2
+   "order": 25
   },
   {
    "id": "heisig-884-9550ac",
@@ -595,6 +2595,42 @@
    "source": "heisig",
    "priceFrom": 8643,
    "colors": [
+    {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "0a7cc62a118616a4"
+     },
+     "sku": "884 AZUL BEBE",
+     "price": 8643,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "0a7cc62a118616a4",
+      "ec6f7b64e3515a92"
+     ]
+    },
+    {
+     "id": "rosewood",
+     "name": "Rosewood",
+     "swatch": {
+      "type": "image",
+      "image": "3ec58745f7882000"
+     },
+     "sku": "884 ROSEWOOD",
+     "price": 8643,
+     "sizes": [
+      "G",
+      "GG"
+     ],
+     "images": [
+      "3ec58745f7882000",
+      "6a6ead6d6abc3831",
+      "e233ed9401f29725"
+     ]
+    },
     {
      "id": "preto",
      "name": "Preto",
@@ -628,42 +2664,6 @@
      "images": [
       "7d9723f06cf9ddd8",
       "3b359aa8ed3c610b"
-     ]
-    },
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "3ec58745f7882000"
-     },
-     "sku": "884 ROSEWOOD",
-     "price": 8643,
-     "sizes": [
-      "G",
-      "GG"
-     ],
-     "images": [
-      "3ec58745f7882000",
-      "6a6ead6d6abc3831",
-      "e233ed9401f29725"
-     ]
-    },
-    {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "0a7cc62a118616a4"
-     },
-     "sku": "884 AZUL BEBE",
-     "price": 8643,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "0a7cc62a118616a4",
-      "ec6f7b64e3515a92"
      ]
     },
     {
@@ -750,7 +2750,7 @@
     "ba62134b9f5bc4f0",
     "fbc63ed1f3eae134"
    ],
-   "order": 4
+   "order": 26
   },
   {
    "id": "heisig-942-d55e61",
@@ -870,340 +2870,13 @@
    "images": [
     "ca432c48ca446df1"
    ],
-   "order": 8
+   "order": 28
   },
   {
-   "id": "heisig-773-d4fcb8",
-   "slug": "conjunto-recorte-bj-meio-renda-cal-fio-773",
-   "name": "CONJUNTO RECORTE BJ MEIO RENDA CAL FIO RENDADO RECORTE TRIANGULAR ATRAS",
-   "sku": "773",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 9706,
-   "colors": [
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "163e9f01c3324461"
-     },
-     "sku": "773 ROSEWOOD",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "163e9f01c3324461",
-      "e139d8fde20fc1ce"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "a276a5c2f510bdf4"
-     },
-     "sku": "773 PRETO",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "a276a5c2f510bdf4",
-      "177143120bf23f3c"
-     ]
-    },
-    {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "98dd83b41d959633"
-     },
-     "sku": "773",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "98dd83b41d959633",
-      "cdc614f8f202b82a"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "97b1d6de5042cb20"
-     },
-     "sku": "773",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "97b1d6de5042cb20",
-      "430d20d9cde1304c",
-      "2cfa5b7f90a855c0"
-     ]
-    },
-    {
-     "id": "odalisca",
-     "name": "Odalisca",
-     "swatch": {
-      "type": "image",
-      "image": "487f99b6a9ace962"
-     },
-     "sku": "773 ODALISCA",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "487f99b6a9ace962",
-      "7b92697da567451e"
-     ]
-    },
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "773 BRANCO",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "ad7eab1d0c898f0e",
-      "c2b3d2d26f2f4a4c",
-      "f74c5916480bd39c"
-     ]
-    }
-   ],
-   "images": [
-    "97b1d6de5042cb20"
-   ],
-   "order": 10
-  },
-  {
-   "id": "heisig-812-903534",
-   "slug": "conjunto-bojo-plissado-elast-reforcado-base-liso-812",
-   "name": "CONJUNTO BOJO PLISSADO ELAST REFORCADO BASE LISO CAL ASA DELTA PALA DUPLA",
-   "sku": "812",
-   "category": "conjuntos",
-   "tags": [
-    "Básico"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 7428,
-   "colors": [
-    {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "35c96653bfbe34a1"
-     },
-     "sku": "812 AZUL BEBE",
-     "price": 7428,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "35c96653bfbe34a1",
-      "093e7ac1cecc2e92",
-      "e76cb0cdb109c2fe",
-      "0e8d79e14933f3c7",
-      "63e3c8a3b5ce1e54",
-      "dd0bd0d7da80e2b9"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "411065e2a48b1f35"
-     },
-     "sku": "812 RUBI",
-     "price": 7428,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "411065e2a48b1f35",
-      "8f0057cbfb0555fa",
-      "e2065dc9263ae3b7",
-      "d75d4c498d38dcde",
-      "82c425e9760148ce",
-      "0e74891307a8014f",
-      "fdaa0ad66e5b79e2",
-      "2a39dd71643eec16",
-      "24a5fe87b10cb517",
-      "cb4d41ebb8e45a44"
-     ]
-    },
-    {
-     "id": "odalisca",
-     "name": "Odalisca",
-     "swatch": {
-      "type": "image",
-      "image": "9f97d7193a976e5d"
-     },
-     "sku": "812 ODALISCA",
-     "price": 7428,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "9f97d7193a976e5d",
-      "beddd80e19133dd5",
-      "410fb809f8ddecd7",
-      "d1f7943ad2f21a5e",
-      "7abad1615704d7d2",
-      "a1a7564272e0964b"
-     ]
-    },
-    {
-     "id": "chocolate",
-     "name": "Chocolate",
-     "swatch": {
-      "type": "image",
-      "image": "348bdcaa3bc3fd86"
-     },
-     "sku": "812 CHOCOLATE",
-     "price": 7428,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "348bdcaa3bc3fd86",
-      "3cf6797b04bce5cd",
-      "7293323a9b806d6a",
-      "15387a65551ba0c3",
-      "1adcf9d7a8f41c7a",
-      "67b7c62421c6c2a2"
-     ]
-    },
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "812",
-     "price": 7428,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "3e965b485810b223"
-     ]
-    },
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "fe1fcd897daf4bd5"
-     },
-     "sku": "812",
-     "price": 7428,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "fe1fcd897daf4bd5"
-     ]
-    },
-    {
-     "id": "nude",
-     "name": "Nude",
-     "swatch": {
-      "type": "image",
-      "image": "c2d5b6253d02866c"
-     },
-     "sku": "812",
-     "price": 7428,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "c2d5b6253d02866c",
-      "9104909d00da273e",
-      "10ff0e466f0f59c6"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "ac0cbfd09166d002"
-     },
-     "sku": "812",
-     "price": 7428,
-     "sizes": [
-      "M"
-     ],
-     "images": [
-      "ac0cbfd09166d002",
-      "9c88d4d74a1d7f17",
-      "293b3163025dea8e"
-     ]
-    }
-   ],
-   "images": [
-    "ac0cbfd09166d002",
-    "61e8999e37dc9ac5"
-   ],
-   "order": 11
-  },
-  {
-   "id": "heisig-460-c1c86b",
-   "slug": "conjunto-com-base-reforcada-e-com-calcinha-460",
-   "name": "CONJUNTO COM BASE REFORÇADA E COM CALCINHA FIO RENDADA.",
-   "sku": "460",
+   "id": "heisig-989-te-quiero-eb10fe",
+   "slug": "sout-preg-bj-nadador-tiras-cost-cal-989-te-quiero",
+   "name": "SOUT PREG BJ NADADOR TIRAS COST CAL DUP TEC - 263",
+   "sku": "989 TE QUIERO",
    "category": "conjuntos",
    "tags": [],
    "line": "ousada",
@@ -1211,13 +2884,13 @@
    "priceFrom": 8491,
    "colors": [
     {
-     "id": "rubi",
-     "name": "Rubi",
+     "id": "te-quero",
+     "name": "Te Quero",
      "swatch": {
       "type": "image",
-      "image": "fd99a6c7f1344a32"
+      "image": "64580de754c8fbbb"
      },
-     "sku": "460 RUBI",
+     "sku": "989 TE QUIERO",
      "price": 8491,
      "sizes": [
       "P",
@@ -1226,664 +2899,46 @@
       "GG"
      ],
      "images": [
-      "fd99a6c7f1344a32",
-      "1d9232747e22069e",
-      "383fcf2e5b9c7716"
+      "64580de754c8fbbb",
+      "1d03b52977e9ef7c",
+      "fb65fa3948836204"
      ]
-    },
-    {
-     "id": "cafe",
-     "name": "Cafe",
-     "swatch": {
-      "type": "image",
-      "image": "c393acad9c7f17a7"
-     },
-     "sku": "460 CAFÉ",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "c393acad9c7f17a7",
-      "ca623a7058e3f756"
-     ]
-    },
-    {
-     "id": "castanho",
-     "name": "Castanho",
-     "swatch": {
-      "type": "image",
-      "image": "8e12881c38c3a77f"
-     },
-     "sku": "460 CASTANHO",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "8e12881c38c3a77f"
-     ]
-    },
-    {
-     "id": "odalisca",
-     "name": "Odalisca",
-     "swatch": {
-      "type": "image",
-      "image": "3208f072557de1ae"
-     },
-     "sku": "460 ODALISCA",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "3208f072557de1ae",
-      "f304c3328a0d1c24"
-     ]
-    },
+    }
+   ],
+   "images": [],
+   "order": 45
+  },
+  {
+   "id": "heisig-978-te-quiero-38d6f1",
+   "slug": "conjunto-inteiro-rendado-base-de-esp-cal-978-te-quiero",
+   "name": "CONJUNTO INTEIRO RENDADO BASE DE ESP CAL RENDADA FIO - 738",
+   "sku": "978 TE QUIERO",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 7580,
+   "colors": [
     {
      "id": "te-quero",
      "name": "Te Quero",
      "swatch": {
       "type": "image",
-      "image": "f4ae69a690823699"
+      "image": "44031a3c48433944"
      },
-     "sku": "460",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "f4ae69a690823699"
-     ]
-    },
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "bd8462a788aa6fc4"
-     },
-     "sku": "460",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "bd8462a788aa6fc4"
-     ]
-    },
-    {
-     "id": "nude",
-     "name": "Nude",
-     "swatch": {
-      "type": "image",
-      "image": "a07638214ff81a90"
-     },
-     "sku": "460",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "a07638214ff81a90",
-      "da7ea8a662dd19e4",
-      "412fd14b9ffcf1c0"
-     ]
-    },
-    {
-     "id": "chronos",
-     "name": "Chronos",
-     "swatch": {
-      "type": "image",
-      "image": "3259ecd929aac5d2"
-     },
-     "sku": "460",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "3259ecd929aac5d2"
-     ]
-    },
-    {
-     "id": "heranca",
-     "name": "Herança",
-     "swatch": {
-      "type": "image",
-      "image": "e5ccc22fce3f8b1f"
-     },
-     "sku": "460",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "e5ccc22fce3f8b1f"
-     ]
-    },
-    {
-     "id": "racy",
-     "name": "Racy",
-     "swatch": {
-      "type": "image",
-      "image": "41cf3b408b15f520"
-     },
-     "sku": "460",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "41cf3b408b15f520"
-     ]
-    },
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "460 BRANCO",
-     "price": 8491,
+     "sku": "978 TE QUIERO",
+     "price": 7580,
      "sizes": [
       "GG"
      ],
      "images": [
-      "e7a217e40412cc8d",
-      "e517a93b6c2da947",
-      "43ab800f61919a5d"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "1afd0aa0bc34759c"
-     },
-     "sku": "460 PRETO",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "1afd0aa0bc34759c",
-      "1af3a2ad45174be7",
-      "11b37eb615aa466a"
-     ]
-    }
-   ],
-   "images": [
-    "a07638214ff81a90",
-    "02f8d026bdc8466e"
-   ],
-   "order": 16
-  },
-  {
-   "id": "heisig-951-0dc7a9",
-   "slug": "sout-rend-rec-bj-bas-tec-cal-951",
-   "name": "SOUT REND REC BJ BAS TEC CAL FIO FRENT REND FRANZ LAT",
-   "sku": "951",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8339,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "a68fea046a90472c"
-     },
-     "sku": "951 SUN KISSES",
-     "price": 9858,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "a68fea046a90472c",
-      "7b6dc68b6c50cb29"
-     ]
-    },
-    {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "44910cdf6950a9e3"
-     },
-     "sku": "951 AZUL BEBE",
-     "price": 8339,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "44910cdf6950a9e3",
-      "54c4341b5c077231"
-     ]
-    },
-    {
-     "id": "odalisca",
-     "name": "Odalisca",
-     "swatch": {
-      "type": "image",
-      "image": "9cef79829bc82ad8"
-     },
-     "sku": "951 ODALISCA",
-     "price": 8339,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "9cef79829bc82ad8",
-      "3719fe4a64ccf1fa"
-     ]
-    },
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "1fc19f7d348f562f"
-     },
-     "sku": "951 ROSEWOOD",
-     "price": 8339,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "1fc19f7d348f562f",
-      "6033181a716507aa"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "2a8094b9a1945049"
-     },
-     "sku": "951",
-     "price": 8339,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "2a8094b9a1945049",
-      "b1eb471e25540b3e"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "43e9994ec8fb0ebc"
-     },
-     "sku": "951 PRETO",
-     "price": 8339,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "43e9994ec8fb0ebc",
-      "b6020ed64bad4d8d"
+      "44031a3c48433944",
+      "795fdeedf3762e31"
      ]
     }
    ],
    "images": [],
-   "order": 17
-  },
-  {
-   "id": "heisig-981-3efa36",
-   "slug": "baby-doll-suede-alca-fina-981",
-   "name": "BABY DOLL SUEDE ALCA FINA",
-   "sku": "981",
-   "category": "pijamas",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8658,
-   "colors": [
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "d506b1ab9f0dbf9a"
-     },
-     "sku": "981 ROSEWOOD",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "d506b1ab9f0dbf9a"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "84aa54fd2ff3139c"
-     },
-     "sku": "981 RUBI",
-     "price": 8658,
-     "sizes": [
-      "M",
-      "GG"
-     ],
-     "images": [
-      "95b9c72dc2be8bc4"
-     ]
-    },
-    {
-     "id": "mousse",
-     "name": "Mousse",
-     "swatch": {
-      "type": "image",
-      "image": "d257448dd7e1ecf8"
-     },
-     "sku": "981 MOUSSE",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "d257448dd7e1ecf8"
-     ]
-    },
-    {
-     "id": "pto-etero",
-     "name": "Pto Etero",
-     "swatch": {
-      "type": "image",
-      "image": "fc6277edf1c7778c"
-     },
-     "sku": "981 PTO ETERO",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "fc6277edf1c7778c"
-     ]
-    },
-    {
-     "id": "suzi",
-     "name": "Suzi",
-     "swatch": {
-      "type": "image",
-      "image": "9a5e86f520d55536"
-     },
-     "sku": "981 SUZI",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "9a5e86f520d55536"
-     ]
-    },
-    {
-     "id": "flame",
-     "name": "Flame",
-     "swatch": {
-      "type": "image",
-      "image": "90c39614f15045f5"
-     },
-     "sku": "981 FLAME",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "90c39614f15045f5"
-     ]
-    },
-    {
-     "id": "agua-de-cheiro",
-     "name": "Agua De Cheiro",
-     "swatch": {
-      "type": "image",
-      "image": "9617b4e95b947f3b"
-     },
-     "sku": "981 AGUA DE CHEIRO",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "9617b4e95b947f3b"
-     ]
-    },
-    {
-     "id": "era",
-     "name": "Era",
-     "swatch": {
-      "type": "image",
-      "image": "af404a245ae676eb"
-     },
-     "sku": "981 ERA",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "af404a245ae676eb"
-     ]
-    },
-    {
-     "id": "preto-sunkisses",
-     "name": "Preto Sunkisses",
-     "swatch": {
-      "type": "image",
-      "image": "81d39cce4d8d5816"
-     },
-     "sku": "981 PRETO SUNKISSES",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "81d39cce4d8d5816"
-     ]
-    },
-    {
-     "id": "atalaia-preto",
-     "name": "Atalaia Preto",
-     "swatch": {
-      "type": "image",
-      "image": "7233ea14feba849d"
-     },
-     "sku": "981 ATALAIA PRETO",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "7233ea14feba849d"
-     ]
-    },
-    {
-     "id": "atalaia-branco",
-     "name": "Atalaia Branco",
-     "swatch": {
-      "type": "image",
-      "image": "a892a6510fe38bf3"
-     },
-     "sku": "981 ATALAIA BRANCO",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "a892a6510fe38bf3"
-     ]
-    },
-    {
-     "id": "pto-sandia",
-     "name": "Pto Sandia",
-     "swatch": {
-      "type": "image",
-      "image": "df505f1a2c2d80ba"
-     },
-     "sku": "981 PTO SANDIA",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "df505f1a2c2d80ba"
-     ]
-    },
-    {
-     "id": "preto-bico-hawai",
-     "name": "Preto Bico Hawai",
-     "swatch": {
-      "type": "image",
-      "image": "8f2fc74d0390a62e"
-     },
-     "sku": "981 PRETO BICO HAWAI",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "8f2fc74d0390a62e"
-     ]
-    },
-    {
-     "id": "atalaia",
-     "name": "Atalaia",
-     "swatch": {
-      "type": "image",
-      "image": "7bccfa73648621b9"
-     },
-     "sku": "981 ATALAIA",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "7bccfa73648621b9"
-     ]
-    },
-    {
-     "id": "atalaia-marfim",
-     "name": "Atalaia Marfim",
-     "swatch": {
-      "type": "image",
-      "image": "552a05c044942f50"
-     },
-     "sku": "981 ATALAIA MARFIM",
-     "price": 8658,
-     "sizes": [
-      "M"
-     ],
-     "images": [
-      "552a05c044942f50"
-     ]
-    },
-    {
-     "id": "sandia-mousse",
-     "name": "Sandia Mousse",
-     "swatch": {
-      "type": "image",
-      "image": "81a1f02f27782f8f"
-     },
-     "sku": "981 SANDIA MOUSSE",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "81a1f02f27782f8f"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 27
+   "order": 47
   },
   {
    "id": "heisig-790-cceb29",
@@ -2027,7 +3082,7 @@
    "images": [
     "9f4eb583e0718094"
    ],
-   "order": 30
+   "order": 54
   },
   {
    "id": "heisig-611-80b69e",
@@ -2050,7 +3105,6 @@
      "sku": "611",
      "price": 8491,
      "sizes": [
-      "P",
       "M",
       "G",
       "GG"
@@ -2210,550 +3264,7 @@
     "e9fde464ed1a2a78",
     "362d299fad7036df"
    ],
-   "order": 31
-  },
-  {
-   "id": "heisig-949-a8872f",
-   "slug": "sout-s-bj-tule-e-renda-recort-949",
-   "name": "SOUT S BJ TULE E RENDA RECORT MEI CAL REND DET TULE",
-   "sku": "949",
-   "category": "sutias",
-   "tags": [
-    "Lançamento"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 9555,
-   "colors": [
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "2e4c2760b47dda7a"
-     },
-     "sku": "949",
-     "price": 9555,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "2e4c2760b47dda7a",
-      "30bab29aa6c81036",
-      "3617fd694b8a12d3"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "cd2c71d764bf6ffd"
-     },
-     "sku": "949",
-     "price": 9555,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "cd2c71d764bf6ffd",
-      "c9b6b5f60940faa0"
-     ]
-    }
-   ],
-   "images": [
-    "cd2c71d764bf6ffd"
-   ],
-   "order": 32
-  },
-  {
-   "id": "heisig-591-5d4de4",
-   "slug": "conjunto-com-base-espuma-tule-e-renda-591",
-   "name": "CONJUNTO COM BASE ESPUMA TULE E RENDA DETALHE ABERTO EM TULE CALCINHA RENDA FIO",
-   "sku": "591",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 10770,
-   "colors": [
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "591",
-     "price": 10770,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "2250ad0d0b2dc470",
-      "e9829cb747b62bb3"
-     ]
-    },
-    {
-     "id": "te-quero",
-     "name": "Te Quero",
-     "swatch": {
-      "type": "image",
-      "image": "364dae8441a59f2c"
-     },
-     "sku": "591",
-     "price": 10770,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "364dae8441a59f2c"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "320b96a06a00b42d"
-     },
-     "sku": "591",
-     "price": 10770,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "320b96a06a00b42d",
-      "614c53a0699c5b7d"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "b38bbaebec029163"
-     },
-     "sku": "591",
-     "price": 10770,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "b38bbaebec029163",
-      "fa8ed08c88917ceb"
-     ]
-    }
-   ],
-   "images": [
-    "b38bbaebec029163",
-    "f5ac5b089a93d44d",
-    "42fa9fe1ce019c42"
-   ],
-   "order": 33
-  },
-  {
-   "id": "heisig-981-azul-mar-agua-de-cheiro-e90a68",
-   "slug": "baby-doll-suede-alca-fina-981-azul-mar-agua-de-cheiro",
-   "name": "BABY DOLL SUEDE ALCA FINA",
-   "sku": "981 AZUL MAR AGUA DE CHEIRO",
-   "category": "pijamas",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8658,
-   "colors": [
-    {
-     "id": "azul-mar-agua-de-cheiro",
-     "name": "Azul Mar/Agua De Cheiro",
-     "swatch": {
-      "type": "image",
-      "image": "10e29e9995c09ed9"
-     },
-     "sku": "981 AZUL MAR AGUA DE CHEIRO",
-     "price": 8658,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "10e29e9995c09ed9"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 36
-  },
-  {
-   "id": "heisig-728-764094",
-   "slug": "conjunto-renda-bj-removivel-3-tira-frente-728",
-   "name": "CONJUNTO RENDA BJ REMOVIVEL 3 TIRA FRENTE CAL FIO RENDA DET ATRAS",
-   "sku": "728",
-   "category": "sutias",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8187,
-   "colors": [
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "728 BRANCO",
-     "price": 8187,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "48a7a8b5f17bb97a",
-      "1de62183806b3280"
-     ]
-    },
-    {
-     "id": "atalaia",
-     "name": "Atalaia",
-     "swatch": {
-      "type": "image",
-      "image": "34686a98d1e6a463"
-     },
-     "sku": "728",
-     "price": 8187,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "34686a98d1e6a463"
-     ]
-    },
-    {
-     "id": "bikini",
-     "name": "Bikini",
-     "swatch": {
-      "type": "image",
-      "image": "b23a7063bda36b66"
-     },
-     "sku": "728",
-     "price": 8187,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "b23a7063bda36b66"
-     ]
-    },
-    {
-     "id": "heranca",
-     "name": "Herança",
-     "swatch": {
-      "type": "image",
-      "image": "e5ccc22fce3f8b1f"
-     },
-     "sku": "728",
-     "price": 8187,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "e5ccc22fce3f8b1f"
-     ]
-    }
-   ],
-   "images": [
-    "2677979969c104a3",
-    "baa395d83264729b",
-    "fe5cd2651235883d",
-    "1aedb57c844eef9e",
-    "097b4acc594f32a0",
-    "f64c43417af6a3ab",
-    "9e91aefa5d2f1aa0",
-    "8e3cea79eefa8442",
-    "079d55f3f8532297",
-    "bc3b5aa52bd21e4d"
-   ],
-   "order": 41
-  },
-  {
-   "id": "heisig-943-450b3b",
-   "slug": "sout-s-bj-int-rend-bas-tule-943",
-   "name": "SOUT S BJ INT REND BAS TULE DET MEIO CAL FIO DUPLO C TIRAS NA CINT",
-   "sku": "943",
-   "category": "sutias",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 7580,
-   "colors": [
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "943",
-     "price": 7580,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "f0d6e175651d5da0",
-      "474ca8edea0df538",
-      "28f5666384b78d57",
-      "65b243d5d96717a4"
-     ]
-    },
-    {
-     "id": "te-quero",
-     "name": "Te Quero",
-     "swatch": {
-      "type": "image",
-      "image": "f76015c1bf62bf70"
-     },
-     "sku": "943",
-     "price": 7580,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "f76015c1bf62bf70"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "2625389e9c016adf"
-     },
-     "sku": "943",
-     "price": 7580,
-     "sizes": [
-      "P",
-      "M",
-      "GG"
-     ],
-     "images": [
-      "2625389e9c016adf",
-      "f88113eace1add6a",
-      "77e2e79b38de25a9"
-     ]
-    }
-   ],
-   "images": [
-    "f0d6e175651d5da0"
-   ],
-   "order": 42
-  },
-  {
-   "id": "heisig-978-e9986b",
-   "slug": "conjunto-inteiro-rendado-base-de-esp-cal-978",
-   "name": "CONJUNTO INTEIRO RENDADO BASE DE ESP CAL RENDADA FIO - 738",
-   "sku": "978",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 7580,
-   "colors": [
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "d3dc77f43c6c3838"
-     },
-     "sku": "978 PRETO",
-     "price": 7580,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "d3dc77f43c6c3838",
-      "35b408f140e70d1d"
-     ]
-    },
-    {
-     "id": "sandia",
-     "name": "Sandia",
-     "swatch": {
-      "type": "image",
-      "image": "fb4507c1dd9ddef5"
-     },
-     "sku": "978 SANDIA",
-     "price": 7580,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "fb4507c1dd9ddef5",
-      "275eff3b41f49dc5"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 43
-  },
-  {
-   "id": "heisig-1065-33fcec",
-   "slug": "conj-alta-sustentacao-hotpaint-reforcado-cal-fio-1065",
-   "name": "CONJ ALTA SUSTENTACAO HOTPAINT REFORCADO CAL FIO DUPL PALA LARG",
-   "sku": "1065",
-   "category": "conjuntos",
-   "tags": [
-    "Lançamento"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 11833,
-   "colors": [
-    {
-     "id": "submarine",
-     "name": "Submarine",
-     "swatch": {
-      "type": "image",
-      "image": "5c520b03f11275c9"
-     },
-     "sku": "1065 SUBMARINE",
-     "price": 11833,
-     "sizes": [
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "5c520b03f11275c9",
-      "c204913e3e44e1ee",
-      "8484447d44afcc40"
-     ]
-    },
-    {
-     "id": "carmim",
-     "name": "Carmim",
-     "swatch": {
-      "type": "hex",
-      "value": "#712F26"
-     },
-     "sku": "1065 CARMIM",
-     "price": 11833,
-     "sizes": [
-      "M",
-      "GG"
-     ],
-     "images": [
-      "bee636da60ba6bdd",
-      "453ad5324592e1ac"
-     ]
-    },
-    {
-     "id": "mousse",
-     "name": "Mousse",
-     "swatch": {
-      "type": "image",
-      "image": "07d7f7bbab41592f"
-     },
-     "sku": "1065 MOUSSE",
-     "price": 11833,
-     "sizes": [
-      "M",
-      "GG"
-     ],
-     "images": [
-      "07d7f7bbab41592f",
-      "022ba2e869236ef3"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "02b06da4462fd9ef"
-     },
-     "sku": "1065 PRETO",
-     "price": 11833,
-     "sizes": [
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "02b06da4462fd9ef",
-      "7a0d5a5a561dafca"
-     ]
-    },
-    {
-     "id": "nude",
-     "name": "Nude",
-     "swatch": {
-      "type": "image",
-      "image": "3769a39dce968e0c"
-     },
-     "sku": "1065 NUDE",
-     "price": 11833,
-     "sizes": [
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "3769a39dce968e0c",
-      "25e9e9672cb3179f",
-      "d5973adbc0a18675",
-      "c52ace77cc848c2f",
-      "c2933e5ee0a7ccfc"
-     ]
-    },
-    {
-     "id": "chocolate",
-     "name": "Chocolate",
-     "swatch": {
-      "type": "image",
-      "image": "f60b61068b4d616a"
-     },
-     "sku": "1065 CHOCOLATE",
-     "price": 11833,
-     "sizes": [
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "f60b61068b4d616a",
-      "e817bc5b7ed23d41"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 46
+   "order": 55
   },
   {
    "id": "heisig-979-26b874",
@@ -2776,7 +3287,6 @@
      "sku": "979 DIVINO",
      "price": 9403,
      "sizes": [
-      "P",
       "G",
       "GG"
      ],
@@ -2837,7 +3347,56 @@
     }
    ],
    "images": [],
-   "order": 49
+   "order": 57
+  },
+  {
+   "id": "heisig-978-e9986b",
+   "slug": "conjunto-inteiro-rendado-base-de-esp-cal-978",
+   "name": "CONJUNTO INTEIRO RENDADO BASE DE ESP CAL RENDADA FIO - 738",
+   "sku": "978",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 7580,
+   "colors": [
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "d3dc77f43c6c3838"
+     },
+     "sku": "978 PRETO",
+     "price": 7580,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "d3dc77f43c6c3838",
+      "35b408f140e70d1d"
+     ]
+    },
+    {
+     "id": "sandia",
+     "name": "Sandia",
+     "swatch": {
+      "type": "image",
+      "image": "fb4507c1dd9ddef5"
+     },
+     "sku": "978 SANDIA",
+     "price": 7580,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "fb4507c1dd9ddef5",
+      "275eff3b41f49dc5"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 63
   },
   {
    "id": "heisig-981-preto-xadrez-48bf27",
@@ -2871,81 +3430,13 @@
     }
    ],
    "images": [],
-   "order": 52
+   "order": 64
   },
   {
-   "id": "heisig-978-te-quiero-38d6f1",
-   "slug": "conjunto-inteiro-rendado-base-de-esp-cal-978-te-quiero",
-   "name": "CONJUNTO INTEIRO RENDADO BASE DE ESP CAL RENDADA FIO - 738",
-   "sku": "978 TE QUIERO",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 7580,
-   "colors": [
-    {
-     "id": "te-quero",
-     "name": "Te Quero",
-     "swatch": {
-      "type": "image",
-      "image": "44031a3c48433944"
-     },
-     "sku": "978 TE QUIERO",
-     "price": 7580,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "44031a3c48433944",
-      "795fdeedf3762e31"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 55
-  },
-  {
-   "id": "heisig-989-te-quiero-eb10fe",
-   "slug": "sout-preg-bj-nadador-tiras-cost-cal-989-te-quiero",
-   "name": "SOUT PREG BJ NADADOR TIRAS COST CAL DUP TEC - 263",
-   "sku": "989 TE QUIERO",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8491,
-   "colors": [
-    {
-     "id": "te-quero",
-     "name": "Te Quero",
-     "swatch": {
-      "type": "image",
-      "image": "64580de754c8fbbb"
-     },
-     "sku": "989 TE QUIERO",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "64580de754c8fbbb",
-      "1d03b52977e9ef7c",
-      "fb65fa3948836204"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 57
-  },
-  {
-   "id": "heisig-981-algodao-doce-652104",
-   "slug": "baby-doll-suede-alca-fina-981-algodao-doce",
+   "id": "heisig-981-azul-mar-agua-de-cheiro-e90a68",
+   "slug": "baby-doll-suede-alca-fina-981-azul-mar-agua-de-cheiro",
    "name": "BABY DOLL SUEDE ALCA FINA",
-   "sku": "981 ALGODÃO DOCE",
+   "sku": "981 AZUL MAR AGUA DE CHEIRO",
    "category": "pijamas",
    "tags": [],
    "line": "ousada",
@@ -2953,13 +3444,13 @@
    "priceFrom": 8658,
    "colors": [
     {
-     "id": "algodao-doce",
-     "name": "Algodão Doce.",
+     "id": "azul-mar-agua-de-cheiro",
+     "name": "Azul Mar/Agua De Cheiro",
      "swatch": {
       "type": "image",
-      "image": "e61f2f598f0b8bb4"
+      "image": "10e29e9995c09ed9"
      },
-     "sku": "981 ALGODÃO DOCE",
+     "sku": "981 AZUL MAR AGUA DE CHEIRO",
      "price": 8658,
      "sizes": [
       "P",
@@ -2968,12 +3459,12 @@
       "GG"
      ],
      "images": [
-      "e61f2f598f0b8bb4"
+      "10e29e9995c09ed9"
      ]
     }
    ],
    "images": [],
-   "order": 68
+   "order": 66
   },
   {
    "id": "heisig-981-flame-mousse-c22a0f",
@@ -3007,7 +3498,41 @@
     }
    ],
    "images": [],
-   "order": 70
+   "order": 68
+  },
+  {
+   "id": "heisig-981-algodao-doce-652104",
+   "slug": "baby-doll-suede-alca-fina-981-algodao-doce",
+   "name": "BABY DOLL SUEDE ALCA FINA",
+   "sku": "981 ALGODÃO DOCE",
+   "category": "pijamas",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8658,
+   "colors": [
+    {
+     "id": "algodao-doce",
+     "name": "Algodão Doce.",
+     "swatch": {
+      "type": "image",
+      "image": "e61f2f598f0b8bb4"
+     },
+     "sku": "981 ALGODÃO DOCE",
+     "price": 8658,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "e61f2f598f0b8bb4"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 82
   },
   {
    "id": "heisig-885-4fb576",
@@ -3065,7 +3590,40 @@
     }
    ],
    "images": [],
-   "order": 83
+   "order": 94
+  },
+  {
+   "id": "heisig-740-bd080e",
+   "slug": "sout-base-esp-detalhe-renda-cal-calesson-740",
+   "name": "SOUT BASE ESP DETALHE RENDA CAL CALESSON DETALHE RENDA",
+   "sku": "740",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 8187,
+   "colors": [
+    {
+     "id": "sun-kisses",
+     "name": "Sun Kisses",
+     "swatch": {
+      "type": "image",
+      "image": "81303bd194ae6cc1"
+     },
+     "sku": "740 SUN KISSES",
+     "price": 8187,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "81303bd194ae6cc1",
+      "d5885400f46f558c",
+      "76925ba5ebe8e259"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 96
   },
   {
    "id": "heisig-1055-0fc091",
@@ -3145,11 +3703,11 @@
    "images": [
     "2215b44e1f294eea"
    ],
-   "order": 85
+   "order": 97
   },
   {
    "id": "heisig-936-df1e55",
-   "slug": "cropped-tec-base-rend-bj-remov-cal-936",
+   "slug": "cropped-tec-base-rend-bj-remov-cal-936-2",
    "name": "CROPPED TEC BASE REND BJ REMOV CAL FIO DUPLO DET LAT RENDA",
    "sku": "936",
    "category": "sutias",
@@ -3320,7 +3878,7 @@
    "images": [
     "1b0f5bf7e1b7949f"
    ],
-   "order": 86
+   "order": 98
   },
   {
    "id": "heisig-945-13bfae",
@@ -3396,7 +3954,7 @@
    "images": [
     "5434ae2d4c12ac8d"
    ],
-   "order": 88
+   "order": 100
   },
   {
    "id": "heisig-805-9ffca9",
@@ -3577,7 +4135,7 @@
     "4c1ed7127f90abfc",
     "b804f814dab518ba"
    ],
-   "order": 89
+   "order": 101
   },
   {
    "id": "heisig-953-c0eafe",
@@ -3749,7 +4307,7 @@
     "19d0fb3308456464",
     "2c53557a43730f59"
    ],
-   "order": 90
+   "order": 102
   },
   {
    "id": "heisig-686-e30070",
@@ -3837,7 +4395,7 @@
     "35641402224dcf46",
     "8034c44de57acd79"
    ],
-   "order": 91
+   "order": 103
   },
   {
    "id": "heisig-888-9c12a2",
@@ -3907,7 +4465,7 @@
    "images": [
     "adbd0e8221a28dd9"
    ],
-   "order": 92
+   "order": 104
   },
   {
    "id": "heisig-991-315357",
@@ -4102,64 +4660,7 @@
     "bc1dae19c8d94c2b",
     "3fce091a9a563e3f"
    ],
-   "order": 93
-  },
-  {
-   "id": "heisig-1042-7d9202",
-   "slug": "sout-int-rendado-det-lateral-em-argola-1042",
-   "name": "SOUT INT RENDADO DET LATERAL EM ARGOLA CAL RENDADA DET EM TULE - 739",
-   "sku": "1042",
-   "category": "conjuntos",
-   "tags": [
-    "Lançamento"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 9099,
-   "colors": [
-    {
-     "id": "pink",
-     "name": "Pink",
-     "swatch": {
-      "type": "image",
-      "image": "2082fe4868547727"
-     },
-     "sku": "1042",
-     "price": 9099,
-     "sizes": [
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "2082fe4868547727",
-      "ef64b8d09326e104"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "c567d2b24c9c22ac"
-     },
-     "sku": "1042",
-     "price": 9099,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "c567d2b24c9c22ac"
-     ]
-    }
-   ],
-   "images": [
-    "2082fe4868547727"
-   ],
-   "order": 94
+   "order": 105
   },
   {
    "id": "heisig-1000-471920",
@@ -4256,7 +4757,7 @@
     "dfcc86765b14a84e",
     "2af6d1ed372e5190"
    ],
-   "order": 95
+   "order": 106
   },
   {
    "id": "heisig-974-8364c1",
@@ -4366,7 +4867,7 @@
     "249e45539d55f38c",
     "d18195b2aaa98ed3"
    ],
-   "order": 96
+   "order": 107
   },
   {
    "id": "heisig-976-021486",
@@ -4684,7 +5185,7 @@
     "84676283fd177ceb",
     "8065ff737ebbb914"
    ],
-   "order": 97
+   "order": 108
   },
   {
    "id": "heisig-944-ea6103",
@@ -4779,7 +5280,7 @@
    "images": [
     "816fd2244c4e503c"
    ],
-   "order": 98
+   "order": 109
   },
   {
    "id": "heisig-811-01dc69",
@@ -4928,7 +5429,7 @@
    "images": [
     "d91ec1cbfd9741e6"
    ],
-   "order": 99
+   "order": 110
   },
   {
    "id": "heisig-947-fe3300",
@@ -5003,7 +5504,7 @@
    "images": [
     "496a9c1609da8d7f"
    ],
-   "order": 100
+   "order": 111
   },
   {
    "id": "heisig-716-e83b35",
@@ -5094,7 +5595,7 @@
     "c9aca45a8b1536e3",
     "0bf514cf9a49c09d"
    ],
-   "order": 101
+   "order": 112
   },
   {
    "id": "heisig-917-93b6f7",
@@ -5194,7 +5695,7 @@
    "images": [
     "a5cd1f2d0c73df97"
    ],
-   "order": 102
+   "order": 113
   },
   {
    "id": "heisig-1034-5b02e1",
@@ -5287,7 +5788,7 @@
    "images": [
     "c082708a7f5628d4"
    ],
-   "order": 103
+   "order": 114
   },
   {
    "id": "heisig-1075-apaga-meu-fogo-5d1288",
@@ -5320,7 +5821,7 @@
     }
    ],
    "images": [],
-   "order": 104
+   "order": 115
   },
   {
    "id": "heisig-819-25a463",
@@ -5374,7 +5875,7 @@
     "9ad331e591cb0c72",
     "bb8adc39d7ed7d15"
    ],
-   "order": 105
+   "order": 116
   },
   {
    "id": "heisig-1072-eb8f0f",
@@ -5409,7 +5910,7 @@
     }
    ],
    "images": [],
-   "order": 106
+   "order": 117
   },
   {
    "id": "heisig-1072-e0ffc2",
@@ -5444,7 +5945,7 @@
     }
    ],
    "images": [],
-   "order": 107
+   "order": 118
   },
   {
    "id": "heisig-1072-73586a",
@@ -5479,7 +5980,7 @@
     }
    ],
    "images": [],
-   "order": 108
+   "order": 119
   },
   {
    "id": "heisig-1072-a4fbfb",
@@ -5513,7 +6014,7 @@
     }
    ],
    "images": [],
-   "order": 109
+   "order": 120
   },
   {
    "id": "heisig-1072-e62a0b",
@@ -5548,7 +6049,7 @@
     }
    ],
    "images": [],
-   "order": 110
+   "order": 121
   },
   {
    "id": "heisig-1072-cd06c7",
@@ -5583,7 +6084,7 @@
     }
    ],
    "images": [],
-   "order": 111
+   "order": 122
   },
   {
    "id": "heisig-1072-4499ca",
@@ -5618,7 +6119,7 @@
     }
    ],
    "images": [],
-   "order": 112
+   "order": 123
   },
   {
    "id": "heisig-880-e8ff8b",
@@ -5710,7 +6211,7 @@
     "2d1f12ba8f7b5057",
     "d6e16ff532233349"
    ],
-   "order": 113
+   "order": 124
   },
   {
    "id": "heisig-048-e3613b",
@@ -5861,7 +6362,7 @@
    "images": [
     "0aecef71f137efe4"
    ],
-   "order": 114
+   "order": 125
   },
   {
    "id": "heisig-758-6c5e69",
@@ -5958,7 +6459,7 @@
    "images": [
     "9a3c5904c2194261"
    ],
-   "order": 115
+   "order": 126
   },
   {
    "id": "heisig-757-d8c4cf",
@@ -6002,7 +6503,6 @@
      "sku": "757",
      "price": 8491,
      "sizes": [
-      "M",
       "GG"
      ],
      "images": [
@@ -6039,7 +6539,6 @@
      "sku": "757",
      "price": 8491,
      "sizes": [
-      "P",
       "M",
       "GG"
      ],
@@ -6055,7 +6554,7 @@
     "187112107e55d9fe",
     "a9d8d77fdf314b85"
    ],
-   "order": 116
+   "order": 127
   },
   {
    "id": "heisig-003-8c9149",
@@ -6296,7 +6795,7 @@
     "682a920802b5fafb",
     "93d71bc00d66bd9d"
    ],
-   "order": 117
+   "order": 128
   },
   {
    "id": "heisig-604-439d94",
@@ -6599,7 +7098,7 @@
     "0017306089dae58c",
     "62ae8f973780e25e"
    ],
-   "order": 118
+   "order": 129
   },
   {
    "id": "heisig-806-1d47a5",
@@ -6687,7 +7186,7 @@
    "images": [
     "fdc1d2e4046fc4c0"
    ],
-   "order": 119
+   "order": 130
   },
   {
    "id": "heisig-506-1af574",
@@ -6782,7 +7281,6 @@
      "sku": "506",
      "price": 6668,
      "sizes": [
-      "M",
       "G",
       "GG"
      ],
@@ -6884,7 +7382,7 @@
     "25b6efeeb99d6950",
     "8dc6a6656c720c7a"
    ],
-   "order": 120
+   "order": 131
   },
   {
    "id": "heisig-004-8d20f2",
@@ -7175,7 +7673,7 @@
     "8e5f3adf9a2c9273",
     "9e9d8091b717d93d"
    ],
-   "order": 121
+   "order": 132
   },
   {
    "id": "heisig-132-83de09",
@@ -7360,7 +7858,7 @@
     "821a1e16190afa54",
     "1c89b696f5d8fa02"
    ],
-   "order": 122
+   "order": 133
   },
   {
    "id": "heisig-794-dd5627",
@@ -7458,7 +7956,7 @@
    "images": [
     "f168a793e97355ce"
    ],
-   "order": 123
+   "order": 134
   },
   {
    "id": "heisig-878-274cb5",
@@ -7540,8 +8038,7 @@
      "price": 6820,
      "sizes": [
       "P",
-      "M",
-      "G"
+      "M"
      ],
      "images": [
       "ae3e2cbc722b5306",
@@ -7554,7 +8051,7 @@
     "ae3e2cbc722b5306",
     "20fc8b82e93a3920"
    ],
-   "order": 125
+   "order": 136
   },
   {
    "id": "heisig-175-6977fa",
@@ -7801,7 +8298,7 @@
     "ca43a18e3645890b",
     "1a9f2d9c8ac26f00"
    ],
-   "order": 126
+   "order": 137
   },
   {
    "id": "heisig-995-81fa64",
@@ -7900,7 +8397,7 @@
    "images": [
     "dbd775ce85df2cd4"
    ],
-   "order": 127
+   "order": 138
   },
   {
    "id": "heisig-1054-ca95a7",
@@ -8013,7 +8510,6 @@
      "sku": "1054 CREME DE PAPAYA",
      "price": 12998,
      "sizes": [
-      "P",
       "M",
       "GG"
      ],
@@ -8093,7 +8589,7 @@
     }
    ],
    "images": [],
-   "order": 128
+   "order": 139
   },
   {
    "id": "heisig-1069-8499e6",
@@ -8233,7 +8729,7 @@
     }
    ],
    "images": [],
-   "order": 131
+   "order": 142
   },
   {
    "id": "heisig-1069-est-preto-b894d5",
@@ -8267,7 +8763,7 @@
     }
    ],
    "images": [],
-   "order": 136
+   "order": 147
   },
   {
    "id": "heisig-1069-5557b6",
@@ -8299,7 +8795,7 @@
     }
    ],
    "images": [],
-   "order": 141
+   "order": 152
   },
   {
    "id": "heisig-1070-ebad0c",
@@ -8420,7 +8916,87 @@
     }
    ],
    "images": [],
-   "order": 146
+   "order": 157
+  },
+  {
+   "id": "heisig-797-e6b701",
+   "slug": "espartilho-em-tule-detalhe-em-renda-797",
+   "name": "ESPARTILHO EM TULE DETALHE EM RENDA",
+   "sku": "797",
+   "category": "bodies",
+   "tags": [
+    "Sensual"
+   ],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 16694,
+   "colors": [
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "783e08c790374413"
+     },
+     "sku": "797 PRETO",
+     "price": 16694,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "783e08c790374413",
+      "5507008aa7813a86",
+      "db8dc3e4e80a67a4",
+      "76c5fd3ba1077746",
+      "225d23eef81c0224"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "28903b4400d4ee0a"
+     },
+     "sku": "797 RUBI",
+     "price": 16694,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "28903b4400d4ee0a",
+      "b5eb747bdb50ae90"
+     ]
+    },
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "797 BRANCO",
+     "price": 16694,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "aa211b73c233af00",
+      "24b8830c5c16f6d4"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 163
   },
   {
    "id": "heisig-1067-400a3d",
@@ -8504,123 +9080,7 @@
     }
    ],
    "images": [],
-   "order": 152
-  },
-  {
-   "id": "heisig-797-e6b701",
-   "slug": "espartilho-em-tule-detalhe-em-renda-797",
-   "name": "ESPARTILHO EM TULE DETALHE EM RENDA",
-   "sku": "797",
-   "category": "bodies",
-   "tags": [
-    "Sensual"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 16694,
-   "colors": [
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "28903b4400d4ee0a"
-     },
-     "sku": "797 RUBI",
-     "price": 16694,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "28903b4400d4ee0a",
-      "b5eb747bdb50ae90"
-     ]
-    },
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "797 BRANCO",
-     "price": 16694,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "aa211b73c233af00",
-      "24b8830c5c16f6d4"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "783e08c790374413"
-     },
-     "sku": "797 PRETO",
-     "price": 16694,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "783e08c790374413",
-      "5507008aa7813a86",
-      "db8dc3e4e80a67a4",
-      "76c5fd3ba1077746",
-      "225d23eef81c0224"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 157
-  },
-  {
-   "id": "heisig-797-te-queiro-408a80",
-   "slug": "espartilho-em-tule-detalhe-em-renda-797-te-queiro",
-   "name": "ESPARTILHO EM TULE DETALHE EM RENDA",
-   "sku": "797 TE QUEIRO",
-   "category": "bodies",
-   "tags": [
-    "Sensual"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 16694,
-   "colors": [
-    {
-     "id": "te-quero",
-     "name": "Te Quero",
-     "swatch": {
-      "type": "image",
-      "image": "5c8556fb7b102abc"
-     },
-     "sku": "797 TE QUEIRO",
-     "price": 16694,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "5c8556fb7b102abc"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 159
+   "order": 164
   },
   {
    "id": "heisig-932-00e7ef",
@@ -8700,7 +9160,7 @@
    "images": [
     "8e655afce0f8b64c"
    ],
-   "order": 161
+   "order": 165
   },
   {
    "id": "heisig-931-4f6685",
@@ -8744,8 +9204,7 @@
      "sku": "931",
      "price": 6488,
      "sizes": [
-      "P",
-      "GG"
+      "P"
      ],
      "images": [
       "0c59aa39763a8894",
@@ -8757,7 +9216,7 @@
    "images": [
     "0c59aa39763a8894"
    ],
-   "order": 162
+   "order": 167
   },
   {
    "id": "heisig-930-8f0219",
@@ -8816,7 +9275,7 @@
    "images": [
     "7dafa117e4557672"
    ],
-   "order": 163
+   "order": 169
   },
   {
    "id": "heisig-933-f57b26",
@@ -8893,7 +9352,7 @@
    "images": [
     "8d717122bebd88bb"
    ],
-   "order": 164
+   "order": 172
   },
   {
    "id": "heisig-1056-c2abcc",
@@ -8969,7 +9428,7 @@
     "74a659f97b245ea1",
     "22851fa19394fcf9"
    ],
-   "order": 165
+   "order": 174
   },
   {
    "id": "heisig-1076-faz-o-pix-09daf5",
@@ -9004,7 +9463,7 @@
     }
    ],
    "images": [],
-   "order": 166
+   "order": 176
   },
   {
    "id": "heisig-941-10d32e",
@@ -9076,7 +9535,7 @@
    "images": [
     "0a4584f550ed8942"
    ],
-   "order": 167
+   "order": 177
   },
   {
    "id": "heisig-1077-safada-ef0f21",
@@ -9127,7 +9586,7 @@
     "15bbb9d4a9c75c1d",
     "da5f59694c10d4fb"
    ],
-   "order": 168
+   "order": 178
   },
   {
    "id": "heisig-801-abae7a",
@@ -9207,7 +9666,7 @@
     "42392e46485d40b7",
     "5eb3a6aaf60bfcbb"
    ],
-   "order": 169
+   "order": 179
   },
   {
    "id": "heisig-940-d0b4d3",
@@ -9303,7 +9762,7 @@
     "b44710044e2f28e6",
     "aa961e7d4c72ff62"
    ],
-   "order": 170
+   "order": 180
   },
   {
    "id": "heisig-808-74629f",
@@ -9405,7 +9864,7 @@
     "9d7f70d1b6fcf209",
     "22785f7997afb063"
    ],
-   "order": 171
+   "order": 181
   },
   {
    "id": "heisig-809-1990f5",
@@ -9487,7 +9946,7 @@
    "images": [
     "b95b6c5648477936"
    ],
-   "order": 172
+   "order": 182
   },
   {
    "id": "heisig-766-9b3943",
@@ -9564,7 +10023,7 @@
     "9bbddd3148daec66",
     "f48bb1cec000417e"
    ],
-   "order": 173
+   "order": 183
   },
   {
    "id": "heisig-889-3e0c21",
@@ -9641,7 +10100,7 @@
    "images": [
     "0fcc928a33d3a242"
    ],
-   "order": 174
+   "order": 184
   },
   {
    "id": "heisig-938-21902a",
@@ -9716,7 +10175,7 @@
    "images": [
     "933b613f430618a9"
    ],
-   "order": 175
+   "order": 185
   },
   {
    "id": "heisig-934-907a6a",
@@ -9795,7 +10254,7 @@
    "images": [
     "0ba898891876dd86"
    ],
-   "order": 177
+   "order": 187
   },
   {
    "id": "heisig-939-36c06a",
@@ -9873,207 +10332,7 @@
    "images": [
     "5d42364fc4ff4838"
    ],
-   "order": 178
-  },
-  {
-   "id": "heisig-778-a7b985",
-   "slug": "conjunto-plissado-detalhe-em-renda-cal-lateral-778",
-   "name": "CONJUNTO PLISSADO DETALHE EM RENDA CAL LATERAL EM RENDA FIO DUPLO",
-   "sku": "778",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8491,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "a65fb70c0ba69e21"
-     },
-     "sku": "778 SUN KISSES",
-     "price": 10010,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "a65fb70c0ba69e21",
-      "c9d4da69d7273fe3",
-      "6e69ce04858dd5cf"
-     ]
-    },
-    {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "6edc60a60546b79a"
-     },
-     "sku": "778 AZUL BEBE",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "6edc60a60546b79a",
-      "982a9762fd49cd77"
-     ]
-    },
-    {
-     "id": "odalisca",
-     "name": "Odalisca",
-     "swatch": {
-      "type": "image",
-      "image": "e88a02f5b313722c"
-     },
-     "sku": "778 ODALISCA",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "e88a02f5b313722c",
-      "70408def13600208"
-     ]
-    },
-    {
-     "id": "rosewood",
-     "name": "Rosewood",
-     "swatch": {
-      "type": "image",
-      "image": "6440d103c2fc05d6"
-     },
-     "sku": "778 ROSEWOOD",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "6440d103c2fc05d6",
-      "e916a277b9965d41"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "378dc5cc605d7d0f"
-     },
-     "sku": "778",
-     "price": 8491,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "378dc5cc605d7d0f",
-      "f328e40c8980501a",
-      "3eaf00f42bc2277b"
-     ]
-    },
-    {
-     "id": "pantera",
-     "name": "Pantera",
-     "swatch": {
-      "type": "image",
-      "image": "f6b7f71cc384c019"
-     },
-     "sku": "778",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "f6b7f71cc384c019"
-     ]
-    },
-    {
-     "id": "azulejo",
-     "name": "Azulejo",
-     "swatch": {
-      "type": "image",
-      "image": "9c27795c85c4bb16"
-     },
-     "sku": "778",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "9c27795c85c4bb16"
-     ]
-    },
-    {
-     "id": "heranca",
-     "name": "Herança",
-     "swatch": {
-      "type": "image",
-      "image": "e5ccc22fce3f8b1f"
-     },
-     "sku": "778",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "e5ccc22fce3f8b1f"
-     ]
-    },
-    {
-     "id": "lichia",
-     "name": "Lichia",
-     "swatch": {
-      "type": "image",
-      "image": "00f112337c762053"
-     },
-     "sku": "778",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "00f112337c762053"
-     ]
-    },
-    {
-     "id": "menta",
-     "name": "Menta",
-     "swatch": {
-      "type": "image",
-      "image": "3eef7921ac1c0f13"
-     },
-     "sku": "778",
-     "price": 8491,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "3eef7921ac1c0f13"
-     ]
-    }
-   ],
-   "images": [
-    "378dc5cc605d7d0f",
-    "4e7716ffa636921e"
-   ],
-   "order": 179
+   "order": 188
   },
   {
    "id": "heisig-937-5a28e2",
@@ -10151,7 +10410,7 @@
    "images": [
     "a95e5296b0c0e571"
    ],
-   "order": 184
+   "order": 193
   },
   {
    "id": "heisig-785-c45cd8",
@@ -10246,7 +10505,7 @@
     "8e67c349dc9e8712",
     "20bce626cbe9d61a"
    ],
-   "order": 185
+   "order": 194
   },
   {
    "id": "heisig-798-05005a",
@@ -10269,7 +10528,6 @@
      "sku": "798",
      "price": 6972,
      "sizes": [
-      "P",
       "M",
       "G",
       "GG"
@@ -10345,7 +10603,7 @@
    "images": [
     "9331c245a01b66f5"
    ],
-   "order": 188
+   "order": 197
   },
   {
    "id": "heisig-765-af8d7e",
@@ -10421,7 +10679,7 @@
    "images": [
     "4c15d623045a951f"
    ],
-   "order": 189
+   "order": 198
   },
   {
    "id": "heisig-820-230c14",
@@ -10482,7 +10740,7 @@
     "f73f9b42caf3d152",
     "93653bcfcf9e39a3"
    ],
-   "order": 190
+   "order": 199
   },
   {
    "id": "heisig-858-cd0f8c",
@@ -10561,7 +10819,7 @@
    "images": [
     "19289901af1eb44f"
    ],
-   "order": 191
+   "order": 200
   },
   {
    "id": "heisig-814-ea2291",
@@ -10641,7 +10899,7 @@
    "images": [
     "a434d7a552556fe7"
    ],
-   "order": 192
+   "order": 201
   },
   {
    "id": "heisig-793-a70d5b",
@@ -10738,7 +10996,7 @@
    "images": [
     "fed7f8df84586594"
    ],
-   "order": 193
+   "order": 202
   },
   {
    "id": "heisig-804-ea6281",
@@ -10808,7 +11066,7 @@
    "images": [
     "dafe483dd22a858a"
    ],
-   "order": 194
+   "order": 203
   },
   {
    "id": "heisig-817-94bed2",
@@ -10841,7 +11099,7 @@
     }
    ],
    "images": [],
-   "order": 195
+   "order": 204
   },
   {
    "id": "heisig-1057-2d3c21",
@@ -10901,7 +11159,7 @@
     "3dcf0f1c9176c3de",
     "a4c2ae38f597e97b"
    ],
-   "order": 196
+   "order": 205
   },
   {
    "id": "heisig-1058-7ff80a",
@@ -10998,7 +11256,7 @@
    "images": [
     "9d564bd45363f34a"
    ],
-   "order": 197
+   "order": 206
   },
   {
    "id": "heisig-764-b48416",
@@ -11126,7 +11384,7 @@
    "images": [
     "25f8736ab2f6919a"
    ],
-   "order": 198
+   "order": 207
   },
   {
    "id": "heisig-948-9b531a",
@@ -11200,7 +11458,7 @@
    "images": [
     "afd1d14fd492852c"
    ],
-   "order": 199
+   "order": 208
   },
   {
    "id": "heisig-1059-365f39",
@@ -11277,7 +11535,7 @@
     }
    ],
    "images": [],
-   "order": 200
+   "order": 209
   },
   {
    "id": "heisig-1060-3fa98d",
@@ -11310,7 +11568,7 @@
     }
    ],
    "images": [],
-   "order": 203
+   "order": 212
   },
   {
    "id": "heisig-1061-c9061c",
@@ -11346,7 +11604,7 @@
     }
    ],
    "images": [],
-   "order": 204
+   "order": 213
   },
   {
    "id": "heisig-1080-come-gostoso-6ff6ba",
@@ -11379,7 +11637,7 @@
     }
    ],
    "images": [],
-   "order": 205
+   "order": 214
   },
   {
    "id": "heisig-1062-e6e277",
@@ -11415,7 +11673,7 @@
     }
    ],
    "images": [],
-   "order": 206
+   "order": 215
   },
   {
    "id": "heisig-1081-me-fode-aad586",
@@ -11464,7 +11722,7 @@
    "images": [
     "487c3e64b2404d2b"
    ],
-   "order": 207
+   "order": 216
   },
   {
    "id": "heisig-1051-d015f9",
@@ -11487,8 +11745,7 @@
      "sku": "1051",
      "price": 6488,
      "sizes": [
-      "P",
-      "M"
+      "P"
      ],
      "images": [
       "c11fc10a914fea64",
@@ -11552,7 +11809,7 @@
    "images": [
     "39060a92a37eda30"
    ],
-   "order": 208
+   "order": 217
   },
   {
    "id": "heisig-922-7f712e",
@@ -11650,7 +11907,7 @@
     "8bdce1483c0e8c0e",
     "a6ebe3da7bbb40ed"
    ],
-   "order": 209
+   "order": 218
   },
   {
    "id": "heisig-1084-putinha-05ab9c",
@@ -11699,7 +11956,7 @@
    "images": [
     "bc919ad51c082cab"
    ],
-   "order": 210
+   "order": 219
   },
   {
    "id": "heisig-990-e85500",
@@ -11770,7 +12027,7 @@
     "e06066f73931fef1",
     "8a98b645d801962e"
    ],
-   "order": 211
+   "order": 220
   },
   {
    "id": "heisig-1085-sou-sua-cbb00d",
@@ -11819,7 +12076,7 @@
    "images": [
     "fe4c6be244e3a2f9"
    ],
-   "order": 212
+   "order": 221
   },
   {
    "id": "heisig-1074-b2176b",
@@ -11852,7 +12109,7 @@
     }
    ],
    "images": [],
-   "order": 213
+   "order": 222
   },
   {
    "id": "heisig-1087-tarada-935a25",
@@ -11885,7 +12142,7 @@
     }
    ],
    "images": [],
-   "order": 214
+   "order": 223
   },
   {
    "id": "heisig-1079-toda-sua-a2fbb9",
@@ -11919,7 +12176,7 @@
     }
    ],
    "images": [],
-   "order": 215
+   "order": 224
   },
   {
    "id": "heisig-1082-me-chupa-0c31b7",
@@ -11952,7 +12209,7 @@
     }
    ],
    "images": [],
-   "order": 216
+   "order": 225
   },
   {
    "id": "heisig-1088-usa-e-abusa-32685e",
@@ -11985,7 +12242,7 @@
     }
    ],
    "images": [],
-   "order": 217
+   "order": 226
   },
   {
    "id": "heisig-1092-fode-gostoso-bfaa1a",
@@ -12018,7 +12275,7 @@
     }
    ],
    "images": [],
-   "order": 218
+   "order": 227
   },
   {
    "id": "heisig-1094-cu-ta-on-5df550",
@@ -12051,7 +12308,7 @@
     }
    ],
    "images": [],
-   "order": 219
+   "order": 228
   },
   {
    "id": "heisig-007-b79d8c",
@@ -12083,7 +12340,7 @@
     }
    ],
    "images": [],
-   "order": 220
+   "order": 229
   },
   {
    "id": "heisig-914-510d78",
@@ -12167,7 +12424,7 @@
     "ead64b0c53090354",
     "cd52067050b2718e"
    ],
-   "order": 221
+   "order": 230
   },
   {
    "id": "heisig-006-779ce0",
@@ -12200,7 +12457,7 @@
     }
    ],
    "images": [],
-   "order": 222
+   "order": 231
   },
   {
    "id": "heisig-697-e6f972",
@@ -12290,7 +12547,7 @@
    "images": [
     "e43da0d592503493"
    ],
-   "order": 223
+   "order": 232
   },
   {
    "id": "heisig-005-a9a61e",
@@ -12323,7 +12580,7 @@
     }
    ],
    "images": [],
-   "order": 224
+   "order": 233
   },
   {
    "id": "heisig-915-480747",
@@ -12427,7 +12684,7 @@
     "618fb920de37e575",
     "a0655778f9cf026e"
    ],
-   "order": 225
+   "order": 234
   },
   {
    "id": "heisig-704-a15681",
@@ -12543,7 +12800,7 @@
     "74ea945026f04e60",
     "cdd33b6119c3a5bf"
    ],
-   "order": 226
+   "order": 235
   },
   {
    "id": "heisig-1068-1dcf6e",
@@ -12577,7 +12834,7 @@
     }
    ],
    "images": [],
-   "order": 227
+   "order": 236
   },
   {
    "id": "heisig-964-0dc607",
@@ -12696,7 +12953,7 @@
     "33c78b79b30e199a",
     "84569e5ddac1171f"
    ],
-   "order": 228
+   "order": 237
   },
   {
    "id": "heisig-916-8bf86d",
@@ -12801,7 +13058,7 @@
     "e9c6cb39b9d189fa",
     "5f22223e4ee631f1"
    ],
-   "order": 229
+   "order": 238
   },
   {
    "id": "heisig-918-b1b034",
@@ -12896,7 +13153,7 @@
     "5b152866bc1723d4",
     "603cdd3d4a0b6e26"
    ],
-   "order": 230
+   "order": 239
   },
   {
    "id": "heisig-980-f363a6",
@@ -12974,7 +13231,7 @@
    "images": [
     "0ee951ca370036a0"
    ],
-   "order": 231
+   "order": 240
   },
   {
    "id": "heisig-963-c55e72",
@@ -13053,7 +13310,7 @@
     "ee458b6e0c63a22c",
     "191fd2c676a2fb1e"
    ],
-   "order": 232
+   "order": 241
   },
   {
    "id": "heisig-731-77cb95",
@@ -13136,212 +13393,7 @@
    "images": [
     "40941af5f8d24df4"
    ],
-   "order": 233
-  },
-  {
-   "id": "heisig-460-a69715",
-   "slug": "sout-base-esp-ren-3-prega-bj-460",
-   "name": "SOUT BASE ESP REN 3 PREGA BJ CAL FIO REN PREGA FRENT -SUN KISSES",
-   "sku": "460",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 10618,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "baaa114a1fcedcc8"
-     },
-     "sku": "460 SUN KISSES",
-     "price": 10618,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "baaa114a1fcedcc8",
-      "4f3c8b22b85ad63c"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 234
-  },
-  {
-   "id": "heisig-946-8f5be2",
-   "slug": "sout-rend-det-tec-bj-abert-cost-946",
-   "name": "SOUT REND DET TEC BJ ABERT COST CAL REND C REGULAGEM - SUN KISSES",
-   "sku": "946",
-   "category": "sutias",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 10010,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "982e624d8c14d044"
-     },
-     "sku": "946 SUN KISSES",
-     "price": 10010,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "982e624d8c14d044",
-      "4ead05b5498a126c"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 235
-  },
-  {
-   "id": "heisig-936-884576",
-   "slug": "cropped-tec-base-rend-bj-remov-cal-936-2",
-   "name": "CROPPED TEC BASE REND BJ REMOV CAL FIO DUPLO DET LAT RENDA- SUN KISSES",
-   "sku": "936",
-   "category": "sutias",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 10770,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "c3c7bd063a4f6140"
-     },
-     "sku": "936 SUN KISSES",
-     "price": 10770,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "c3c7bd063a4f6140",
-      "e2500ce21d9d58a5"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 236
-  },
-  {
-   "id": "heisig-604-268322",
-   "slug": "sout-basico-meio-trancado-c-elast-na-604",
-   "name": "SOUT BASICO MEIO TRANCADO C ELAST NA BASE CAL PALA CINTU - SUNKISSES",
-   "sku": "604",
-   "category": "conjuntos",
-   "tags": [
-    "Básico"
-   ],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8643,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "c9519de0ab28f1da"
-     },
-     "sku": "604 SUN KISSES",
-     "price": 8643,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "c9519de0ab28f1da",
-      "a393361dccdfd69d"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 237
-  },
-  {
-   "id": "heisig-884-2fc677",
-   "slug": "sout-s-bj-rendado-cal-rendada-frente-884",
-   "name": "SOUT S BJ RENDADO CAL RENDADA FRENTE ATRAS FIO DUPLO DE REGULAGEM",
-   "sku": "884",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 9251,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "21dcb932a7e6cf77"
-     },
-     "sku": "884 SUN KISSES",
-     "price": 9251,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "21dcb932a7e6cf77",
-      "94de20c75bc661d7",
-      "b555b905f65daafb"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 238
-  },
-  {
-   "id": "heisig-740-bd080e",
-   "slug": "sout-base-esp-detalhe-renda-cal-calesson-740",
-   "name": "SOUT BASE ESP DETALHE RENDA CAL CALESSON DETALHE RENDA",
-   "sku": "740",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 8187,
-   "colors": [
-    {
-     "id": "sun-kisses",
-     "name": "Sun Kisses",
-     "swatch": {
-      "type": "image",
-      "image": "81303bd194ae6cc1"
-     },
-     "sku": "740 SUN KISSES",
-     "price": 8187,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "81303bd194ae6cc1",
-      "d5885400f46f558c",
-      "76925ba5ebe8e259"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 239
+   "order": 242
   },
   {
    "id": "heisig-616-198e0b",
@@ -13872,7 +13924,7 @@
     "9c0ae9570172960f",
     "48ca19570816588e"
    ],
-   "order": 240
+   "order": 243
   },
   {
    "id": "heisig-768-7c94e1",
@@ -13917,6 +13969,24 @@
      ],
      "images": [
       "3e26cb2042cad55e"
+     ]
+    },
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "3325ee2975379598"
+     },
+     "sku": "768",
+     "price": 3327,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "3325ee2975379598"
      ]
     },
     {
@@ -13975,6 +14045,24 @@
      ]
     },
     {
+     "id": "azul-marinho",
+     "name": "Azul Marinho",
+     "swatch": {
+      "type": "image",
+      "image": "8bbf5168f9adc119"
+     },
+     "sku": "768",
+     "price": 3327,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "8bbf5168f9adc119"
+     ]
+    },
+    {
      "id": "rubi",
      "name": "Rubi",
      "swatch": {
@@ -13988,6 +14076,24 @@
      ],
      "images": [
       "84aa54fd2ff3139c"
+     ]
+    },
+    {
+     "id": "flame",
+     "name": "Flame",
+     "swatch": {
+      "type": "image",
+      "image": "c45f04ce9c7c0168"
+     },
+     "sku": "768",
+     "price": 3327,
+     "sizes": [
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "c45f04ce9c7c0168"
      ]
     },
     {
@@ -14131,10 +14237,9 @@
     "0465aa75dea8e156",
     "5b5061f5e2bb0331",
     "5123ae4c7bc0a655",
-    "3325ee2975379598",
     "957a9f4477e534f0"
    ],
-   "order": 241
+   "order": 244
   },
   {
    "id": "heisig-237-81ddd5",
@@ -14403,7 +14508,7 @@
     "e85a0cb71aa9dc5c",
     "1833ac097b906cdd"
    ],
-   "order": 242
+   "order": 245
   },
   {
    "id": "heisig-157-a25463",
@@ -14592,7 +14697,7 @@
     "388c65e09f566246",
     "6fa0735d40bed64c"
    ],
-   "order": 243
+   "order": 246
   },
   {
    "id": "heisig-507-b11a6a",
@@ -14665,6 +14770,7 @@
      "sku": "507",
      "price": 2567,
      "sizes": [
+      "P",
       "M",
       "G",
       "GG"
@@ -14683,6 +14789,7 @@
      "sku": "507",
      "price": 2567,
      "sizes": [
+      "P",
       "M",
       "G",
       "GG"
@@ -14752,7 +14859,7 @@
     "d1c2526ffeefbc4c",
     "e796fc2c327f0c65"
    ],
-   "order": 244
+   "order": 247
   },
   {
    "id": "heisig-429-a67922",
@@ -15097,7 +15204,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -15113,7 +15219,7 @@
     "46c84af0844ca4e6",
     "23fba66d52359e10"
    ],
-   "order": 245
+   "order": 248
   },
   {
    "id": "heisig-610-f0e535",
@@ -15226,7 +15332,7 @@
     "5e64d51c86f3ab39",
     "f4002386632e7819"
    ],
-   "order": 246
+   "order": 249
   },
   {
    "id": "heisig-695-1b0c22",
@@ -15656,8 +15762,7 @@
      "sizes": [
       "P",
       "M",
-      "G",
-      "GG"
+      "G"
      ],
      "images": [
       "801acf7469833424"
@@ -15672,7 +15777,7 @@
     "f8eb0e10633194b2",
     "8aec195fa6667d0f"
    ],
-   "order": 247
+   "order": 250
   },
   {
    "id": "heisig-1045-102eb0",
@@ -15889,7 +15994,7 @@
     "1d92f8e7310d2c67",
     "feeb165994645d11"
    ],
-   "order": 248
+   "order": 251
   },
   {
    "id": "heisig-158-8eb74d",
@@ -16473,7 +16578,7 @@
     "bc2f10f8230b86da",
     "62f69810ed44d422"
    ],
-   "order": 249
+   "order": 252
   },
   {
    "id": "heisig-1045-569967",
@@ -16506,7 +16611,7 @@
     }
    ],
    "images": [],
-   "order": 250
+   "order": 253
   },
   {
    "id": "heisig-383-74ce3e",
@@ -16541,7 +16646,7 @@
     }
    ],
    "images": [],
-   "order": 251
+   "order": 254
   },
   {
    "id": "heisig-1044-81462d",
@@ -16564,8 +16669,7 @@
      "sku": "1044",
      "price": 3175,
      "sizes": [
-      "M",
-      "G"
+      "M"
      ],
      "images": []
     },
@@ -16707,8 +16811,7 @@
      "sku": "1044",
      "price": 3175,
      "sizes": [
-      "P",
-      "M"
+      "P"
      ],
      "images": [
       "3259ecd929aac5d2"
@@ -16756,7 +16859,7 @@
     "1cf2d08c4a995448",
     "08a8df5e10c4cca1"
    ],
-   "order": 252
+   "order": 255
   },
   {
    "id": "heisig-481-1e7bdc",
@@ -16839,7 +16942,7 @@
    "images": [
     "03a4428ea068f05d"
    ],
-   "order": 253
+   "order": 256
   },
   {
    "id": "heisig-746-1de4be",
@@ -17082,6 +17185,25 @@
      ]
     },
     {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "3bc1228160dcca2b"
+     },
+     "sku": "746",
+     "price": 3175,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "3bc1228160dcca2b"
+     ]
+    },
+    {
      "id": "odalisca",
      "name": "Odalisca",
      "swatch": {
@@ -17198,6 +17320,7 @@
      "price": 3175,
      "sizes": [
       "P",
+      "M",
       "GG"
      ],
      "images": [
@@ -17209,13 +17332,12 @@
     "eb7db7d3f3a4068d",
     "d2f864fa9d302468",
     "94950b28ed8b7cb9",
-    "3bc1228160dcca2b",
     "e0936766ad90e3af",
     "8e468424bf35bc2e",
     "716ebb59681b7a69",
     "39561d1d8bef98c5"
    ],
-   "order": 254
+   "order": 257
   },
   {
    "id": "heisig-792-667880",
@@ -17258,6 +17380,22 @@
       "M"
      ],
      "images": []
+    },
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "f4ae69a690823699"
+     },
+     "sku": "792",
+     "price": 3023,
+     "sizes": [
+      "M"
+     ],
+     "images": [
+      "f4ae69a690823699"
+     ]
     },
     {
      "id": "nude",
@@ -17371,22 +17509,6 @@
      ]
     },
     {
-     "id": "odalisca",
-     "name": "Odalisca",
-     "swatch": {
-      "type": "image",
-      "image": "2c48ea87fa38eee3"
-     },
-     "sku": "792",
-     "price": 3023,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "2c48ea87fa38eee3"
-     ]
-    },
-    {
      "id": "major",
      "name": "Major",
      "swatch": {
@@ -17493,13 +17615,14 @@
    "images": [
     "e0f84371ea63ae13",
     "020a617594ed4a7c",
+    "2c48ea87fa38eee3",
     "f0b478bf26264dd2",
     "be57e89a5e7c4290",
     "811251500775c121",
     "98c3666cb0447cd0",
     "76e7eb8b9118023b"
    ],
-   "order": 255
+   "order": 258
   },
   {
    "id": "heisig-605-d73bd4",
@@ -17698,7 +17821,7 @@
    "images": [
     "b82d93caa54053d4"
    ],
-   "order": 256
+   "order": 259
   },
   {
    "id": "heisig-060-22190d",
@@ -17777,12 +17900,31 @@
      "images": [
       "b80c792209fa4c1c"
      ]
+    },
+    {
+     "id": "major",
+     "name": "Major",
+     "swatch": {
+      "type": "image",
+      "image": "f91a602968e223cf"
+     },
+     "sku": "060",
+     "price": 2415,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "f91a602968e223cf"
+     ]
     }
    ],
    "images": [
     "f7e0b12ee3ee833e"
    ],
-   "order": 258
+   "order": 261
   },
   {
    "id": "heisig-076-04136a",
@@ -17906,7 +18048,7 @@
    "images": [
     "719fbae501bd2c7c"
    ],
-   "order": 259
+   "order": 262
   },
   {
    "id": "heisig-977-plus-size-dc2a06",
@@ -17944,7 +18086,7 @@
     }
    ],
    "images": [],
-   "order": 260
+   "order": 263
   },
   {
    "id": "heisig-758-plus-size-821c5f",
@@ -18029,7 +18171,7 @@
    "images": [
     "49f5ab873bd38d9d"
    ],
-   "order": 261
+   "order": 264
   },
   {
    "id": "heisig-782-plus-size-037634",
@@ -18145,7 +18287,7 @@
     "496a1beb37646dd2",
     "db1436c6ccd87df2"
    ],
-   "order": 262
+   "order": 265
   },
   {
    "id": "heisig-984-c17222",
@@ -18182,7 +18324,7 @@
     }
    ],
    "images": [],
-   "order": 263
+   "order": 266
   },
   {
    "id": "heisig-525-plus-size-1cf8a9",
@@ -18361,7 +18503,7 @@
     "b9b0d7cf6517023b",
     "6d26e22d900e34d0"
    ],
-   "order": 264
+   "order": 267
   },
   {
    "id": "heisig-744-plus-size-8d90dd",
@@ -18461,7 +18603,7 @@
     "5ed0ac8ba2ea8ca7",
     "70de0a79d14b8758"
    ],
-   "order": 265
+   "order": 268
   },
   {
    "id": "heisig-779-plus-size-7b5af2",
@@ -18487,7 +18629,6 @@
      "price": 10466,
      "sizes": [
       "48",
-      "50",
       "52",
       "54"
      ],
@@ -18558,7 +18699,7 @@
     "72e6b8a45d8435ec",
     "d80c3e96d986b318"
    ],
-   "order": 266
+   "order": 269
   },
   {
    "id": "heisig-745-plus-size-5a9289",
@@ -18667,7 +18808,7 @@
     "47d2ae9d9d126801",
     "d8dbf6aa3e9cc55a"
    ],
-   "order": 267
+   "order": 270
   },
   {
    "id": "heisig-352-plus-size-0f85ed",
@@ -18815,7 +18956,7 @@
     "f073f6c256c7d95e",
     "04fb1b6a2c302de2"
    ],
-   "order": 268
+   "order": 271
   },
   {
    "id": "heisig-369-plus-size-ff0080",
@@ -18974,7 +19115,7 @@
    "images": [
     "e7812f771fcbacb9"
    ],
-   "order": 269
+   "order": 272
   },
   {
    "id": "heisig-506-plus-size-a9b0aa",
@@ -19088,7 +19229,7 @@
     "4852da11713d5714",
     "6d6f9c73194458f2"
    ],
-   "order": 270
+   "order": 273
   },
   {
    "id": "heisig-112-plus-size-00f4fd",
@@ -19195,7 +19336,7 @@
     "c47ed0d6734c2c9a",
     "ee8ee576c94d24ad"
    ],
-   "order": 271
+   "order": 274
   },
   {
    "id": "heisig-077-09080e",
@@ -19338,7 +19479,7 @@
    "images": [
     "bf44798394bd1aed"
    ],
-   "order": 272
+   "order": 275
   },
   {
    "id": "heisig-777-plus-size-cbaeb5",
@@ -19373,7 +19514,7 @@
     }
    ],
    "images": [],
-   "order": 274
+   "order": 277
   },
   {
    "id": "heisig-969-plus-size-5d14c0",
@@ -19467,7 +19608,7 @@
    "images": [
     "663cfcd0a0649627"
    ],
-   "order": 275
+   "order": 278
   },
   {
    "id": "heisig-973-plus-size-3294b0",
@@ -19501,7 +19642,7 @@
     }
    ],
    "images": [],
-   "order": 276
+   "order": 279
   },
   {
    "id": "heisig-965-plus-size-9b487e",
@@ -19553,7 +19694,7 @@
     "b923f6bd1b4f081e",
     "12b5c8689cf53ba4"
    ],
-   "order": 277
+   "order": 280
   },
   {
    "id": "heisig-970-plus-size-66c04f",
@@ -19635,7 +19776,7 @@
     "9d3207a4abbab222",
     "f727a6bdf877352e"
    ],
-   "order": 278
+   "order": 281
   },
   {
    "id": "heisig-966-plus-size-18e809",
@@ -19717,7 +19858,7 @@
     "2f9afbd017314cc5",
     "7b7f5eb066167f08"
    ],
-   "order": 279
+   "order": 282
   },
   {
    "id": "heisig-971-plus-size-9bd139",
@@ -19796,7 +19937,7 @@
     "970fc85a34dd268d",
     "09f1a05d3259e8c9"
    ],
-   "order": 280
+   "order": 283
   },
   {
    "id": "heisig-968-plus-size-90022e",
@@ -19876,7 +20017,7 @@
     "48876b765bcfd287",
     "aac8af47a9bb5b95"
    ],
-   "order": 281
+   "order": 284
   },
   {
    "id": "heisig-972-plus-size-2f2f98",
@@ -19970,7 +20111,7 @@
    "images": [
     "029846385c5555a1"
    ],
-   "order": 282
+   "order": 285
   },
   {
    "id": "heisig-616-plus-size-9526e2",
@@ -20316,7 +20457,7 @@
     "95171fd5dce731bb",
     "be2b0c66da26e9ab"
    ],
-   "order": 283
+   "order": 286
   },
   {
    "id": "heisig-237-plus-size-644dba",
@@ -20551,7 +20692,7 @@
    "images": [
     "0d1b5c7968ec020f"
    ],
-   "order": 284
+   "order": 287
   },
   {
    "id": "heisig-695-plus-size-8b60e5",
@@ -20782,7 +20923,7 @@
     "210c2de57465cd6a",
     "4f5dc44faa66eb52"
    ],
-   "order": 285
+   "order": 288
   },
   {
    "id": "heisig-077-plus-size-a47634",
@@ -20816,7 +20957,7 @@
     }
    ],
    "images": [],
-   "order": 286
+   "order": 289
   },
   {
    "id": "heisig-746-plus-size-c71342",
@@ -21143,7 +21284,7 @@
     "ff12619c27f384df",
     "3c7d4db8227c3a0c"
    ],
-   "order": 287
+   "order": 290
   },
   {
    "id": "heisig-768-plus-size-30d22b",
@@ -21174,6 +21315,22 @@
       "54"
      ],
      "images": []
+    },
+    {
+     "id": "te-quero",
+     "name": "Te Quero",
+     "swatch": {
+      "type": "image",
+      "image": "f4ae69a690823699"
+     },
+     "sku": "768 - PLUS SIZE",
+     "price": 3782,
+     "sizes": [
+      "48"
+     ],
+     "images": [
+      "f4ae69a690823699"
+     ]
     },
     {
      "id": "nude",
@@ -21216,6 +21373,38 @@
      ]
     },
     {
+     "id": "azul-marinho",
+     "name": "Azul Marinho",
+     "swatch": {
+      "type": "image",
+      "image": "8bbf5168f9adc119"
+     },
+     "sku": "768 - PLUS SIZE",
+     "price": 3782,
+     "sizes": [
+      "48"
+     ],
+     "images": [
+      "8bbf5168f9adc119"
+     ]
+    },
+    {
+     "id": "flame",
+     "name": "Flame",
+     "swatch": {
+      "type": "image",
+      "image": "c45f04ce9c7c0168"
+     },
+     "sku": "768 - PLUS SIZE",
+     "price": 3782,
+     "sizes": [
+      "48"
+     ],
+     "images": [
+      "c45f04ce9c7c0168"
+     ]
+    },
+    {
      "id": "preto",
      "name": "Preto",
      "swatch": {
@@ -21254,7 +21443,7 @@
     "01d73bbe629a2c2f",
     "cc5ac4e69d15d495"
    ],
-   "order": 288
+   "order": 291
   },
   {
    "id": "heisig-954-eed5e4",
@@ -21325,7 +21514,7 @@
    "images": [
     "59bbbf62bd588f19"
    ],
-   "order": 289
+   "order": 292
   },
   {
    "id": "heisig-950-9e8a6f",
@@ -21384,7 +21573,7 @@
    "images": [
     "bfb8e97b6b46e019"
    ],
-   "order": 290
+   "order": 293
   },
   {
    "id": "heisig-1064-2a81ad",
@@ -21446,7 +21635,7 @@
     "07ccf46ad271c76f",
     "36301fe95a64f9e0"
    ],
-   "order": 291
+   "order": 294
   },
   {
    "id": "heisig-875-6bd604",
@@ -21459,22 +21648,6 @@
    "source": "heisig",
    "priceFrom": 6488,
    "colors": [
-    {
-     "id": "te-quero",
-     "name": "Te Quero",
-     "swatch": {
-      "type": "image",
-      "image": "4a67278e3b773e06"
-     },
-     "sku": "875",
-     "price": 6488,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "4a67278e3b773e06"
-     ]
-    },
     {
      "id": "odalisca",
      "name": "Odalisca",
@@ -21492,15 +21665,8 @@
      ]
     }
    ],
-   "images": [
-    "1ee0beb887bceead",
-    "83bb99745e6f7d86",
-    "30d7aca679c2dd76",
-    "11d8a20ef9042cd2",
-    "74c073b53bc87a9b",
-    "5ad6e4be2855ccb1"
-   ],
-   "order": 292
+   "images": [],
+   "order": 295
   },
   {
    "id": "heisig-524-742aa8",
@@ -21597,7 +21763,7 @@
    "images": [
     "7698b8b3fb74ff00"
    ],
-   "order": 293
+   "order": 296
   },
   {
    "id": "heisig-874-165e6d",
@@ -21703,7 +21869,7 @@
     "753b3223fdc2a7ad",
     "3b8ff437d1e53af5"
    ],
-   "order": 294
+   "order": 297
   },
   {
    "id": "heisig-1050-485ffc",
@@ -21756,7 +21922,7 @@
    "images": [
     "2a501eeb1b8851f9"
    ],
-   "order": 295
+   "order": 298
   },
   {
    "id": "heisig-876-943cde",
@@ -21850,7 +22016,7 @@
     "4cbcaacc8e43bfb3",
     "7002d26109229cc3"
    ],
-   "order": 296
+   "order": 299
   },
   {
    "id": "heisig-1052-3cc56f",
@@ -21957,7 +22123,7 @@
    "images": [
     "4fb1837c780bbf67"
    ],
-   "order": 298
+   "order": 301
   },
   {
    "id": "heisig-856-9e2905",
@@ -22023,7 +22189,7 @@
    "images": [
     "ef3f469e46d5f1a6"
    ],
-   "order": 300
+   "order": 303
   },
   {
    "id": "heisig-740-plus-size-3c9c43",
@@ -22038,6 +22204,22 @@
    "source": "heisig",
    "priceFrom": 9706,
    "colors": [
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "740 - PLUS SIZE",
+     "price": 9706,
+     "sizes": [
+      "48"
+     ],
+     "images": [
+      "0cc45a349926b576"
+     ]
+    },
     {
      "id": "te-quero",
      "name": "Te Quero",
@@ -22055,10 +22237,52 @@
       "b751075f157080f2",
       "7691499a6f1e7651"
      ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "84aa54fd2ff3139c"
+     },
+     "sku": "740 - PLUS SIZE",
+     "price": 9706,
+     "sizes": [
+      "48"
+     ],
+     "images": [
+      "84aa54fd2ff3139c"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "1588d32311268bcc"
+     },
+     "sku": "740 - PLUS SIZE",
+     "price": 9706,
+     "sizes": [
+      "48"
+     ],
+     "images": [
+      "1588d32311268bcc",
+      "ce86ed6bddd29817"
+     ]
     }
    ],
-   "images": [],
-   "order": 301
+   "images": [
+    "1588d32311268bcc",
+    "9b049d6815318c9a",
+    "9ef6d1652f440499",
+    "d92c798c5655c353",
+    "98abd71f36873bf4",
+    "598ddfb3179f0bcb",
+    "6a3156ab424191b4",
+    "b7baa858de2a4ed0"
+   ],
+   "order": 304
   },
   {
    "id": "heisig-986-95b1bb",
@@ -22155,7 +22379,7 @@
    "images": [
     "40748114387169ee"
    ],
-   "order": 302
+   "order": 305
   },
   {
    "id": "heisig-987-1192a6",
@@ -22188,7 +22412,7 @@
     }
    ],
    "images": [],
-   "order": 303
+   "order": 306
   },
   {
    "id": "heisig-992-1c556b",
@@ -22240,7 +22464,7 @@
     "dc616d32fad7ea1d",
     "31d636614df7d717"
    ],
-   "order": 304
+   "order": 307
   },
   {
    "id": "heisig-703-6f9c8a",
@@ -22277,7 +22501,7 @@
     }
    ],
    "images": [],
-   "order": 305
+   "order": 308
   },
   {
    "id": "heisig-1001-848c97",
@@ -22329,7 +22553,7 @@
     "ef90ca5752781900",
     "fa6268f6c3cd7f54"
    ],
-   "order": 306
+   "order": 309
   },
   {
    "id": "heisig-1002-992736",
@@ -22382,7 +22606,7 @@
     "a73ff6eaf1bb6340",
     "db1c64d705405485"
    ],
-   "order": 307
+   "order": 310
   },
   {
    "id": "heisig-752-addd31",
@@ -22457,7 +22681,7 @@
     "ec08c4a746ceebee",
     "97936aeaf834a374"
    ],
-   "order": 308
+   "order": 311
   },
   {
    "id": "heisig-640-40e19e",
@@ -22489,7 +22713,7 @@
     }
    ],
    "images": [],
-   "order": 309
+   "order": 312
   },
   {
    "id": "heisig-999-b9dc7c",
@@ -22543,7 +22767,7 @@
     "b1011de693cdedb9",
     "279e77b1c17e67da"
    ],
-   "order": 310
+   "order": 313
   },
   {
    "id": "heisig-1004-574834",
@@ -22610,7 +22834,7 @@
    "images": [
     "b12900564ed850c8"
    ],
-   "order": 311
+   "order": 314
   },
   {
    "id": "heisig-1018-6fce4e",
@@ -22677,7 +22901,7 @@
     "d2fbef3657fe5324",
     "a6e8ff5ee52ddcfd"
    ],
-   "order": 312
+   "order": 315
   },
   {
    "id": "heisig-1009-1e170b",
@@ -22745,7 +22969,7 @@
    "images": [
     "93b4ae222f11d14e"
    ],
-   "order": 313
+   "order": 316
   },
   {
    "id": "heisig-1011-60ba8d",
@@ -22797,7 +23021,7 @@
     "224f6ae7ddb11308",
     "9ca5a2b8a0046d83"
    ],
-   "order": 314
+   "order": 317
   },
   {
    "id": "heisig-1006-fe1d06",
@@ -22830,7 +23054,7 @@
     }
    ],
    "images": [],
-   "order": 315
+   "order": 318
   },
   {
    "id": "heisig-1013-6e7b98",
@@ -22897,7 +23121,7 @@
     "50f6132f8a44a51d",
     "ff89c0f0e58d968c"
    ],
-   "order": 316
+   "order": 319
   },
   {
    "id": "heisig-946-1099e6",
@@ -22990,7 +23214,7 @@
    "images": [
     "00f3d444705cdb0f"
    ],
-   "order": 317
+   "order": 320
   },
   {
    "id": "heisig-886-8fc6d7",
@@ -23058,7 +23282,7 @@
     "25ef3628dfe00d2d",
     "b6c224284db62ac6"
    ],
-   "order": 318
+   "order": 321
   },
   {
    "id": "heisig-857-b61780",
@@ -23131,7 +23355,7 @@
    "images": [
     "52ef307a8c0d2a90"
    ],
-   "order": 319
+   "order": 322
   },
   {
    "id": "heisig-821-0857fd",
@@ -23186,7 +23410,7 @@
     "d90c73a16427fa45",
     "a602332dabb8d894"
    ],
-   "order": 320
+   "order": 323
   },
   {
    "id": "heisig-776-f8ad4f",
@@ -23220,7 +23444,7 @@
     }
    ],
    "images": [],
-   "order": 321
+   "order": 324
   },
   {
    "id": "heisig-816-1b659b",
@@ -23251,7 +23475,7 @@
     }
    ],
    "images": [],
-   "order": 322
+   "order": 325
   },
   {
    "id": "heisig-339-4c187d",
@@ -23353,7 +23577,7 @@
     "465db15af421b245",
     "40cc9fd60f312612"
    ],
-   "order": 323
+   "order": 326
   },
   {
    "id": "heisig-112-bb07e8",
@@ -23496,7 +23720,7 @@
    "images": [
     "197a374c2f50da08"
    ],
-   "order": 324
+   "order": 327
   },
   {
    "id": "heisig-763-f51587",
@@ -23566,7 +23790,7 @@
    "images": [
     "85a1f544159b7565"
    ],
-   "order": 325
+   "order": 328
   },
   {
    "id": "heisig-855-6530f5",
@@ -23620,7 +23844,7 @@
     "26db4f8467d9abcd",
     "78dd9324e6e58cbc"
    ],
-   "order": 326
+   "order": 329
   },
   {
    "id": "heisig-802-02f0a0",
@@ -23674,7 +23898,7 @@
     "f3d74f3aaddbf9c3",
     "e2326a66dfe99a02"
    ],
-   "order": 327
+   "order": 330
   },
   {
    "id": "heisig-921-4cfde9",
@@ -23741,7 +23965,7 @@
    "images": [
     "027ee090eaf4956d"
    ],
-   "order": 329
+   "order": 332
   },
   {
    "id": "heisig-870-ca0786",
@@ -23795,7 +24019,7 @@
     "1c32997fbf7a8f8b",
     "652a751b5f736642"
    ],
-   "order": 330
+   "order": 333
   },
   {
    "id": "heisig-927-8f9e28",
@@ -23862,7 +24086,7 @@
    "images": [
     "9aace3becefd1581"
    ],
-   "order": 331
+   "order": 334
   },
   {
    "id": "heisig-140-16fcfe",
@@ -23965,7 +24189,7 @@
     "769dab78fc7561d2",
     "da5c701c8b6f8eb6"
    ],
-   "order": 332
+   "order": 335
   },
   {
    "id": "heisig-871-99bd3a",
@@ -23996,7 +24220,7 @@
     }
    ],
    "images": [],
-   "order": 333
+   "order": 336
   },
   {
    "id": "heisig-872-e96051",
@@ -24027,7 +24251,7 @@
     }
    ],
    "images": [],
-   "order": 334
+   "order": 337
   },
   {
    "id": "heisig-873-537460",
@@ -24110,7 +24334,7 @@
    "images": [
     "684b7057dd3d5028"
    ],
-   "order": 335
+   "order": 338
   },
   {
    "id": "heisig-751-5e4848",
@@ -24168,38 +24392,7 @@
     "cdfa2f01ff42917a",
     "2816bc1792c4a1fa"
    ],
-   "order": 336
-  },
-  {
-   "id": "heisig-800-6d3faf",
-   "slug": "conjunto-bas-de-esp-rendado-cal-rendada-800",
-   "name": "CONJUNTO BAS DE ESP RENDADO CAL RENDADA COM DETALHE TRANSADO NA CINTURA",
-   "sku": "800",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 6488,
-   "colors": [
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "800",
-     "price": 6488,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "1669577977b7bcdb"
-     ]
-    }
-   ],
-   "images": [],
-   "order": 337
+   "order": 339
   },
   {
    "id": "heisig-881-de45e0",
@@ -24234,7 +24427,7 @@
     }
    ],
    "images": [],
-   "order": 338
+   "order": 340
   },
   {
    "id": "heisig-961-d21e45",
@@ -24265,7 +24458,7 @@
     }
    ],
    "images": [],
-   "order": 339
+   "order": 341
   },
   {
    "id": "heisig-983-plus-size-3bde82",
@@ -24299,7 +24492,7 @@
     }
    ],
    "images": [],
-   "order": 340
+   "order": 342
   },
   {
    "id": "nuauge-001a-28c2f9",
@@ -24541,6 +24734,25 @@
      "images": [
       "db36a9503424b121"
      ]
+    },
+    {
+     "id": "a-pink",
+     "name": "A Pink",
+     "swatch": {
+      "type": "image",
+      "image": "bd07c49d5f2cb1f2"
+     },
+     "sku": "001A",
+     "price": 4990,
+     "sizes": [
+      "P (40)",
+      "M (42)",
+      "G (44)",
+      "GG (46)"
+     ],
+     "images": [
+      "60f3e1add55c26ae"
+     ]
     }
    ],
    "images": [],
@@ -24625,7 +24837,7 @@
     }
    ],
    "images": [],
-   "order": 15
+   "order": 16
   },
   {
    "id": "nuauge-426-73e078",
@@ -24658,7 +24870,7 @@
     }
    ],
    "images": [],
-   "order": 16
+   "order": 17
   },
   {
    "id": "nuauge-415-m-b3f91b",
@@ -24746,7 +24958,7 @@
     }
    ],
    "images": [],
-   "order": 17
+   "order": 18
   },
   {
    "id": "nuauge-415-a9ca32",
@@ -24780,7 +24992,7 @@
     }
    ],
    "images": [],
-   "order": 19
+   "order": 20
   },
   {
    "id": "nuauge-415-b2c478",
@@ -24813,7 +25025,7 @@
     }
    ],
    "images": [],
-   "order": 21
+   "order": 22
   },
   {
    "id": "nuauge-063-3a9e02",
@@ -24886,7 +25098,7 @@
     }
    ],
    "images": [],
-   "order": 23
+   "order": 24
   },
   {
    "id": "nuauge-004-1dd763",
@@ -24960,7 +25172,7 @@
     }
    ],
    "images": [],
-   "order": 24
+   "order": 25
   },
   {
    "id": "nuauge-004-2fc85a",
@@ -25010,7 +25222,7 @@
     }
    ],
    "images": [],
-   "order": 27
+   "order": 28
   },
   {
    "id": "nuauge-004-1acaf0",
@@ -25080,7 +25292,7 @@
     }
    ],
    "images": [],
-   "order": 29
+   "order": 30
   },
   {
    "id": "nuauge-004-cf8075",
@@ -25120,7 +25332,7 @@
     "48648d43e9ac9d04",
     "9a1f6dd8b81ceb8d"
    ],
-   "order": 32
+   "order": 33
   },
   {
    "id": "nuauge-004-5075d7",
@@ -25190,7 +25402,7 @@
     }
    ],
    "images": [],
-   "order": 33
+   "order": 34
   },
   {
    "id": "nuauge-003-1c53ff",
@@ -25227,7 +25439,7 @@
     }
    ],
    "images": [],
-   "order": 34
+   "order": 35
   },
   {
    "id": "nuauge-003-ed8bf5",
@@ -25315,7 +25527,7 @@
     }
    ],
    "images": [],
-   "order": 35
+   "order": 36
   },
   {
    "id": "nuauge-003-eec2ec",
@@ -25366,7 +25578,7 @@
     }
    ],
    "images": [],
-   "order": 36
+   "order": 37
   },
   {
    "id": "nuauge-003-824f04",
@@ -25431,7 +25643,7 @@
     }
    ],
    "images": [],
-   "order": 40
+   "order": 41
   },
   {
    "id": "nuauge-003-254ed0",
@@ -25506,7 +25718,7 @@
     }
    ],
    "images": [],
-   "order": 41
+   "order": 42
   },
   {
    "id": "nuauge-003-97fa7a",
@@ -25581,7 +25793,7 @@
     }
    ],
    "images": [],
-   "order": 42
+   "order": 43
   },
   {
    "id": "nuauge-pjma-bd8569",
@@ -25683,7 +25895,7 @@
     }
    ],
    "images": [],
-   "order": 43
+   "order": 44
   },
   {
    "id": "nuauge-cmd-41ccfb",
@@ -25718,7 +25930,7 @@
     }
    ],
    "images": [],
-   "order": 48
+   "order": 49
   },
   {
    "id": "nuauge-pjmd-9d570c",
@@ -25857,7 +26069,7 @@
     }
    ],
    "images": [],
-   "order": 49
+   "order": 50
   },
   {
    "id": "nuauge-pjm-rubi-d718e2",
@@ -25964,7 +26176,7 @@
     }
    ],
    "images": [],
-   "order": 53
+   "order": 54
   },
   {
    "id": "nuauge-pjm-135446",
@@ -26017,7 +26229,7 @@
     }
    ],
    "images": [],
-   "order": 61
+   "order": 62
   },
   {
    "id": "nuauge-pjm-ef21d2",
@@ -26123,7 +26335,7 @@
     }
    ],
    "images": [],
-   "order": 63
+   "order": 64
   },
   {
    "id": "nuauge-2002-15b965",
@@ -26209,7 +26421,7 @@
     }
    ],
    "images": [],
-   "order": 64
+   "order": 65
   },
   {
    "id": "nuauge-2004-f243d1",
@@ -26241,7 +26453,7 @@
     }
    ],
    "images": [],
-   "order": 68
+   "order": 69
   },
   {
    "id": "nuauge-2005-b4236d",
@@ -26274,7 +26486,7 @@
     }
    ],
    "images": [],
-   "order": 69
+   "order": 70
   },
   {
    "id": "nuauge-2000501-07bc17",
@@ -26307,7 +26519,7 @@
     }
    ],
    "images": [],
-   "order": 70
+   "order": 71
   },
   {
    "id": "nuauge-2000-a5b92f",
@@ -26339,7 +26551,7 @@
     }
    ],
    "images": [],
-   "order": 71
+   "order": 72
   },
   {
    "id": "nuauge-2000501-5fa8e7",
@@ -26373,7 +26585,7 @@
     }
    ],
    "images": [],
-   "order": 72
+   "order": 73
   },
   {
    "id": "nuauge-2006-b92e66",
@@ -26511,7 +26723,7 @@
     }
    ],
    "images": [],
-   "order": 73
+   "order": 74
   },
   {
    "id": "nuauge-2013-f4b99f",
@@ -26561,7 +26773,7 @@
     }
    ],
    "images": [],
-   "order": 80
+   "order": 81
   },
   {
    "id": "nuauge-0000fa-d22a42",
@@ -26739,7 +26951,7 @@
     }
    ],
    "images": [],
-   "order": 82
+   "order": 83
   },
   {
    "id": "nuauge-sa-33e4a5",
@@ -26908,7 +27120,7 @@
     }
    ],
    "images": [],
-   "order": 86
+   "order": 87
   },
   {
    "id": "nuauge-392-ad3db3",
@@ -26942,7 +27154,7 @@
     }
    ],
    "images": [],
-   "order": 90
+   "order": 91
   },
   {
    "id": "nuauge-058-9fe73b",
@@ -26974,7 +27186,7 @@
     }
    ],
    "images": [],
-   "order": 93
+   "order": 94
   },
   {
    "id": "nuauge-357-d3e787",
@@ -27006,7 +27218,7 @@
     }
    ],
    "images": [],
-   "order": 95
+   "order": 96
   },
   {
    "id": "nuauge-392-7e4a3f",
@@ -27039,7 +27251,7 @@
     }
    ],
    "images": [],
-   "order": 97
+   "order": 98
   },
   {
    "id": "nuauge-501-x-c42ea0",
@@ -27108,7 +27320,7 @@
     }
    ],
    "images": [],
-   "order": 98
+   "order": 99
   },
   {
    "id": "nuauge-425-f20fdc",
@@ -27161,7 +27373,7 @@
     }
    ],
    "images": [],
-   "order": 108
+   "order": 109
   },
   {
    "id": "nuauge-425-e0e1e0",
@@ -27193,7 +27405,7 @@
     }
    ],
    "images": [],
-   "order": 109
+   "order": 110
   },
   {
    "id": "nuauge-1012-256497",
@@ -27263,7 +27475,7 @@
     "a8581ae2a84e70ee",
     "a86230e8f066df41"
    ],
-   "order": 111
+   "order": 112
   },
   {
    "id": "nuauge-fio-686e54",
@@ -27294,7 +27506,7 @@
     }
    ],
    "images": [],
-   "order": 112
+   "order": 113
   },
   {
    "id": "nuauge-1001-e945e7",
@@ -27325,7 +27537,7 @@
     }
    ],
    "images": [],
-   "order": 113
+   "order": 114
   },
   {
    "id": "nuauge-1001-e6b812",
@@ -27413,7 +27625,7 @@
     }
    ],
    "images": [],
-   "order": 114
+   "order": 115
   },
   {
    "id": "nuauge-1004-1f60b5",
@@ -27497,7 +27709,7 @@
     }
    ],
    "images": [],
-   "order": 118
+   "order": 119
   },
   {
    "id": "nuauge-900o-3e87cf",
@@ -27528,7 +27740,7 @@
     }
    ],
    "images": [],
-   "order": 122
+   "order": 123
   },
   {
    "id": "nuauge-001d-832232",
@@ -27560,7 +27772,7 @@
     }
    ],
    "images": [],
-   "order": 123
+   "order": 124
   },
   {
    "id": "nuauge-001d-84afe8",
@@ -27624,7 +27836,7 @@
     }
    ],
    "images": [],
-   "order": 124
+   "order": 125
   },
   {
    "id": "nuauge-1011-aa3bb4",
@@ -27688,7 +27900,7 @@
     }
    ],
    "images": [],
-   "order": 125
+   "order": 126
   },
   {
    "id": "nuauge-1008-b7e3b4",
@@ -27724,7 +27936,7 @@
     "20601311c1fa54cc",
     "25515d0e0e24e1df"
    ],
-   "order": 126
+   "order": 127
   },
   {
    "id": "nuauge-1005-f6fe3a",
@@ -27756,7 +27968,7 @@
     }
    ],
    "images": [],
-   "order": 127
+   "order": 128
   },
   {
    "id": "nuauge-1009-ac8119",
@@ -27788,7 +28000,7 @@
     }
    ],
    "images": [],
-   "order": 128
+   "order": 129
   },
   {
    "id": "nuauge-100-810579",
@@ -27873,7 +28085,7 @@
     }
    ],
    "images": [],
-   "order": 129
+   "order": 130
   },
   {
    "id": "nuauge-100-512d56",
@@ -27940,7 +28152,7 @@
     }
    ],
    "images": [],
-   "order": 133
+   "order": 134
   },
   {
    "id": "nuauge-leg-e9ad9a",
@@ -28003,7 +28215,7 @@
     }
    ],
    "images": [],
-   "order": 136
+   "order": 137
   },
   {
    "id": "nuauge-leg-com-bolso-634804",
@@ -28050,7 +28262,7 @@
     }
    ],
    "images": [],
-   "order": 137
+   "order": 138
   },
   {
    "id": "nuauge-leg-ziper-763e8d",
@@ -28168,7 +28380,7 @@
     }
    ],
    "images": [],
-   "order": 138
+   "order": 139
   },
   {
    "id": "nuauge-calca-leg-cirre-c058e7",
@@ -28202,7 +28414,7 @@
     }
    ],
    "images": [],
-   "order": 139
+   "order": 140
   },
   {
    "id": "nuauge-conjunto-fitness-001fc0",
@@ -28233,7 +28445,7 @@
     }
    ],
    "images": [],
-   "order": 140
+   "order": 141
   },
   {
    "id": "nuauge-3000-46acff",
@@ -28264,7 +28476,7 @@
     }
    ],
    "images": [],
-   "order": 141
+   "order": 142
   },
   {
    "id": "nuauge-3000-bf8b75",
@@ -28295,7 +28507,7 @@
     }
    ],
    "images": [],
-   "order": 142
+   "order": 143
   },
   {
    "id": "nuauge-2022-a529e5",
@@ -28327,7 +28539,7 @@
     }
    ],
    "images": [],
-   "order": 143
+   "order": 144
   },
   {
    "id": "nuauge-2029-0786ab",
@@ -28359,7 +28571,7 @@
     }
    ],
    "images": [],
-   "order": 144
+   "order": 145
   },
   {
    "id": "nuauge-2025-85e306",
@@ -28391,7 +28603,7 @@
     }
    ],
    "images": [],
-   "order": 145
+   "order": 146
   },
   {
    "id": "nuauge-2027-299757",
@@ -28439,7 +28651,7 @@
     }
    ],
    "images": [],
-   "order": 146
+   "order": 147
   },
   {
    "id": "atrevida-19446-636e25",
@@ -28599,7 +28811,6 @@
      "sku": "19064",
      "price": 8580,
      "sizes": [
-      "P",
       "M",
       "G",
       "GG"
@@ -34084,7 +34295,6 @@
      "sku": "19336",
      "price": 2780,
      "sizes": [
-      "P",
       "GG"
      ],
      "images": [
@@ -35180,21 +35390,6 @@
    "priceFrom": 2380,
    "colors": [
     {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "hex",
-      "value": "#000000"
-     },
-     "sku": "19198",
-     "price": 2380,
-     "sizes": [
-      "P",
-      "M"
-     ],
-     "images": []
-    },
-    {
      "id": "azul-marinho",
      "name": "Azul Marinho",
      "swatch": {
@@ -35204,9 +35399,7 @@
      "sku": "19198",
      "price": 2380,
      "sizes": [
-      "P",
-      "G",
-      "GG"
+      "P"
      ],
      "images": [
       "6f5a10276c7939e8"
@@ -35367,7 +35560,6 @@
      "sku": "19364",
      "price": 2780,
      "sizes": [
-      "P",
       "M",
       "G",
       "GG"
@@ -35384,7 +35576,6 @@
      "sku": "19364",
      "price": 2780,
      "sizes": [
-      "P",
       "G",
       "GG"
      ],
