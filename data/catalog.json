@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:15:52.950Z",
+ "generatedAt": "2026-12-12T02:04:28.649Z",
  "products": [
   {
    "id": "heisig-1042-7d9202",
@@ -136,7 +136,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -256,7 +255,6 @@
      "price": 8491,
      "sizes": [
       "P",
-      "M",
       "G",
       "GG"
      ],
@@ -654,6 +652,8 @@
      "price": 9858,
      "sizes": [
       "P",
+      "M",
+      "G",
       "GG"
      ],
      "images": [
@@ -2174,6 +2174,9 @@
      "sku": "884 SUN KISSES",
      "price": 9251,
      "sizes": [
+      "P",
+      "M",
+      "G",
       "GG"
      ],
      "images": [
@@ -2195,7 +2198,7 @@
    "tags": [],
    "line": "ousada",
    "source": "heisig",
-   "priceFrom": 9706,
+   "priceFrom": 10770,
    "colors": [
     {
      "id": "sun-kisses",
@@ -2205,7 +2208,7 @@
       "image": "d1512169afcfb8e2"
      },
      "sku": "773 SUN KISSES",
-     "price": 9706,
+     "price": 10770,
      "sizes": [
       "P",
       "M",
@@ -2622,7 +2625,6 @@
      "sku": "884 ROSEWOOD",
      "price": 8643,
      "sizes": [
-      "G",
       "GG"
      ],
      "images": [
@@ -3613,7 +3615,10 @@
      "sku": "740 SUN KISSES",
      "price": 8187,
      "sizes": [
-      "P"
+      "P",
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
       "81303bd194ae6cc1",
@@ -6317,8 +6322,7 @@
      "sku": "048",
      "price": 4086,
      "sizes": [
-      "P",
-      "M"
+      "P"
      ],
      "images": [
       "84aa54fd2ff3139c"
@@ -6979,7 +6983,6 @@
      "price": 6972,
      "sizes": [
       "P",
-      "G",
       "GG"
      ],
      "images": [
@@ -7557,7 +7560,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -8152,22 +8154,6 @@
      ],
      "images": [
       "84aa54fd2ff3139c"
-     ]
-    },
-    {
-     "id": "love",
-     "name": "Love",
-     "swatch": {
-      "type": "image",
-      "image": "5572727f7efadc72"
-     },
-     "sku": "175",
-     "price": 6365,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "5572727f7efadc72"
      ]
     },
     {
@@ -10649,7 +10635,9 @@
      "price": 9403,
      "sizes": [
       "P",
-      "G"
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
       "4c15d623045a951f",
@@ -10703,7 +10691,6 @@
      "price": 6820,
      "sizes": [
       "P",
-      "M",
       "GG"
      ],
      "images": [
@@ -13731,6 +13718,7 @@
      "price": 2719,
      "sizes": [
       "P",
+      "M",
       "GG"
      ],
      "images": [
@@ -14224,9 +14212,7 @@
      "sku": "768",
      "price": 3327,
      "sizes": [
-      "P",
-      "M",
-      "GG"
+      "P"
      ],
      "images": [
       "674a43774e89941f"
@@ -14332,6 +14318,7 @@
      "price": 2719,
      "sizes": [
       "M",
+      "G",
       "GG"
      ],
      "images": [
@@ -15536,7 +15523,6 @@
      "sku": "695",
      "price": 2719,
      "sizes": [
-      "G",
       "GG"
      ],
      "images": [
@@ -17070,6 +17056,7 @@
      "price": 3175,
      "sizes": [
       "P",
+      "M",
       "GG"
      ],
      "images": [
@@ -17090,7 +17077,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -17537,7 +17523,10 @@
      "sku": "792",
      "price": 3023,
      "sizes": [
-      "P"
+      "P",
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
       "6747d0dfffa3102c"
@@ -21405,22 +21394,6 @@
      ]
     },
     {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "4f8e6c93ab6f31c3"
-     },
-     "sku": "768 - PLUS SIZE",
-     "price": 3782,
-     "sizes": [
-      "52"
-     ],
-     "images": [
-      "4f8e6c93ab6f31c3"
-     ]
-    },
-    {
      "id": "odalisca",
      "name": "Odalisca",
      "swatch": {
@@ -21440,6 +21413,7 @@
    "images": [
     "93d547bd6220a8d3",
     "4d4d6a9020aa8b12",
+    "4f8e6c93ab6f31c3",
     "01d73bbe629a2c2f",
     "cc5ac4e69d15d495"
    ],
@@ -22147,7 +22121,6 @@
      "price": 11681,
      "sizes": [
       "P",
-      "M",
       "GG"
      ],
      "images": []
@@ -22344,22 +22317,6 @@
      ]
     },
     {
-     "id": "estampa-onca-rosada",
-     "name": "Estampa Onça Rosada",
-     "swatch": {
-      "type": "image",
-      "image": "35cacc8512464b49"
-     },
-     "sku": "986",
-     "price": 5425,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "35cacc8512464b49"
-     ]
-    },
-    {
      "id": "estampa-digital-floral",
      "name": "Estampa Digital Floral",
      "swatch": {
@@ -22377,7 +22334,8 @@
     }
    ],
    "images": [
-    "40748114387169ee"
+    "40748114387169ee",
+    "35cacc8512464b49"
    ],
    "order": 305
   },
