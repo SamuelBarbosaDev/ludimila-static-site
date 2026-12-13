@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:04:28.649Z",
+ "generatedAt": "2026-12-13T00:50:16.470Z",
  "products": [
   {
    "id": "heisig-1042-7d9202",
@@ -401,7 +401,6 @@
      "price": 11833,
      "sizes": [
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -3148,7 +3147,6 @@
      "price": 8491,
      "sizes": [
       "P",
-      "M",
       "GG"
      ],
      "images": [
@@ -6288,9 +6286,7 @@
      "price": 4086,
      "sizes": [
       "P",
-      "M",
-      "G",
-      "GG"
+      "M"
      ],
      "images": [
       "0aecef71f137efe4"
@@ -8021,7 +8017,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -12711,7 +12706,6 @@
      "price": 9706,
      "sizes": [
       "P",
-      "M",
       "G",
       "GG"
      ],
@@ -13506,8 +13500,7 @@
      "sku": "616",
      "price": 2719,
      "sizes": [
-      "P",
-      "GG"
+      "P"
      ],
      "images": [
       "fee6dcd245c9921f"
@@ -13632,6 +13625,7 @@
      "sku": "616",
      "price": 2719,
      "sizes": [
+      "P",
       "GG"
      ],
      "images": [
@@ -13649,6 +13643,7 @@
      "price": 2719,
      "sizes": [
       "P",
+      "M",
       "G",
       "GG"
      ],
@@ -13719,6 +13714,7 @@
      "sizes": [
       "P",
       "M",
+      "G",
       "GG"
      ],
      "images": [
@@ -13987,8 +13983,7 @@
      "sku": "768",
      "price": 3327,
      "sizes": [
-      "P",
-      "M"
+      "P"
      ],
      "images": [
       "bd8462a788aa6fc4"
@@ -15350,20 +15345,6 @@
      "images": []
     },
     {
-     "id": "bronze",
-     "name": "Bronze",
-     "swatch": {
-      "type": "hex",
-      "value": "#8B4513"
-     },
-     "sku": "695",
-     "price": 2719,
-     "sizes": [
-      "P"
-     ],
-     "images": []
-    },
-    {
      "id": "azul-bebe",
      "name": "Azul Bebe",
      "swatch": {
@@ -15748,7 +15729,8 @@
      "sizes": [
       "P",
       "M",
-      "G"
+      "G",
+      "GG"
      ],
      "images": [
       "801acf7469833424"
@@ -16716,23 +16698,6 @@
      ]
     },
     {
-     "id": "flame",
-     "name": "Flame",
-     "swatch": {
-      "type": "image",
-      "image": "c45f04ce9c7c0168"
-     },
-     "sku": "1044",
-     "price": 3175,
-     "sizes": [
-      "M",
-      "G"
-     ],
-     "images": [
-      "c45f04ce9c7c0168"
-     ]
-    },
-    {
      "id": "agave",
      "name": "Agave",
      "swatch": {
@@ -17057,6 +17022,7 @@
      "sizes": [
       "P",
       "M",
+      "G",
       "GG"
      ],
      "images": [
@@ -17094,7 +17060,6 @@
      "price": 3175,
      "sizes": [
       "P",
-      "G",
       "GG"
      ],
      "images": [
@@ -17219,8 +17184,7 @@
      "price": 3175,
      "sizes": [
       "P",
-      "M",
-      "G"
+      "M"
      ],
      "images": [
       "13367a6ac96368db"
@@ -17270,7 +17234,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -19364,8 +19327,7 @@
      "sku": "077",
      "price": 3175,
      "sizes": [
-      "M",
-      "GG"
+      "M"
      ],
      "images": [
       "bd8462a788aa6fc4"
@@ -19439,8 +19401,7 @@
      "sku": "077",
      "price": 3175,
      "sizes": [
-      "M",
-      "GG"
+      "M"
      ],
      "images": [
       "24d964446bd35d3f"
@@ -20235,22 +20196,6 @@
      ],
      "images": [
       "8bbf5168f9adc119"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "84aa54fd2ff3139c"
-     },
-     "sku": "616 - PLUS SIZE",
-     "price": 3023,
-     "sizes": [
-      "48"
-     ],
-     "images": [
-      "84aa54fd2ff3139c"
      ]
     },
     {
@@ -21974,7 +21919,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -22685,22 +22629,6 @@
    "priceFrom": 5425,
    "colors": [
     {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "999",
-     "price": 5425,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "4afd062a7dcc3057"
-     ]
-    },
-    {
      "id": "azulejo",
      "name": "Azulejo",
      "swatch": {
@@ -22719,12 +22647,7 @@
      ]
     }
    ],
-   "images": [
-    "a7b04c32e38c0937",
-    "a7249b8ab870bb9b",
-    "b1011de693cdedb9",
-    "279e77b1c17e67da"
-   ],
+   "images": [],
    "order": 313
   },
   {
@@ -23772,7 +23695,6 @@
      "price": 6488,
      "sizes": [
       "P",
-      "M",
       "GG"
      ],
      "images": [
@@ -23991,22 +23913,6 @@
    "priceFrom": 6488,
    "colors": [
     {
-     "id": "pedacinho-do-ceu",
-     "name": "Pedacinho Do Céu",
-     "swatch": {
-      "type": "hex",
-      "value": "#87CEEB"
-     },
-     "sku": "927",
-     "price": 6488,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "f7693154f2ab2b89"
-     ]
-    },
-    {
      "id": "major",
      "name": "Major",
      "swatch": {
@@ -24042,7 +23948,8 @@
     }
    ],
    "images": [
-    "9aace3becefd1581"
+    "9aace3becefd1581",
+    "f7693154f2ab2b89"
    ],
    "order": 334
   },
@@ -28769,6 +28676,7 @@
      "sku": "19064",
      "price": 8580,
      "sizes": [
+      "P",
       "M",
       "G",
       "GG"
@@ -30335,7 +30243,6 @@
      "sku": "19004",
      "price": 6980,
      "sizes": [
-      "M",
       "GG"
      ],
      "images": [
@@ -30382,6 +30289,24 @@
    "source": "atrevida",
    "priceFrom": 7980,
    "colors": [
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "hex",
+      "value": "#000000"
+     },
+     "sku": "19321",
+     "price": 7980,
+     "sizes": [
+      "GG"
+     ],
+     "images": [
+      "ec48edc462f4d14c",
+      "325d79a7bc8ba72e",
+      "d7dec8d0aa480914"
+     ]
+    },
     {
      "id": "castanho",
      "name": "Castanho",
@@ -30455,9 +30380,7 @@
     }
    ],
    "images": [
-    "ec48edc462f4d14c",
-    "325d79a7bc8ba72e",
-    "d7dec8d0aa480914"
+    "ec48edc462f4d14c"
    ],
    "order": 24
   },
@@ -30483,8 +30406,7 @@
      "price": 8980,
      "sizes": [
       "M",
-      "G",
-      "GG"
+      "G"
      ],
      "images": []
     },
@@ -33977,7 +33899,8 @@
      "sizes": [
       "P",
       "M",
-      "G"
+      "G",
+      "GG"
      ],
      "images": [
       "c6a6970f5fb2efba"
@@ -34145,20 +34068,6 @@
      "images": []
     },
     {
-     "id": "coral",
-     "name": "Coral",
-     "swatch": {
-      "type": "hex",
-      "value": "#FF7F50"
-     },
-     "sku": "19336",
-     "price": 2780,
-     "sizes": [
-      "P"
-     ],
-     "images": []
-    },
-    {
      "id": "preto",
      "name": "Preto",
      "swatch": {
@@ -34236,7 +34145,6 @@
      "sku": "19336",
      "price": 2780,
      "sizes": [
-      "P",
       "GG"
      ],
      "images": [
@@ -34253,6 +34161,7 @@
      "sku": "19336",
      "price": 2780,
      "sizes": [
+      "P",
       "GG"
      ],
      "images": [
@@ -34657,7 +34566,6 @@
      "sku": "19357",
      "price": 2980,
      "sizes": [
-      "P",
       "M",
       "G",
       "GG"
@@ -34694,7 +34602,6 @@
      "sku": "19357",
      "price": 2980,
      "sizes": [
-      "P",
       "M",
       "G",
       "GG"
@@ -36954,7 +36861,6 @@
      "sku": "19353",
      "price": 2180,
      "sizes": [
-      "P",
       "GG"
      ],
      "images": [
@@ -37381,7 +37287,9 @@
      "price": 2780,
      "sizes": [
       "P",
-      "M"
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
       "017f90d0e5356ca9",
