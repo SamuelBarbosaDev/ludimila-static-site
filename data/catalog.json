@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T00:50:16.470Z",
+ "generatedAt": "2026-12-15T05:59:10.231Z",
  "products": [
   {
    "id": "heisig-1042-7d9202",
@@ -135,8 +135,7 @@
      "price": 8491,
      "sizes": [
       "P",
-      "M",
-      "GG"
+      "M"
      ],
      "images": [
       "c393acad9c7f17a7",
@@ -750,6 +749,7 @@
      "sku": "951",
      "price": 8339,
      "sizes": [
+      "P",
       "GG"
      ],
      "images": [
@@ -1588,22 +1588,6 @@
      ]
     },
     {
-     "id": "castanho",
-     "name": "Castanho",
-     "swatch": {
-      "type": "image",
-      "image": "b8aaebd9836a5ddc"
-     },
-     "sku": "052",
-     "price": 1960,
-     "sizes": [
-      "U"
-     ],
-     "images": [
-      "b8aaebd9836a5ddc"
-     ]
-    },
-    {
      "id": "agua-de-cheiro",
      "name": "Agua De Cheiro",
      "swatch": {
@@ -1790,7 +1774,6 @@
      "price": 8491,
      "sizes": [
       "P",
-      "M",
       "G",
       "GG"
      ],
@@ -2571,7 +2554,8 @@
      "sku": "812",
      "price": 7428,
      "sizes": [
-      "M"
+      "M",
+      "GG"
      ],
      "images": [
       "ac0cbfd09166d002",
@@ -9630,7 +9614,6 @@
      "price": 8036,
      "sizes": [
       "P",
-      "G",
       "GG"
      ],
      "images": [
@@ -9950,8 +9933,7 @@
      "sku": "766",
      "price": 10922,
      "sizes": [
-      "P",
-      "GG"
+      "P"
      ],
      "images": [
       "25daf42b3ec1f279",
@@ -10608,7 +10590,9 @@
      "price": 9403,
      "sizes": [
       "P",
-      "G"
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
       "9fba32fd85aa67bd",
@@ -10650,7 +10634,10 @@
      "sku": "765",
      "price": 9403,
      "sizes": [
-      "P"
+      "P",
+      "M",
+      "G",
+      "GG"
      ],
      "images": [
       "25aa7f4f5fbbacfd",
@@ -13158,7 +13145,6 @@
      "price": 9099,
      "sizes": [
       "P",
-      "G",
       "GG"
      ],
      "images": [
@@ -13643,7 +13629,6 @@
      "price": 2719,
      "sizes": [
       "P",
-      "M",
       "G",
       "GG"
      ],
@@ -14313,7 +14298,6 @@
      "price": 2719,
      "sizes": [
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -14474,7 +14458,6 @@
      "sku": "237",
      "price": 2719,
      "sizes": [
-      "M",
       "G"
      ],
      "images": [
@@ -14778,22 +14761,6 @@
      ],
      "images": [
       "cbc2abebe8897f85"
-     ]
-    },
-    {
-     "id": "azul-marinho",
-     "name": "Azul Marinho",
-     "swatch": {
-      "type": "image",
-      "image": "8bbf5168f9adc119"
-     },
-     "sku": "507",
-     "price": 2567,
-     "sizes": [
-      "GG"
-     ],
-     "images": [
-      "8bbf5168f9adc119"
      ]
     },
     {
@@ -15729,8 +15696,7 @@
      "sizes": [
       "P",
       "M",
-      "G",
-      "GG"
+      "G"
      ],
      "images": [
       "801acf7469833424"
@@ -17043,6 +17009,7 @@
      "sizes": [
       "P",
       "M",
+      "G",
       "GG"
      ],
      "images": [
@@ -17060,6 +17027,7 @@
      "price": 3175,
      "sizes": [
       "P",
+      "G",
       "GG"
      ],
      "images": [
@@ -18306,22 +18274,6 @@
      "images": []
     },
     {
-     "id": "flame",
-     "name": "Flame",
-     "swatch": {
-      "type": "image",
-      "image": "c45f04ce9c7c0168"
-     },
-     "sku": "525 - PLUS SIZE",
-     "price": 9555,
-     "sizes": [
-      "50"
-     ],
-     "images": [
-      "c45f04ce9c7c0168"
-     ]
-    },
-    {
      "id": "agua-de-cheiro",
      "name": "Agua De Cheiro",
      "swatch": {
@@ -18702,24 +18654,6 @@
      ]
     },
     {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "01c59e85a4adce53"
-     },
-     "sku": "745 - PLUS SIZE",
-     "price": 9251,
-     "sizes": [
-      "54"
-     ],
-     "images": [
-      "01c59e85a4adce53",
-      "33a954416d71a215",
-      "36f6ba5bbb144d49"
-     ]
-    },
-    {
      "id": "preto",
      "name": "Preto",
      "swatch": {
@@ -18756,6 +18690,8 @@
    ],
    "images": [
     "01c59e85a4adce53",
+    "33a954416d71a215",
+    "36f6ba5bbb144d49",
     "41d6821b7ce11599",
     "47d2ae9d9d126801",
     "d8dbf6aa3e9cc55a"
@@ -24693,8 +24629,7 @@
      "sku": "426-K3",
      "price": 5990,
      "sizes": [
-      "M (42)",
-      "G (44)"
+      "M (42)"
      ],
      "images": [
       "548371c5758d08df"
@@ -24726,8 +24661,7 @@
      "sku": "426",
      "price": 5990,
      "sizes": [
-      "M (42)",
-      "G (44)"
+      "M (42)"
      ],
      "images": [
       "b88e5c0ee0d0ec02"
@@ -24747,8 +24681,24 @@
    "tags": [],
    "line": "conforto",
    "source": "nuauge",
-   "priceFrom": 4990,
+   "priceFrom": 4590,
    "colors": [
+    {
+     "id": "lilas",
+     "name": "Lilas",
+     "swatch": {
+      "type": "image",
+      "image": "19bfa822f3d440bb"
+     },
+     "sku": "415-M",
+     "price": 4590,
+     "sizes": [
+      "P (40)"
+     ],
+     "images": [
+      "ee03238010ffe2b4"
+     ]
+    },
     {
      "id": "rose",
      "name": "Rose",
@@ -24759,7 +24709,6 @@
      "sku": "415-M",
      "price": 4990,
      "sizes": [
-      "P (40)",
       "M (42)",
       "G (44)"
      ],
@@ -24795,30 +24744,12 @@
      "sku": "415-M",
      "price": 4990,
      "sizes": [
+      "P (40)",
       "M (42)",
-      "G (44)",
-      "GG (46)"
+      "G (44)"
      ],
      "images": [
       "ce5e9915c9e2f2af"
-     ]
-    },
-    {
-     "id": "preto-azul",
-     "name": "Preto/Azul",
-     "swatch": {
-      "type": "image",
-      "image": "78601aa05ac3871f"
-     },
-     "sku": "415-M",
-     "price": 4990,
-     "sizes": [
-      "P (40)",
-      "M (42)"
-     ],
-     "images": [
-      "056ae6a6d848550b",
-      "5a48e3c563191fe0"
      ]
     }
    ],
@@ -24847,7 +24778,6 @@
      "sku": "415",
      "price": 4990,
      "sizes": [
-      "P (40)",
       "G (44)"
      ],
      "images": [
@@ -24857,7 +24787,7 @@
     }
    ],
    "images": [],
-   "order": 20
+   "order": 21
   },
   {
    "id": "nuauge-415-b2c478",
@@ -24890,7 +24820,7 @@
     }
    ],
    "images": [],
-   "order": 22
+   "order": 23
   },
   {
    "id": "nuauge-063-3a9e02",
@@ -24921,6 +24851,24 @@
      ],
      "images": [
       "04fdf13fc23cd1a5"
+     ]
+    },
+    {
+     "id": "castanho",
+     "name": "Castanho",
+     "swatch": {
+      "type": "image",
+      "image": "c803990353cb7453"
+     },
+     "sku": "063",
+     "price": 4990,
+     "sizes": [
+      "M (42)",
+      "G (44)",
+      "GG (46)"
+     ],
+     "images": [
+      "b2cbcaa9fdca47c2"
      ]
     },
     {
@@ -25157,7 +25105,7 @@
     }
    ],
    "images": [],
-   "order": 30
+   "order": 31
   },
   {
    "id": "nuauge-004-cf8075",
@@ -25197,7 +25145,7 @@
     "48648d43e9ac9d04",
     "9a1f6dd8b81ceb8d"
    ],
-   "order": 33
+   "order": 34
   },
   {
    "id": "nuauge-004-5075d7",
@@ -25267,7 +25215,7 @@
     }
    ],
    "images": [],
-   "order": 34
+   "order": 35
   },
   {
    "id": "nuauge-003-1c53ff",
@@ -25304,7 +25252,7 @@
     }
    ],
    "images": [],
-   "order": 35
+   "order": 36
   },
   {
    "id": "nuauge-003-ed8bf5",
@@ -25392,7 +25340,7 @@
     }
    ],
    "images": [],
-   "order": 36
+   "order": 37
   },
   {
    "id": "nuauge-003-eec2ec",
@@ -25443,7 +25391,7 @@
     }
    ],
    "images": [],
-   "order": 37
+   "order": 38
   },
   {
    "id": "nuauge-003-824f04",
@@ -25508,7 +25456,7 @@
     }
    ],
    "images": [],
-   "order": 41
+   "order": 42
   },
   {
    "id": "nuauge-003-254ed0",
@@ -25583,7 +25531,7 @@
     }
    ],
    "images": [],
-   "order": 42
+   "order": 43
   },
   {
    "id": "nuauge-003-97fa7a",
@@ -25658,7 +25606,7 @@
     }
    ],
    "images": [],
-   "order": 43
+   "order": 44
   },
   {
    "id": "nuauge-pjma-bd8569",
@@ -25760,7 +25708,7 @@
     }
    ],
    "images": [],
-   "order": 44
+   "order": 45
   },
   {
    "id": "nuauge-cmd-41ccfb",
@@ -25795,7 +25743,7 @@
     }
    ],
    "images": [],
-   "order": 49
+   "order": 50
   },
   {
    "id": "nuauge-pjmd-9d570c",
@@ -25934,7 +25882,7 @@
     }
    ],
    "images": [],
-   "order": 50
+   "order": 51
   },
   {
    "id": "nuauge-pjm-rubi-d718e2",
@@ -26041,7 +25989,7 @@
     }
    ],
    "images": [],
-   "order": 54
+   "order": 55
   },
   {
    "id": "nuauge-pjm-135446",
@@ -26094,7 +26042,7 @@
     }
    ],
    "images": [],
-   "order": 62
+   "order": 63
   },
   {
    "id": "nuauge-pjm-ef21d2",
@@ -26200,7 +26148,7 @@
     }
    ],
    "images": [],
-   "order": 64
+   "order": 65
   },
   {
    "id": "nuauge-2002-15b965",
@@ -26286,7 +26234,7 @@
     }
    ],
    "images": [],
-   "order": 65
+   "order": 66
   },
   {
    "id": "nuauge-2004-f243d1",
@@ -26318,7 +26266,7 @@
     }
    ],
    "images": [],
-   "order": 69
+   "order": 70
   },
   {
    "id": "nuauge-2005-b4236d",
@@ -26351,7 +26299,7 @@
     }
    ],
    "images": [],
-   "order": 70
+   "order": 71
   },
   {
    "id": "nuauge-2000501-07bc17",
@@ -26384,7 +26332,7 @@
     }
    ],
    "images": [],
-   "order": 71
+   "order": 72
   },
   {
    "id": "nuauge-2000-a5b92f",
@@ -26416,7 +26364,7 @@
     }
    ],
    "images": [],
-   "order": 72
+   "order": 73
   },
   {
    "id": "nuauge-2000501-5fa8e7",
@@ -26450,7 +26398,7 @@
     }
    ],
    "images": [],
-   "order": 73
+   "order": 74
   },
   {
    "id": "nuauge-2006-b92e66",
@@ -26588,7 +26536,7 @@
     }
    ],
    "images": [],
-   "order": 74
+   "order": 75
   },
   {
    "id": "nuauge-2013-f4b99f",
@@ -26638,7 +26586,7 @@
     }
    ],
    "images": [],
-   "order": 81
+   "order": 82
   },
   {
    "id": "nuauge-0000fa-d22a42",
@@ -26816,7 +26764,7 @@
     }
    ],
    "images": [],
-   "order": 83
+   "order": 84
   },
   {
    "id": "nuauge-sa-33e4a5",
@@ -26985,7 +26933,7 @@
     }
    ],
    "images": [],
-   "order": 87
+   "order": 88
   },
   {
    "id": "nuauge-392-ad3db3",
@@ -27019,7 +26967,7 @@
     }
    ],
    "images": [],
-   "order": 91
+   "order": 92
   },
   {
    "id": "nuauge-058-9fe73b",
@@ -27051,7 +26999,7 @@
     }
    ],
    "images": [],
-   "order": 94
+   "order": 95
   },
   {
    "id": "nuauge-357-d3e787",
@@ -27083,7 +27031,7 @@
     }
    ],
    "images": [],
-   "order": 96
+   "order": 97
   },
   {
    "id": "nuauge-392-7e4a3f",
@@ -27116,7 +27064,7 @@
     }
    ],
    "images": [],
-   "order": 98
+   "order": 99
   },
   {
    "id": "nuauge-501-x-c42ea0",
@@ -27185,7 +27133,7 @@
     }
    ],
    "images": [],
-   "order": 99
+   "order": 100
   },
   {
    "id": "nuauge-425-f20fdc",
@@ -27238,7 +27186,7 @@
     }
    ],
    "images": [],
-   "order": 109
+   "order": 110
   },
   {
    "id": "nuauge-425-e0e1e0",
@@ -27270,7 +27218,7 @@
     }
    ],
    "images": [],
-   "order": 110
+   "order": 111
   },
   {
    "id": "nuauge-1012-256497",
@@ -27340,7 +27288,7 @@
     "a8581ae2a84e70ee",
     "a86230e8f066df41"
    ],
-   "order": 112
+   "order": 113
   },
   {
    "id": "nuauge-fio-686e54",
@@ -27371,7 +27319,7 @@
     }
    ],
    "images": [],
-   "order": 113
+   "order": 114
   },
   {
    "id": "nuauge-1001-e945e7",
@@ -27402,7 +27350,7 @@
     }
    ],
    "images": [],
-   "order": 114
+   "order": 115
   },
   {
    "id": "nuauge-1001-e6b812",
@@ -27490,7 +27438,7 @@
     }
    ],
    "images": [],
-   "order": 115
+   "order": 116
   },
   {
    "id": "nuauge-1004-1f60b5",
@@ -27574,7 +27522,7 @@
     }
    ],
    "images": [],
-   "order": 119
+   "order": 120
   },
   {
    "id": "nuauge-900o-3e87cf",
@@ -27605,7 +27553,7 @@
     }
    ],
    "images": [],
-   "order": 123
+   "order": 124
   },
   {
    "id": "nuauge-001d-832232",
@@ -27637,7 +27585,7 @@
     }
    ],
    "images": [],
-   "order": 124
+   "order": 125
   },
   {
    "id": "nuauge-001d-84afe8",
@@ -27701,7 +27649,7 @@
     }
    ],
    "images": [],
-   "order": 125
+   "order": 126
   },
   {
    "id": "nuauge-1011-aa3bb4",
@@ -27765,7 +27713,7 @@
     }
    ],
    "images": [],
-   "order": 126
+   "order": 127
   },
   {
    "id": "nuauge-1008-b7e3b4",
@@ -27801,7 +27749,7 @@
     "20601311c1fa54cc",
     "25515d0e0e24e1df"
    ],
-   "order": 127
+   "order": 128
   },
   {
    "id": "nuauge-1005-f6fe3a",
@@ -27833,7 +27781,7 @@
     }
    ],
    "images": [],
-   "order": 128
+   "order": 129
   },
   {
    "id": "nuauge-1009-ac8119",
@@ -27865,7 +27813,7 @@
     }
    ],
    "images": [],
-   "order": 129
+   "order": 130
   },
   {
    "id": "nuauge-100-810579",
@@ -27950,7 +27898,7 @@
     }
    ],
    "images": [],
-   "order": 130
+   "order": 131
   },
   {
    "id": "nuauge-100-512d56",
@@ -28017,7 +27965,7 @@
     }
    ],
    "images": [],
-   "order": 134
+   "order": 135
   },
   {
    "id": "nuauge-leg-e9ad9a",
@@ -28080,7 +28028,7 @@
     }
    ],
    "images": [],
-   "order": 137
+   "order": 138
   },
   {
    "id": "nuauge-leg-com-bolso-634804",
@@ -28127,7 +28075,7 @@
     }
    ],
    "images": [],
-   "order": 138
+   "order": 139
   },
   {
    "id": "nuauge-leg-ziper-763e8d",
@@ -28245,7 +28193,7 @@
     }
    ],
    "images": [],
-   "order": 139
+   "order": 140
   },
   {
    "id": "nuauge-calca-leg-cirre-c058e7",
@@ -28279,7 +28227,7 @@
     }
    ],
    "images": [],
-   "order": 140
+   "order": 141
   },
   {
    "id": "nuauge-conjunto-fitness-001fc0",
@@ -28310,7 +28258,7 @@
     }
    ],
    "images": [],
-   "order": 141
+   "order": 142
   },
   {
    "id": "nuauge-3000-46acff",
@@ -28341,7 +28289,7 @@
     }
    ],
    "images": [],
-   "order": 142
+   "order": 143
   },
   {
    "id": "nuauge-3000-bf8b75",
@@ -28372,7 +28320,7 @@
     }
    ],
    "images": [],
-   "order": 143
+   "order": 144
   },
   {
    "id": "nuauge-2022-a529e5",
@@ -28404,7 +28352,7 @@
     }
    ],
    "images": [],
-   "order": 144
+   "order": 145
   },
   {
    "id": "nuauge-2029-0786ab",
@@ -28436,7 +28384,7 @@
     }
    ],
    "images": [],
-   "order": 145
+   "order": 146
   },
   {
    "id": "nuauge-2025-85e306",
@@ -28468,7 +28416,7 @@
     }
    ],
    "images": [],
-   "order": 146
+   "order": 147
   },
   {
    "id": "nuauge-2027-299757",
@@ -28516,7 +28464,7 @@
     }
    ],
    "images": [],
-   "order": 147
+   "order": 148
   },
   {
    "id": "atrevida-19446-636e25",
@@ -35980,6 +35928,23 @@
      ],
      "images": [
       "1f9e84ba2051527d"
+     ]
+    },
+    {
+     "id": "desejo",
+     "name": "Desejo",
+     "swatch": {
+      "type": "image",
+      "image": "063fbee49e73d797"
+     },
+     "sku": "19341",
+     "price": 3180,
+     "sizes": [
+      "M",
+      "G"
+     ],
+     "images": [
+      "063fbee49e73d797"
      ]
     },
     {
