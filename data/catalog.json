@@ -1,6 +1,90 @@
 {
- "generatedAt": "2026-12-15T05:59:10.231Z",
+ "generatedAt": "2026-12-16T04:03:27.472Z",
  "products": [
+  {
+   "id": "heisig-765-af8d7e",
+   "slug": "baby-dool-s-bj-detal-em-renda-765",
+   "name": "BABY DOOL S BJ DETAL EM RENDA SHORT LATEL DETAL EM RENDA LATERAL",
+   "sku": "765",
+   "category": "baby-dolls",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 14112,
+   "colors": [
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "765 BRANCO",
+     "price": 14112,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "009973ee2fb988ad",
+      "05a0cd11b241342d",
+      "0144f3cd294a829e",
+      "c01b71c7347c3746",
+      "c75afad013655ef4"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "30db80ff5662d165"
+     },
+     "sku": "765 RUBI",
+     "price": 14112,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "30db80ff5662d165",
+      "33f2a28c8746b44e",
+      "2c87ad14191202a6",
+      "4c15d623045a951f",
+      "c5a27f5d67d5ee25"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "1a642dba6fe9c2e9"
+     },
+     "sku": "765 PRETO",
+     "price": 14112,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "1a642dba6fe9c2e9",
+      "e1a766ecbf3f9086",
+      "1174f4074b9e0c4b",
+      "4e19b76646235f81",
+      "5e34f2875556ca8d"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 0
+  },
   {
    "id": "heisig-1042-7d9202",
    "slug": "sout-int-rendado-det-lateral-em-argola-1042",
@@ -56,7 +140,7 @@
    "images": [
     "dc7e090a2d8999af"
    ],
-   "order": 0
+   "order": 3
   },
   {
    "id": "heisig-797-te-queiro-408a80",
@@ -92,7 +176,7 @@
     }
    ],
    "images": [],
-   "order": 1
+   "order": 4
   },
   {
    "id": "heisig-460-c1c86b",
@@ -135,7 +219,8 @@
      "price": 8491,
      "sizes": [
       "P",
-      "M"
+      "M",
+      "G"
      ],
      "images": [
       "c393acad9c7f17a7",
@@ -337,7 +422,7 @@
     "41cf3b408b15f520",
     "02f8d026bdc8466e"
    ],
-   "order": 2
+   "order": 5
   },
   {
    "id": "heisig-1065-33fcec",
@@ -469,7 +554,7 @@
     }
    ],
    "images": [],
-   "order": 4
+   "order": 7
   },
   {
    "id": "heisig-773-d4fcb8",
@@ -523,6 +608,25 @@
      ]
     },
     {
+     "id": "azul-bebe",
+     "name": "Azul Bebe",
+     "swatch": {
+      "type": "image",
+      "image": "811f6aee7f70c9cf"
+     },
+     "sku": "773 AZUL BEBE",
+     "price": 9706,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "811f6aee7f70c9cf"
+     ]
+    },
+    {
      "id": "rosewood",
      "name": "Rosewood",
      "swatch": {
@@ -542,33 +646,13 @@
      ]
     },
     {
-     "id": "azul-bebe",
-     "name": "Azul Bebe",
-     "swatch": {
-      "type": "image",
-      "image": "98dd83b41d959633"
-     },
-     "sku": "773",
-     "price": 9706,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "98dd83b41d959633",
-      "cdc614f8f202b82a"
-     ]
-    },
-    {
      "id": "rubi",
      "name": "Rubi",
      "swatch": {
       "type": "image",
       "image": "97b1d6de5042cb20"
      },
-     "sku": "773",
+     "sku": "773 RUBI",
      "price": 9706,
      "sizes": [
       "P",
@@ -623,10 +707,8 @@
      ]
     }
    ],
-   "images": [
-    "97b1d6de5042cb20"
-   ],
-   "order": 5
+   "images": [],
+   "order": 8
   },
   {
    "id": "heisig-951-0dc7a9",
@@ -759,7 +841,7 @@
     }
    ],
    "images": [],
-   "order": 6
+   "order": 9
   },
   {
    "id": "heisig-981-3efa36",
@@ -1069,7 +1151,7 @@
     }
    ],
    "images": [],
-   "order": 7
+   "order": 10
   },
   {
    "id": "heisig-778-a7b985",
@@ -1269,7 +1351,7 @@
     "378dc5cc605d7d0f",
     "4e7716ffa636921e"
    ],
-   "order": 8
+   "order": 11
   },
   {
    "id": "heisig-740-90aee3",
@@ -1443,7 +1525,7 @@
     "fc88a036e6d88ff4",
     "e99b42c3eab4958c"
    ],
-   "order": 9
+   "order": 12
   },
   {
    "id": "heisig-052-559332",
@@ -1709,7 +1791,7 @@
     "d5ee49826dc06c28",
     "b6d2249d7f4c17a9"
    ],
-   "order": 10
+   "order": 13
   },
   {
    "id": "heisig-989-2e49e4",
@@ -1840,7 +1922,7 @@
     "f43bbd5a3b300c08",
     "287dd1eb89664e23"
    ],
-   "order": 11
+   "order": 14
   },
   {
    "id": "heisig-460-a69715",
@@ -1875,7 +1957,7 @@
     }
    ],
    "images": [],
-   "order": 12
+   "order": 15
   },
   {
    "id": "heisig-946-8f5be2",
@@ -1907,7 +1989,7 @@
     }
    ],
    "images": [],
-   "order": 13
+   "order": 16
   },
   {
    "id": "heisig-936-884576",
@@ -1942,7 +2024,7 @@
     }
    ],
    "images": [],
-   "order": 14
+   "order": 17
   },
   {
    "id": "heisig-949-a8872f",
@@ -1998,7 +2080,7 @@
    "images": [
     "cd2c71d764bf6ffd"
    ],
-   "order": 15
+   "order": 18
   },
   {
    "id": "heisig-591-5d4de4",
@@ -2096,7 +2178,7 @@
     "f5ac5b089a93d44d",
     "42fa9fe1ce019c42"
    ],
-   "order": 17
+   "order": 20
   },
   {
    "id": "heisig-604-268322",
@@ -2133,7 +2215,7 @@
     }
    ],
    "images": [],
-   "order": 18
+   "order": 21
   },
   {
    "id": "heisig-884-2fc677",
@@ -2169,7 +2251,7 @@
     }
    ],
    "images": [],
-   "order": 19
+   "order": 22
   },
   {
    "id": "heisig-773-20f3f6",
@@ -2205,7 +2287,7 @@
     }
    ],
    "images": [],
-   "order": 20
+   "order": 23
   },
   {
    "id": "heisig-728-764094",
@@ -2300,7 +2382,7 @@
     "079d55f3f8532297",
     "bc3b5aa52bd21e4d"
    ],
-   "order": 21
+   "order": 24
   },
   {
    "id": "heisig-943-450b3b",
@@ -2378,7 +2460,7 @@
    "images": [
     "f0d6e175651d5da0"
    ],
-   "order": 22
+   "order": 25
   },
   {
    "id": "heisig-812-903534",
@@ -2568,7 +2650,7 @@
     "ac0cbfd09166d002",
     "61e8999e37dc9ac5"
    ],
-   "order": 25
+   "order": 29
   },
   {
    "id": "heisig-884-9550ac",
@@ -2735,7 +2817,7 @@
     "ba62134b9f5bc4f0",
     "fbc63ed1f3eae134"
    ],
-   "order": 26
+   "order": 30
   },
   {
    "id": "heisig-942-d55e61",
@@ -2855,7 +2937,7 @@
    "images": [
     "ca432c48ca446df1"
    ],
-   "order": 28
+   "order": 32
   },
   {
    "id": "heisig-989-te-quiero-eb10fe",
@@ -2891,7 +2973,7 @@
     }
    ],
    "images": [],
-   "order": 45
+   "order": 49
   },
   {
    "id": "heisig-978-te-quiero-38d6f1",
@@ -2923,7 +3005,7 @@
     }
    ],
    "images": [],
-   "order": 47
+   "order": 51
   },
   {
    "id": "heisig-790-cceb29",
@@ -3067,7 +3149,7 @@
    "images": [
     "9f4eb583e0718094"
    ],
-   "order": 54
+   "order": 58
   },
   {
    "id": "heisig-611-80b69e",
@@ -3248,7 +3330,7 @@
     "e9fde464ed1a2a78",
     "362d299fad7036df"
    ],
-   "order": 55
+   "order": 59
   },
   {
    "id": "heisig-979-26b874",
@@ -3331,7 +3413,7 @@
     }
    ],
    "images": [],
-   "order": 57
+   "order": 61
   },
   {
    "id": "heisig-978-e9986b",
@@ -3380,7 +3462,7 @@
     }
    ],
    "images": [],
-   "order": 63
+   "order": 67
   },
   {
    "id": "heisig-981-preto-xadrez-48bf27",
@@ -3414,7 +3496,7 @@
     }
    ],
    "images": [],
-   "order": 64
+   "order": 68
   },
   {
    "id": "heisig-981-azul-mar-agua-de-cheiro-e90a68",
@@ -3448,7 +3530,7 @@
     }
    ],
    "images": [],
-   "order": 66
+   "order": 70
   },
   {
    "id": "heisig-981-flame-mousse-c22a0f",
@@ -3482,7 +3564,7 @@
     }
    ],
    "images": [],
-   "order": 68
+   "order": 72
   },
   {
    "id": "heisig-981-algodao-doce-652104",
@@ -3516,7 +3598,7 @@
     }
    ],
    "images": [],
-   "order": 82
+   "order": 86
   },
   {
    "id": "heisig-885-4fb576",
@@ -3574,7 +3656,7 @@
     }
    ],
    "images": [],
-   "order": 94
+   "order": 98
   },
   {
    "id": "heisig-740-bd080e",
@@ -3585,7 +3667,7 @@
    "tags": [],
    "line": "ousada",
    "source": "heisig",
-   "priceFrom": 8187,
+   "priceFrom": 9706,
    "colors": [
     {
      "id": "sun-kisses",
@@ -3595,7 +3677,7 @@
       "image": "81303bd194ae6cc1"
      },
      "sku": "740 SUN KISSES",
-     "price": 8187,
+     "price": 9706,
      "sizes": [
       "P",
       "M",
@@ -3610,7 +3692,7 @@
     }
    ],
    "images": [],
-   "order": 96
+   "order": 100
   },
   {
    "id": "heisig-1055-0fc091",
@@ -3690,7 +3772,7 @@
    "images": [
     "2215b44e1f294eea"
    ],
-   "order": 97
+   "order": 101
   },
   {
    "id": "heisig-936-df1e55",
@@ -3865,7 +3947,7 @@
    "images": [
     "1b0f5bf7e1b7949f"
    ],
-   "order": 98
+   "order": 102
   },
   {
    "id": "heisig-945-13bfae",
@@ -3941,7 +4023,7 @@
    "images": [
     "5434ae2d4c12ac8d"
    ],
-   "order": 100
+   "order": 104
   },
   {
    "id": "heisig-805-9ffca9",
@@ -4122,7 +4204,7 @@
     "4c1ed7127f90abfc",
     "b804f814dab518ba"
    ],
-   "order": 101
+   "order": 105
   },
   {
    "id": "heisig-953-c0eafe",
@@ -4294,7 +4376,7 @@
     "19d0fb3308456464",
     "2c53557a43730f59"
    ],
-   "order": 102
+   "order": 106
   },
   {
    "id": "heisig-686-e30070",
@@ -4382,7 +4464,7 @@
     "35641402224dcf46",
     "8034c44de57acd79"
    ],
-   "order": 103
+   "order": 107
   },
   {
    "id": "heisig-888-9c12a2",
@@ -4452,7 +4534,7 @@
    "images": [
     "adbd0e8221a28dd9"
    ],
-   "order": 104
+   "order": 108
   },
   {
    "id": "heisig-991-315357",
@@ -4647,7 +4729,7 @@
     "bc1dae19c8d94c2b",
     "3fce091a9a563e3f"
    ],
-   "order": 105
+   "order": 109
   },
   {
    "id": "heisig-1000-471920",
@@ -4744,7 +4826,7 @@
     "dfcc86765b14a84e",
     "2af6d1ed372e5190"
    ],
-   "order": 106
+   "order": 110
   },
   {
    "id": "heisig-974-8364c1",
@@ -4854,7 +4936,7 @@
     "249e45539d55f38c",
     "d18195b2aaa98ed3"
    ],
-   "order": 107
+   "order": 111
   },
   {
    "id": "heisig-976-021486",
@@ -5172,7 +5254,7 @@
     "84676283fd177ceb",
     "8065ff737ebbb914"
    ],
-   "order": 108
+   "order": 112
   },
   {
    "id": "heisig-944-ea6103",
@@ -5267,7 +5349,7 @@
    "images": [
     "816fd2244c4e503c"
    ],
-   "order": 109
+   "order": 113
   },
   {
    "id": "heisig-811-01dc69",
@@ -5416,7 +5498,7 @@
    "images": [
     "d91ec1cbfd9741e6"
    ],
-   "order": 110
+   "order": 114
   },
   {
    "id": "heisig-947-fe3300",
@@ -5491,7 +5573,7 @@
    "images": [
     "496a9c1609da8d7f"
    ],
-   "order": 111
+   "order": 115
   },
   {
    "id": "heisig-716-e83b35",
@@ -5582,7 +5664,7 @@
     "c9aca45a8b1536e3",
     "0bf514cf9a49c09d"
    ],
-   "order": 112
+   "order": 116
   },
   {
    "id": "heisig-917-93b6f7",
@@ -5682,7 +5764,7 @@
    "images": [
     "a5cd1f2d0c73df97"
    ],
-   "order": 113
+   "order": 117
   },
   {
    "id": "heisig-1034-5b02e1",
@@ -5775,7 +5857,7 @@
    "images": [
     "c082708a7f5628d4"
    ],
-   "order": 114
+   "order": 118
   },
   {
    "id": "heisig-1075-apaga-meu-fogo-5d1288",
@@ -5808,7 +5890,7 @@
     }
    ],
    "images": [],
-   "order": 115
+   "order": 119
   },
   {
    "id": "heisig-819-25a463",
@@ -5862,7 +5944,7 @@
     "9ad331e591cb0c72",
     "bb8adc39d7ed7d15"
    ],
-   "order": 116
+   "order": 120
   },
   {
    "id": "heisig-1072-eb8f0f",
@@ -5897,7 +5979,7 @@
     }
    ],
    "images": [],
-   "order": 117
+   "order": 121
   },
   {
    "id": "heisig-1072-e0ffc2",
@@ -5932,7 +6014,7 @@
     }
    ],
    "images": [],
-   "order": 118
+   "order": 122
   },
   {
    "id": "heisig-1072-73586a",
@@ -5967,7 +6049,7 @@
     }
    ],
    "images": [],
-   "order": 119
+   "order": 123
   },
   {
    "id": "heisig-1072-a4fbfb",
@@ -6001,7 +6083,7 @@
     }
    ],
    "images": [],
-   "order": 120
+   "order": 124
   },
   {
    "id": "heisig-1072-e62a0b",
@@ -6036,7 +6118,7 @@
     }
    ],
    "images": [],
-   "order": 121
+   "order": 125
   },
   {
    "id": "heisig-1072-cd06c7",
@@ -6071,7 +6153,7 @@
     }
    ],
    "images": [],
-   "order": 122
+   "order": 126
   },
   {
    "id": "heisig-1072-4499ca",
@@ -6106,7 +6188,7 @@
     }
    ],
    "images": [],
-   "order": 123
+   "order": 127
   },
   {
    "id": "heisig-880-e8ff8b",
@@ -6198,7 +6280,7 @@
     "2d1f12ba8f7b5057",
     "d6e16ff532233349"
    ],
-   "order": 124
+   "order": 128
   },
   {
    "id": "heisig-048-e3613b",
@@ -6346,7 +6428,7 @@
    "images": [
     "0aecef71f137efe4"
    ],
-   "order": 125
+   "order": 129
   },
   {
    "id": "heisig-758-6c5e69",
@@ -6443,7 +6525,7 @@
    "images": [
     "9a3c5904c2194261"
    ],
-   "order": 126
+   "order": 130
   },
   {
    "id": "heisig-757-d8c4cf",
@@ -6538,7 +6620,7 @@
     "187112107e55d9fe",
     "a9d8d77fdf314b85"
    ],
-   "order": 127
+   "order": 131
   },
   {
    "id": "heisig-003-8c9149",
@@ -6779,7 +6861,7 @@
     "682a920802b5fafb",
     "93d71bc00d66bd9d"
    ],
-   "order": 128
+   "order": 132
   },
   {
    "id": "heisig-604-439d94",
@@ -7081,7 +7163,7 @@
     "0017306089dae58c",
     "62ae8f973780e25e"
    ],
-   "order": 129
+   "order": 133
   },
   {
    "id": "heisig-806-1d47a5",
@@ -7169,7 +7251,7 @@
    "images": [
     "fdc1d2e4046fc4c0"
    ],
-   "order": 130
+   "order": 134
   },
   {
    "id": "heisig-506-1af574",
@@ -7365,7 +7447,7 @@
     "25b6efeeb99d6950",
     "8dc6a6656c720c7a"
    ],
-   "order": 131
+   "order": 135
   },
   {
    "id": "heisig-004-8d20f2",
@@ -7655,7 +7737,7 @@
     "8e5f3adf9a2c9273",
     "9e9d8091b717d93d"
    ],
-   "order": 132
+   "order": 136
   },
   {
    "id": "heisig-132-83de09",
@@ -7840,7 +7922,7 @@
     "821a1e16190afa54",
     "1c89b696f5d8fa02"
    ],
-   "order": 133
+   "order": 137
   },
   {
    "id": "heisig-794-dd5627",
@@ -7938,7 +8020,7 @@
    "images": [
     "f168a793e97355ce"
    ],
-   "order": 134
+   "order": 138
   },
   {
    "id": "heisig-878-274cb5",
@@ -8032,7 +8114,7 @@
     "ae3e2cbc722b5306",
     "20fc8b82e93a3920"
    ],
-   "order": 136
+   "order": 140
   },
   {
    "id": "heisig-175-6977fa",
@@ -8263,7 +8345,7 @@
     "ca43a18e3645890b",
     "1a9f2d9c8ac26f00"
    ],
-   "order": 137
+   "order": 141
   },
   {
    "id": "heisig-995-81fa64",
@@ -8362,7 +8444,7 @@
    "images": [
     "dbd775ce85df2cd4"
    ],
-   "order": 138
+   "order": 142
   },
   {
    "id": "heisig-1054-ca95a7",
@@ -8554,7 +8636,7 @@
     }
    ],
    "images": [],
-   "order": 139
+   "order": 143
   },
   {
    "id": "heisig-1069-8499e6",
@@ -8694,7 +8776,7 @@
     }
    ],
    "images": [],
-   "order": 142
+   "order": 146
   },
   {
    "id": "heisig-1069-est-preto-b894d5",
@@ -8728,7 +8810,7 @@
     }
    ],
    "images": [],
-   "order": 147
+   "order": 151
   },
   {
    "id": "heisig-1069-5557b6",
@@ -8760,7 +8842,7 @@
     }
    ],
    "images": [],
-   "order": 152
+   "order": 156
   },
   {
    "id": "heisig-1070-ebad0c",
@@ -8881,7 +8963,7 @@
     }
    ],
    "images": [],
-   "order": 157
+   "order": 161
   },
   {
    "id": "heisig-797-e6b701",
@@ -8961,7 +9043,7 @@
     }
    ],
    "images": [],
-   "order": 163
+   "order": 167
   },
   {
    "id": "heisig-1067-400a3d",
@@ -9045,7 +9127,7 @@
     }
    ],
    "images": [],
-   "order": 164
+   "order": 168
   },
   {
    "id": "heisig-932-00e7ef",
@@ -9125,7 +9207,7 @@
    "images": [
     "8e655afce0f8b64c"
    ],
-   "order": 165
+   "order": 169
   },
   {
    "id": "heisig-931-4f6685",
@@ -9181,7 +9263,7 @@
    "images": [
     "0c59aa39763a8894"
    ],
-   "order": 167
+   "order": 171
   },
   {
    "id": "heisig-930-8f0219",
@@ -9240,7 +9322,7 @@
    "images": [
     "7dafa117e4557672"
    ],
-   "order": 169
+   "order": 173
   },
   {
    "id": "heisig-933-f57b26",
@@ -9317,7 +9399,7 @@
    "images": [
     "8d717122bebd88bb"
    ],
-   "order": 172
+   "order": 176
   },
   {
    "id": "heisig-1056-c2abcc",
@@ -9393,7 +9475,7 @@
     "74a659f97b245ea1",
     "22851fa19394fcf9"
    ],
-   "order": 174
+   "order": 178
   },
   {
    "id": "heisig-1076-faz-o-pix-09daf5",
@@ -9428,7 +9510,7 @@
     }
    ],
    "images": [],
-   "order": 176
+   "order": 180
   },
   {
    "id": "heisig-941-10d32e",
@@ -9500,7 +9582,7 @@
    "images": [
     "0a4584f550ed8942"
    ],
-   "order": 177
+   "order": 181
   },
   {
    "id": "heisig-1077-safada-ef0f21",
@@ -9551,7 +9633,7 @@
     "15bbb9d4a9c75c1d",
     "da5f59694c10d4fb"
    ],
-   "order": 178
+   "order": 182
   },
   {
    "id": "heisig-801-abae7a",
@@ -9630,7 +9712,7 @@
     "42392e46485d40b7",
     "5eb3a6aaf60bfcbb"
    ],
-   "order": 179
+   "order": 183
   },
   {
    "id": "heisig-940-d0b4d3",
@@ -9726,7 +9808,7 @@
     "b44710044e2f28e6",
     "aa961e7d4c72ff62"
    ],
-   "order": 180
+   "order": 184
   },
   {
    "id": "heisig-808-74629f",
@@ -9739,6 +9821,46 @@
    "source": "heisig",
    "priceFrom": 8947,
    "colors": [
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "aadc7a11a4d618e6"
+     },
+     "sku": "808 RUBI",
+     "price": 8947,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "aadc7a11a4d618e6",
+      "d2de42452e426a12"
+     ]
+    },
+    {
+     "id": "preto",
+     "name": "Preto",
+     "swatch": {
+      "type": "image",
+      "image": "882132ba951306d6"
+     },
+     "sku": "808 PRETO",
+     "price": 8947,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "882132ba951306d6",
+      "7f9fc2f6f6daaf0f"
+     ]
+    },
     {
      "id": "branco",
      "name": "Branco",
@@ -9777,58 +9899,14 @@
      "images": [
       "4a660a14a08a19f1"
      ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "bc9a7549c161405e"
-     },
-     "sku": "808",
-     "price": 8947,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "bc9a7549c161405e",
-      "177112656c76c369"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "01d6598e74c18f76"
-     },
-     "sku": "808",
-     "price": 8947,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "01d6598e74c18f76",
-      "74073702a0f499c0",
-      "31b45720ba9be7c8",
-      "258d9ce79cb5c0ff",
-      "9c34b0ed6b51b43d"
-     ]
     }
    ],
    "images": [
     "1e3d52d16959caeb",
-    "acf785e9a4578bf8",
-    "9d7f70d1b6fcf209",
-    "22785f7997afb063"
+    "258d9ce79cb5c0ff",
+    "9c34b0ed6b51b43d"
    ],
-   "order": 181
+   "order": 185
   },
   {
    "id": "heisig-809-1990f5",
@@ -9842,13 +9920,33 @@
    "priceFrom": 10162,
    "colors": [
     {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "475300d2a696705c"
+     },
+     "sku": "809 RUBI",
+     "price": 10162,
+     "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+     ],
+     "images": [
+      "475300d2a696705c",
+      "1e021a04f73ef169"
+     ]
+    },
+    {
      "id": "branco",
      "name": "Branco",
      "swatch": {
       "type": "hex",
       "value": "#FFFFFF"
      },
-     "sku": "809",
+     "sku": "809 BRANCO",
      "price": 10162,
      "sizes": [
       "P",
@@ -9857,30 +9955,8 @@
       "GG"
      ],
      "images": [
-      "f87c3805c7f891c0",
-      "a41601541ba7dc90",
-      "b07843947f397698"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "b95b6c5648477936"
-     },
-     "sku": "809",
-     "price": 10162,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "b95b6c5648477936",
-      "f9c72fb418efbf95",
-      "ee2c9016832bd4a7"
+      "89649419d2766246",
+      "cd5c8782e41d5dc5"
      ]
     },
     {
@@ -9890,7 +9966,7 @@
       "type": "image",
       "image": "b947284ee4c78a91"
      },
-     "sku": "809",
+     "sku": "809 PRETO",
      "price": 10162,
      "sizes": [
       "P",
@@ -9907,10 +9983,8 @@
      ]
     }
    ],
-   "images": [
-    "b95b6c5648477936"
-   ],
-   "order": 182
+   "images": [],
+   "order": 188
   },
   {
    "id": "heisig-766-9b3943",
@@ -9986,7 +10060,7 @@
     "9bbddd3148daec66",
     "f48bb1cec000417e"
    ],
-   "order": 183
+   "order": 191
   },
   {
    "id": "heisig-889-3e0c21",
@@ -10063,7 +10137,7 @@
    "images": [
     "0fcc928a33d3a242"
    ],
-   "order": 184
+   "order": 192
   },
   {
    "id": "heisig-938-21902a",
@@ -10138,7 +10212,7 @@
    "images": [
     "933b613f430618a9"
    ],
-   "order": 185
+   "order": 193
   },
   {
    "id": "heisig-934-907a6a",
@@ -10217,7 +10291,7 @@
    "images": [
     "0ba898891876dd86"
    ],
-   "order": 187
+   "order": 195
   },
   {
    "id": "heisig-939-36c06a",
@@ -10295,7 +10369,7 @@
    "images": [
     "5d42364fc4ff4838"
    ],
-   "order": 188
+   "order": 196
   },
   {
    "id": "heisig-937-5a28e2",
@@ -10373,7 +10447,7 @@
    "images": [
     "a95e5296b0c0e571"
    ],
-   "order": 193
+   "order": 201
   },
   {
    "id": "heisig-785-c45cd8",
@@ -10468,7 +10542,67 @@
     "8e67c349dc9e8712",
     "20bce626cbe9d61a"
    ],
-   "order": 194
+   "order": 202
+  },
+  {
+   "id": "heisig-820-230c14",
+   "slug": "conjunto-nadador-det-em-renda-cal-fio-820",
+   "name": "CONJUNTO NADADOR DET EM RENDA CAL FIO DUPLO DET EM RENDA",
+   "sku": "820",
+   "category": "conjuntos",
+   "tags": [],
+   "line": "ousada",
+   "source": "heisig",
+   "priceFrom": 6820,
+   "colors": [
+    {
+     "id": "branco",
+     "name": "Branco",
+     "swatch": {
+      "type": "hex",
+      "value": "#FFFFFF"
+     },
+     "sku": "820",
+     "price": 6820,
+     "sizes": [
+      "P",
+      "GG"
+     ],
+     "images": [
+      "242f39d762e3a840",
+      "3f155d8d68e3a1cd",
+      "3e55cf8208d0bbfb",
+      "2cc039aa372847d9",
+      "9dcde6cb27425b76",
+      "12a538a19f227e28"
+     ]
+    },
+    {
+     "id": "rubi",
+     "name": "Rubi",
+     "swatch": {
+      "type": "image",
+      "image": "43c5b3a766a28fdf"
+     },
+     "sku": "820",
+     "price": 6820,
+     "sizes": [
+      "P"
+     ],
+     "images": [
+      "43c5b3a766a28fdf",
+      "fbad32b3aeca0c50",
+      "f41e18f75293daa7"
+     ]
+    }
+   ],
+   "images": [
+    "43c5b3a766a28fdf",
+    "e370179ec9d97601",
+    "f73f9b42caf3d152",
+    "93653bcfcf9e39a3"
+   ],
+   "order": 205
   },
   {
    "id": "heisig-798-05005a",
@@ -10566,150 +10700,7 @@
    "images": [
     "9331c245a01b66f5"
    ],
-   "order": 197
-  },
-  {
-   "id": "heisig-765-af8d7e",
-   "slug": "baby-dool-s-bj-detal-em-renda-765",
-   "name": "BABY DOOL S BJ DETAL EM RENDA SHORT LATEL DETAL EM RENDA LATERAL",
-   "sku": "765",
-   "category": "baby-dolls",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 9403,
-   "colors": [
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "765",
-     "price": 9403,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "9fba32fd85aa67bd",
-      "6ea632f7c0b6a0ac",
-      "ccce0a140df54ada",
-      "70a9e5806b878b30",
-      "90b73093777e7948",
-      "a847e58bbb74d201"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "4c15d623045a951f"
-     },
-     "sku": "765",
-     "price": 9403,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "4c15d623045a951f",
-      "c5a27f5d67d5ee25",
-      "2c87ad14191202a6"
-     ]
-    },
-    {
-     "id": "preto",
-     "name": "Preto",
-     "swatch": {
-      "type": "image",
-      "image": "25aa7f4f5fbbacfd"
-     },
-     "sku": "765",
-     "price": 9403,
-     "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-     ],
-     "images": [
-      "25aa7f4f5fbbacfd",
-      "428910876716d125",
-      "735277ea4208c85a"
-     ]
-    }
-   ],
-   "images": [
-    "4c15d623045a951f"
-   ],
-   "order": 198
-  },
-  {
-   "id": "heisig-820-230c14",
-   "slug": "conjunto-nadador-det-em-renda-cal-fio-820",
-   "name": "CONJUNTO NADADOR DET EM RENDA CAL FIO DUPLO DET EM RENDA",
-   "sku": "820",
-   "category": "conjuntos",
-   "tags": [],
-   "line": "ousada",
-   "source": "heisig",
-   "priceFrom": 6820,
-   "colors": [
-    {
-     "id": "branco",
-     "name": "Branco",
-     "swatch": {
-      "type": "hex",
-      "value": "#FFFFFF"
-     },
-     "sku": "820",
-     "price": 6820,
-     "sizes": [
-      "P",
-      "GG"
-     ],
-     "images": [
-      "242f39d762e3a840",
-      "3f155d8d68e3a1cd",
-      "3e55cf8208d0bbfb",
-      "2cc039aa372847d9",
-      "9dcde6cb27425b76",
-      "12a538a19f227e28"
-     ]
-    },
-    {
-     "id": "rubi",
-     "name": "Rubi",
-     "swatch": {
-      "type": "image",
-      "image": "43c5b3a766a28fdf"
-     },
-     "sku": "820",
-     "price": 6820,
-     "sizes": [
-      "P"
-     ],
-     "images": [
-      "43c5b3a766a28fdf",
-      "fbad32b3aeca0c50",
-      "f41e18f75293daa7"
-     ]
-    }
-   ],
-   "images": [
-    "43c5b3a766a28fdf",
-    "e370179ec9d97601",
-    "f73f9b42caf3d152",
-    "93653bcfcf9e39a3"
-   ],
-   "order": 199
+   "order": 206
   },
   {
    "id": "heisig-858-cd0f8c",
@@ -10788,7 +10779,7 @@
    "images": [
     "19289901af1eb44f"
    ],
-   "order": 200
+   "order": 207
   },
   {
    "id": "heisig-814-ea2291",
@@ -10868,7 +10859,7 @@
    "images": [
     "a434d7a552556fe7"
    ],
-   "order": 201
+   "order": 208
   },
   {
    "id": "heisig-793-a70d5b",
@@ -10965,7 +10956,7 @@
    "images": [
     "fed7f8df84586594"
    ],
-   "order": 202
+   "order": 209
   },
   {
    "id": "heisig-804-ea6281",
@@ -11035,7 +11026,7 @@
    "images": [
     "dafe483dd22a858a"
    ],
-   "order": 203
+   "order": 210
   },
   {
    "id": "heisig-817-94bed2",
@@ -11068,7 +11059,7 @@
     }
    ],
    "images": [],
-   "order": 204
+   "order": 211
   },
   {
    "id": "heisig-1057-2d3c21",
@@ -11128,7 +11119,7 @@
     "3dcf0f1c9176c3de",
     "a4c2ae38f597e97b"
    ],
-   "order": 205
+   "order": 212
   },
   {
    "id": "heisig-1058-7ff80a",
@@ -11225,7 +11216,7 @@
    "images": [
     "9d564bd45363f34a"
    ],
-   "order": 206
+   "order": 213
   },
   {
    "id": "heisig-764-b48416",
@@ -11353,7 +11344,7 @@
    "images": [
     "25f8736ab2f6919a"
    ],
-   "order": 207
+   "order": 214
   },
   {
    "id": "heisig-948-9b531a",
@@ -11427,7 +11418,7 @@
    "images": [
     "afd1d14fd492852c"
    ],
-   "order": 208
+   "order": 215
   },
   {
    "id": "heisig-1059-365f39",
@@ -11504,7 +11495,7 @@
     }
    ],
    "images": [],
-   "order": 209
+   "order": 216
   },
   {
    "id": "heisig-1060-3fa98d",
@@ -11537,7 +11528,7 @@
     }
    ],
    "images": [],
-   "order": 212
+   "order": 219
   },
   {
    "id": "heisig-1061-c9061c",
@@ -11573,7 +11564,7 @@
     }
    ],
    "images": [],
-   "order": 213
+   "order": 220
   },
   {
    "id": "heisig-1080-come-gostoso-6ff6ba",
@@ -11606,7 +11597,7 @@
     }
    ],
    "images": [],
-   "order": 214
+   "order": 221
   },
   {
    "id": "heisig-1062-e6e277",
@@ -11642,7 +11633,7 @@
     }
    ],
    "images": [],
-   "order": 215
+   "order": 222
   },
   {
    "id": "heisig-1081-me-fode-aad586",
@@ -11691,7 +11682,7 @@
    "images": [
     "487c3e64b2404d2b"
    ],
-   "order": 216
+   "order": 223
   },
   {
    "id": "heisig-1051-d015f9",
@@ -11778,7 +11769,7 @@
    "images": [
     "39060a92a37eda30"
    ],
-   "order": 217
+   "order": 224
   },
   {
    "id": "heisig-922-7f712e",
@@ -11876,7 +11867,7 @@
     "8bdce1483c0e8c0e",
     "a6ebe3da7bbb40ed"
    ],
-   "order": 218
+   "order": 225
   },
   {
    "id": "heisig-1084-putinha-05ab9c",
@@ -11925,7 +11916,7 @@
    "images": [
     "bc919ad51c082cab"
    ],
-   "order": 219
+   "order": 226
   },
   {
    "id": "heisig-990-e85500",
@@ -11996,7 +11987,7 @@
     "e06066f73931fef1",
     "8a98b645d801962e"
    ],
-   "order": 220
+   "order": 227
   },
   {
    "id": "heisig-1085-sou-sua-cbb00d",
@@ -12045,7 +12036,7 @@
    "images": [
     "fe4c6be244e3a2f9"
    ],
-   "order": 221
+   "order": 228
   },
   {
    "id": "heisig-1074-b2176b",
@@ -12078,7 +12069,7 @@
     }
    ],
    "images": [],
-   "order": 222
+   "order": 229
   },
   {
    "id": "heisig-1087-tarada-935a25",
@@ -12111,7 +12102,7 @@
     }
    ],
    "images": [],
-   "order": 223
+   "order": 230
   },
   {
    "id": "heisig-1079-toda-sua-a2fbb9",
@@ -12145,7 +12136,7 @@
     }
    ],
    "images": [],
-   "order": 224
+   "order": 231
   },
   {
    "id": "heisig-1082-me-chupa-0c31b7",
@@ -12178,7 +12169,7 @@
     }
    ],
    "images": [],
-   "order": 225
+   "order": 232
   },
   {
    "id": "heisig-1088-usa-e-abusa-32685e",
@@ -12211,7 +12202,7 @@
     }
    ],
    "images": [],
-   "order": 226
+   "order": 233
   },
   {
    "id": "heisig-1092-fode-gostoso-bfaa1a",
@@ -12244,7 +12235,7 @@
     }
    ],
    "images": [],
-   "order": 227
+   "order": 234
   },
   {
    "id": "heisig-1094-cu-ta-on-5df550",
@@ -12277,7 +12268,7 @@
     }
    ],
    "images": [],
-   "order": 228
+   "order": 235
   },
   {
    "id": "heisig-007-b79d8c",
@@ -12309,7 +12300,7 @@
     }
    ],
    "images": [],
-   "order": 229
+   "order": 236
   },
   {
    "id": "heisig-914-510d78",
@@ -12393,7 +12384,7 @@
     "ead64b0c53090354",
     "cd52067050b2718e"
    ],
-   "order": 230
+   "order": 237
   },
   {
    "id": "heisig-006-779ce0",
@@ -12426,7 +12417,7 @@
     }
    ],
    "images": [],
-   "order": 231
+   "order": 238
   },
   {
    "id": "heisig-697-e6f972",
@@ -12516,7 +12507,7 @@
    "images": [
     "e43da0d592503493"
    ],
-   "order": 232
+   "order": 239
   },
   {
    "id": "heisig-005-a9a61e",
@@ -12549,7 +12540,7 @@
     }
    ],
    "images": [],
-   "order": 233
+   "order": 240
   },
   {
    "id": "heisig-915-480747",
@@ -12653,7 +12644,7 @@
     "618fb920de37e575",
     "a0655778f9cf026e"
    ],
-   "order": 234
+   "order": 241
   },
   {
    "id": "heisig-704-a15681",
@@ -12768,7 +12759,7 @@
     "74ea945026f04e60",
     "cdd33b6119c3a5bf"
    ],
-   "order": 235
+   "order": 242
   },
   {
    "id": "heisig-1068-1dcf6e",
@@ -12802,7 +12793,7 @@
     }
    ],
    "images": [],
-   "order": 236
+   "order": 243
   },
   {
    "id": "heisig-964-0dc607",
@@ -12921,7 +12912,7 @@
     "33c78b79b30e199a",
     "84569e5ddac1171f"
    ],
-   "order": 237
+   "order": 244
   },
   {
    "id": "heisig-916-8bf86d",
@@ -13026,7 +13017,7 @@
     "e9c6cb39b9d189fa",
     "5f22223e4ee631f1"
    ],
-   "order": 238
+   "order": 245
   },
   {
    "id": "heisig-918-b1b034",
@@ -13121,7 +13112,7 @@
     "5b152866bc1723d4",
     "603cdd3d4a0b6e26"
    ],
-   "order": 239
+   "order": 246
   },
   {
    "id": "heisig-980-f363a6",
@@ -13198,7 +13189,7 @@
    "images": [
     "0ee951ca370036a0"
    ],
-   "order": 240
+   "order": 247
   },
   {
    "id": "heisig-963-c55e72",
@@ -13277,7 +13268,7 @@
     "ee458b6e0c63a22c",
     "191fd2c676a2fb1e"
    ],
-   "order": 241
+   "order": 248
   },
   {
    "id": "heisig-731-77cb95",
@@ -13360,7 +13351,7 @@
    "images": [
     "40941af5f8d24df4"
    ],
-   "order": 242
+   "order": 249
   },
   {
    "id": "heisig-616-198e0b",
@@ -13893,7 +13884,7 @@
     "9c0ae9570172960f",
     "48ca19570816588e"
    ],
-   "order": 243
+   "order": 250
   },
   {
    "id": "heisig-768-7c94e1",
@@ -14205,7 +14196,7 @@
     "5123ae4c7bc0a655",
     "957a9f4477e534f0"
    ],
-   "order": 244
+   "order": 251
   },
   {
    "id": "heisig-237-81ddd5",
@@ -14315,7 +14306,6 @@
      "price": 2719,
      "sizes": [
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -14473,7 +14463,7 @@
     "e85a0cb71aa9dc5c",
     "1833ac097b906cdd"
    ],
-   "order": 245
+   "order": 252
   },
   {
    "id": "heisig-157-a25463",
@@ -14662,7 +14652,7 @@
     "388c65e09f566246",
     "6fa0735d40bed64c"
    ],
-   "order": 246
+   "order": 253
   },
   {
    "id": "heisig-507-b11a6a",
@@ -14808,7 +14798,7 @@
     "d1c2526ffeefbc4c",
     "e796fc2c327f0c65"
    ],
-   "order": 247
+   "order": 254
   },
   {
    "id": "heisig-429-a67922",
@@ -15168,7 +15158,7 @@
     "46c84af0844ca4e6",
     "23fba66d52359e10"
    ],
-   "order": 248
+   "order": 255
   },
   {
    "id": "heisig-610-f0e535",
@@ -15281,7 +15271,7 @@
     "5e64d51c86f3ab39",
     "f4002386632e7819"
    ],
-   "order": 249
+   "order": 256
   },
   {
    "id": "heisig-695-1b0c22",
@@ -15711,7 +15701,7 @@
     "f8eb0e10633194b2",
     "8aec195fa6667d0f"
    ],
-   "order": 250
+   "order": 257
   },
   {
    "id": "heisig-1045-102eb0",
@@ -15928,7 +15918,7 @@
     "1d92f8e7310d2c67",
     "feeb165994645d11"
    ],
-   "order": 251
+   "order": 258
   },
   {
    "id": "heisig-158-8eb74d",
@@ -16512,7 +16502,7 @@
     "bc2f10f8230b86da",
     "62f69810ed44d422"
    ],
-   "order": 252
+   "order": 259
   },
   {
    "id": "heisig-1045-569967",
@@ -16545,7 +16535,7 @@
     }
    ],
    "images": [],
-   "order": 253
+   "order": 260
   },
   {
    "id": "heisig-383-74ce3e",
@@ -16580,7 +16570,7 @@
     }
    ],
    "images": [],
-   "order": 254
+   "order": 261
   },
   {
    "id": "heisig-1044-81462d",
@@ -16776,7 +16766,7 @@
     "1cf2d08c4a995448",
     "08a8df5e10c4cca1"
    ],
-   "order": 255
+   "order": 262
   },
   {
    "id": "heisig-481-1e7bdc",
@@ -16859,7 +16849,7 @@
    "images": [
     "03a4428ea068f05d"
    ],
-   "order": 256
+   "order": 263
   },
   {
    "id": "heisig-746-1de4be",
@@ -17009,7 +16999,6 @@
      "sizes": [
       "P",
       "M",
-      "G",
       "GG"
      ],
      "images": [
@@ -17027,7 +17016,6 @@
      "price": 3175,
      "sizes": [
       "P",
-      "G",
       "GG"
      ],
      "images": [
@@ -17237,8 +17225,7 @@
      "price": 3175,
      "sizes": [
       "P",
-      "M",
-      "GG"
+      "M"
      ],
      "images": [
       "5ddd8dd1b4b997ca"
@@ -17254,7 +17241,7 @@
     "716ebb59681b7a69",
     "39561d1d8bef98c5"
    ],
-   "order": 257
+   "order": 264
   },
   {
    "id": "heisig-792-667880",
@@ -17542,7 +17529,7 @@
     "98c3666cb0447cd0",
     "76e7eb8b9118023b"
    ],
-   "order": 258
+   "order": 265
   },
   {
    "id": "heisig-605-d73bd4",
@@ -17741,7 +17728,7 @@
    "images": [
     "b82d93caa54053d4"
    ],
-   "order": 259
+   "order": 266
   },
   {
    "id": "heisig-060-22190d",
@@ -17844,7 +17831,7 @@
    "images": [
     "f7e0b12ee3ee833e"
    ],
-   "order": 261
+   "order": 268
   },
   {
    "id": "heisig-076-04136a",
@@ -17968,7 +17955,7 @@
    "images": [
     "719fbae501bd2c7c"
    ],
-   "order": 262
+   "order": 269
   },
   {
    "id": "heisig-977-plus-size-dc2a06",
@@ -18006,7 +17993,7 @@
     }
    ],
    "images": [],
-   "order": 263
+   "order": 270
   },
   {
    "id": "heisig-758-plus-size-821c5f",
@@ -18091,7 +18078,7 @@
    "images": [
     "49f5ab873bd38d9d"
    ],
-   "order": 264
+   "order": 271
   },
   {
    "id": "heisig-782-plus-size-037634",
@@ -18207,7 +18194,7 @@
     "496a1beb37646dd2",
     "db1436c6ccd87df2"
    ],
-   "order": 265
+   "order": 272
   },
   {
    "id": "heisig-984-c17222",
@@ -18244,7 +18231,7 @@
     }
    ],
    "images": [],
-   "order": 266
+   "order": 273
   },
   {
    "id": "heisig-525-plus-size-1cf8a9",
@@ -18407,7 +18394,7 @@
     "b9b0d7cf6517023b",
     "6d26e22d900e34d0"
    ],
-   "order": 267
+   "order": 274
   },
   {
    "id": "heisig-744-plus-size-8d90dd",
@@ -18507,7 +18494,7 @@
     "5ed0ac8ba2ea8ca7",
     "70de0a79d14b8758"
    ],
-   "order": 268
+   "order": 275
   },
   {
    "id": "heisig-779-plus-size-7b5af2",
@@ -18603,7 +18590,7 @@
     "72e6b8a45d8435ec",
     "d80c3e96d986b318"
    ],
-   "order": 269
+   "order": 276
   },
   {
    "id": "heisig-745-plus-size-5a9289",
@@ -18696,7 +18683,7 @@
     "47d2ae9d9d126801",
     "d8dbf6aa3e9cc55a"
    ],
-   "order": 270
+   "order": 277
   },
   {
    "id": "heisig-352-plus-size-0f85ed",
@@ -18844,7 +18831,7 @@
     "f073f6c256c7d95e",
     "04fb1b6a2c302de2"
    ],
-   "order": 271
+   "order": 278
   },
   {
    "id": "heisig-369-plus-size-ff0080",
@@ -19003,7 +18990,7 @@
    "images": [
     "e7812f771fcbacb9"
    ],
-   "order": 272
+   "order": 279
   },
   {
    "id": "heisig-506-plus-size-a9b0aa",
@@ -19117,7 +19104,7 @@
     "4852da11713d5714",
     "6d6f9c73194458f2"
    ],
-   "order": 273
+   "order": 280
   },
   {
    "id": "heisig-112-plus-size-00f4fd",
@@ -19224,7 +19211,7 @@
     "c47ed0d6734c2c9a",
     "ee8ee576c94d24ad"
    ],
-   "order": 274
+   "order": 281
   },
   {
    "id": "heisig-077-09080e",
@@ -19365,7 +19352,7 @@
    "images": [
     "bf44798394bd1aed"
    ],
-   "order": 275
+   "order": 282
   },
   {
    "id": "heisig-777-plus-size-cbaeb5",
@@ -19400,7 +19387,7 @@
     }
    ],
    "images": [],
-   "order": 277
+   "order": 284
   },
   {
    "id": "heisig-969-plus-size-5d14c0",
@@ -19494,7 +19481,7 @@
    "images": [
     "663cfcd0a0649627"
    ],
-   "order": 278
+   "order": 285
   },
   {
    "id": "heisig-973-plus-size-3294b0",
@@ -19528,7 +19515,7 @@
     }
    ],
    "images": [],
-   "order": 279
+   "order": 286
   },
   {
    "id": "heisig-965-plus-size-9b487e",
@@ -19580,7 +19567,7 @@
     "b923f6bd1b4f081e",
     "12b5c8689cf53ba4"
    ],
-   "order": 280
+   "order": 287
   },
   {
    "id": "heisig-970-plus-size-66c04f",
@@ -19662,7 +19649,7 @@
     "9d3207a4abbab222",
     "f727a6bdf877352e"
    ],
-   "order": 281
+   "order": 288
   },
   {
    "id": "heisig-966-plus-size-18e809",
@@ -19744,7 +19731,7 @@
     "2f9afbd017314cc5",
     "7b7f5eb066167f08"
    ],
-   "order": 282
+   "order": 289
   },
   {
    "id": "heisig-971-plus-size-9bd139",
@@ -19823,7 +19810,7 @@
     "970fc85a34dd268d",
     "09f1a05d3259e8c9"
    ],
-   "order": 283
+   "order": 290
   },
   {
    "id": "heisig-968-plus-size-90022e",
@@ -19903,7 +19890,7 @@
     "48876b765bcfd287",
     "aac8af47a9bb5b95"
    ],
-   "order": 284
+   "order": 291
   },
   {
    "id": "heisig-972-plus-size-2f2f98",
@@ -19997,7 +19984,7 @@
    "images": [
     "029846385c5555a1"
    ],
-   "order": 285
+   "order": 292
   },
   {
    "id": "heisig-616-plus-size-9526e2",
@@ -20327,7 +20314,7 @@
     "95171fd5dce731bb",
     "be2b0c66da26e9ab"
    ],
-   "order": 286
+   "order": 293
   },
   {
    "id": "heisig-237-plus-size-644dba",
@@ -20562,7 +20549,7 @@
    "images": [
     "0d1b5c7968ec020f"
    ],
-   "order": 287
+   "order": 294
   },
   {
    "id": "heisig-695-plus-size-8b60e5",
@@ -20793,7 +20780,7 @@
     "210c2de57465cd6a",
     "4f5dc44faa66eb52"
    ],
-   "order": 288
+   "order": 295
   },
   {
    "id": "heisig-077-plus-size-a47634",
@@ -20827,7 +20814,7 @@
     }
    ],
    "images": [],
-   "order": 289
+   "order": 296
   },
   {
    "id": "heisig-746-plus-size-c71342",
@@ -21154,7 +21141,7 @@
     "ff12619c27f384df",
     "3c7d4db8227c3a0c"
    ],
-   "order": 290
+   "order": 297
   },
   {
    "id": "heisig-768-plus-size-30d22b",
@@ -21298,7 +21285,7 @@
     "01d73bbe629a2c2f",
     "cc5ac4e69d15d495"
    ],
-   "order": 291
+   "order": 298
   },
   {
    "id": "heisig-954-eed5e4",
@@ -21369,7 +21356,7 @@
    "images": [
     "59bbbf62bd588f19"
    ],
-   "order": 292
+   "order": 299
   },
   {
    "id": "heisig-950-9e8a6f",
@@ -21428,7 +21415,7 @@
    "images": [
     "bfb8e97b6b46e019"
    ],
-   "order": 293
+   "order": 300
   },
   {
    "id": "heisig-1064-2a81ad",
@@ -21490,7 +21477,7 @@
     "07ccf46ad271c76f",
     "36301fe95a64f9e0"
    ],
-   "order": 294
+   "order": 301
   },
   {
    "id": "heisig-875-6bd604",
@@ -21521,7 +21508,7 @@
     }
    ],
    "images": [],
-   "order": 295
+   "order": 302
   },
   {
    "id": "heisig-524-742aa8",
@@ -21618,7 +21605,7 @@
    "images": [
     "7698b8b3fb74ff00"
    ],
-   "order": 296
+   "order": 303
   },
   {
    "id": "heisig-874-165e6d",
@@ -21724,7 +21711,7 @@
     "753b3223fdc2a7ad",
     "3b8ff437d1e53af5"
    ],
-   "order": 297
+   "order": 304
   },
   {
    "id": "heisig-1050-485ffc",
@@ -21777,7 +21764,7 @@
    "images": [
     "2a501eeb1b8851f9"
    ],
-   "order": 298
+   "order": 305
   },
   {
    "id": "heisig-876-943cde",
@@ -21870,7 +21857,7 @@
     "4cbcaacc8e43bfb3",
     "7002d26109229cc3"
    ],
-   "order": 299
+   "order": 306
   },
   {
    "id": "heisig-1052-3cc56f",
@@ -21977,7 +21964,7 @@
    "images": [
     "4fb1837c780bbf67"
    ],
-   "order": 301
+   "order": 308
   },
   {
    "id": "heisig-856-9e2905",
@@ -22042,7 +22029,7 @@
    "images": [
     "ef3f469e46d5f1a6"
    ],
-   "order": 303
+   "order": 310
   },
   {
    "id": "heisig-740-plus-size-3c9c43",
@@ -22135,7 +22122,7 @@
     "6a3156ab424191b4",
     "b7baa858de2a4ed0"
    ],
-   "order": 304
+   "order": 311
   },
   {
    "id": "heisig-986-95b1bb",
@@ -22217,7 +22204,7 @@
     "40748114387169ee",
     "35cacc8512464b49"
    ],
-   "order": 305
+   "order": 312
   },
   {
    "id": "heisig-987-1192a6",
@@ -22250,7 +22237,7 @@
     }
    ],
    "images": [],
-   "order": 306
+   "order": 313
   },
   {
    "id": "heisig-992-1c556b",
@@ -22302,7 +22289,7 @@
     "dc616d32fad7ea1d",
     "31d636614df7d717"
    ],
-   "order": 307
+   "order": 314
   },
   {
    "id": "heisig-703-6f9c8a",
@@ -22339,7 +22326,7 @@
     }
    ],
    "images": [],
-   "order": 308
+   "order": 315
   },
   {
    "id": "heisig-1001-848c97",
@@ -22391,7 +22378,7 @@
     "ef90ca5752781900",
     "fa6268f6c3cd7f54"
    ],
-   "order": 309
+   "order": 316
   },
   {
    "id": "heisig-1002-992736",
@@ -22444,7 +22431,7 @@
     "a73ff6eaf1bb6340",
     "db1c64d705405485"
    ],
-   "order": 310
+   "order": 317
   },
   {
    "id": "heisig-752-addd31",
@@ -22519,7 +22506,7 @@
     "ec08c4a746ceebee",
     "97936aeaf834a374"
    ],
-   "order": 311
+   "order": 318
   },
   {
    "id": "heisig-640-40e19e",
@@ -22551,7 +22538,7 @@
     }
    ],
    "images": [],
-   "order": 312
+   "order": 319
   },
   {
    "id": "heisig-999-b9dc7c",
@@ -22584,7 +22571,7 @@
     }
    ],
    "images": [],
-   "order": 313
+   "order": 320
   },
   {
    "id": "heisig-1004-574834",
@@ -22651,7 +22638,7 @@
    "images": [
     "b12900564ed850c8"
    ],
-   "order": 314
+   "order": 321
   },
   {
    "id": "heisig-1018-6fce4e",
@@ -22718,7 +22705,7 @@
     "d2fbef3657fe5324",
     "a6e8ff5ee52ddcfd"
    ],
-   "order": 315
+   "order": 322
   },
   {
    "id": "heisig-1009-1e170b",
@@ -22786,7 +22773,7 @@
    "images": [
     "93b4ae222f11d14e"
    ],
-   "order": 316
+   "order": 323
   },
   {
    "id": "heisig-1011-60ba8d",
@@ -22838,7 +22825,7 @@
     "224f6ae7ddb11308",
     "9ca5a2b8a0046d83"
    ],
-   "order": 317
+   "order": 324
   },
   {
    "id": "heisig-1006-fe1d06",
@@ -22871,7 +22858,7 @@
     }
    ],
    "images": [],
-   "order": 318
+   "order": 325
   },
   {
    "id": "heisig-1013-6e7b98",
@@ -22938,7 +22925,7 @@
     "50f6132f8a44a51d",
     "ff89c0f0e58d968c"
    ],
-   "order": 319
+   "order": 326
   },
   {
    "id": "heisig-946-1099e6",
@@ -23031,7 +23018,7 @@
    "images": [
     "00f3d444705cdb0f"
    ],
-   "order": 320
+   "order": 327
   },
   {
    "id": "heisig-886-8fc6d7",
@@ -23099,7 +23086,7 @@
     "25ef3628dfe00d2d",
     "b6c224284db62ac6"
    ],
-   "order": 321
+   "order": 328
   },
   {
    "id": "heisig-857-b61780",
@@ -23172,7 +23159,7 @@
    "images": [
     "52ef307a8c0d2a90"
    ],
-   "order": 322
+   "order": 329
   },
   {
    "id": "heisig-821-0857fd",
@@ -23227,7 +23214,7 @@
     "d90c73a16427fa45",
     "a602332dabb8d894"
    ],
-   "order": 323
+   "order": 330
   },
   {
    "id": "heisig-776-f8ad4f",
@@ -23261,7 +23248,7 @@
     }
    ],
    "images": [],
-   "order": 324
+   "order": 331
   },
   {
    "id": "heisig-816-1b659b",
@@ -23292,7 +23279,7 @@
     }
    ],
    "images": [],
-   "order": 325
+   "order": 332
   },
   {
    "id": "heisig-339-4c187d",
@@ -23394,7 +23381,7 @@
     "465db15af421b245",
     "40cc9fd60f312612"
    ],
-   "order": 326
+   "order": 333
   },
   {
    "id": "heisig-112-bb07e8",
@@ -23537,7 +23524,7 @@
    "images": [
     "197a374c2f50da08"
    ],
-   "order": 327
+   "order": 334
   },
   {
    "id": "heisig-763-f51587",
@@ -23607,7 +23594,7 @@
    "images": [
     "85a1f544159b7565"
    ],
-   "order": 328
+   "order": 335
   },
   {
    "id": "heisig-855-6530f5",
@@ -23660,7 +23647,7 @@
     "26db4f8467d9abcd",
     "78dd9324e6e58cbc"
    ],
-   "order": 329
+   "order": 336
   },
   {
    "id": "heisig-802-02f0a0",
@@ -23714,7 +23701,7 @@
     "f3d74f3aaddbf9c3",
     "e2326a66dfe99a02"
    ],
-   "order": 330
+   "order": 337
   },
   {
    "id": "heisig-921-4cfde9",
@@ -23781,7 +23768,7 @@
    "images": [
     "027ee090eaf4956d"
    ],
-   "order": 332
+   "order": 339
   },
   {
    "id": "heisig-870-ca0786",
@@ -23835,7 +23822,7 @@
     "1c32997fbf7a8f8b",
     "652a751b5f736642"
    ],
-   "order": 333
+   "order": 340
   },
   {
    "id": "heisig-927-8f9e28",
@@ -23887,7 +23874,7 @@
     "9aace3becefd1581",
     "f7693154f2ab2b89"
    ],
-   "order": 334
+   "order": 341
   },
   {
    "id": "heisig-140-16fcfe",
@@ -23990,7 +23977,7 @@
     "769dab78fc7561d2",
     "da5c701c8b6f8eb6"
    ],
-   "order": 335
+   "order": 342
   },
   {
    "id": "heisig-871-99bd3a",
@@ -24021,7 +24008,7 @@
     }
    ],
    "images": [],
-   "order": 336
+   "order": 343
   },
   {
    "id": "heisig-872-e96051",
@@ -24052,7 +24039,7 @@
     }
    ],
    "images": [],
-   "order": 337
+   "order": 344
   },
   {
    "id": "heisig-873-537460",
@@ -24135,7 +24122,7 @@
    "images": [
     "684b7057dd3d5028"
    ],
-   "order": 338
+   "order": 345
   },
   {
    "id": "heisig-751-5e4848",
@@ -24193,7 +24180,7 @@
     "cdfa2f01ff42917a",
     "2816bc1792c4a1fa"
    ],
-   "order": 339
+   "order": 346
   },
   {
    "id": "heisig-881-de45e0",
@@ -24228,7 +24215,7 @@
     }
    ],
    "images": [],
-   "order": 340
+   "order": 347
   },
   {
    "id": "heisig-961-d21e45",
@@ -24259,7 +24246,7 @@
     }
    ],
    "images": [],
-   "order": 341
+   "order": 348
   },
   {
    "id": "heisig-983-plus-size-3bde82",
@@ -24293,7 +24280,7 @@
     }
    ],
    "images": [],
-   "order": 342
+   "order": 349
   },
   {
    "id": "nuauge-001a-28c2f9",
@@ -24336,8 +24323,7 @@
      "sku": "001A",
      "price": 4990,
      "sizes": [
-      "P (40)",
-      "GG (46)"
+      "P (40)"
      ],
      "images": [
       "297d0112bd463195",
@@ -24373,8 +24359,7 @@
      "sku": "001A",
      "price": 4990,
      "sizes": [
-      "P (40)",
-      "M (42)"
+      "P (40)"
      ],
      "images": [
       "7f61bd30aca4b419",
@@ -24408,8 +24393,6 @@
      "price": 4990,
      "sizes": [
       "P (40)",
-      "M (42)",
-      "G (44)",
       "GG (46)"
      ],
      "images": [
@@ -24477,7 +24460,6 @@
      "price": 4990,
      "sizes": [
       "P (40)",
-      "M (42)",
       "G (44)",
       "GG (46)"
      ],
@@ -24513,8 +24495,7 @@
      "sku": "001A",
      "price": 4990,
      "sizes": [
-      "P (40)",
-      "GG (46)"
+      "P (40)"
      ],
      "images": [
       "03e14d9021470122"
@@ -27428,7 +27409,6 @@
      "sku": "1001",
      "price": 1890,
      "sizes": [
-      "M (42)",
       "G (44)",
       "GG (46)"
      ],
@@ -40342,6 +40322,40 @@
    "order": 132
   },
   {
+   "id": "atrevida-19305-d95a96",
+   "slug": "conjunto-plus-size-drapiado-base-de-elastico-19305",
+   "name": "CONJUNTO PLUS SIZE DRAPIADO BASE DE ELASTICO",
+   "sku": "19305",
+   "category": "conjuntos",
+   "tags": [
+    "Plus size"
+   ],
+   "line": "dia-a-dia",
+   "source": "atrevida",
+   "priceFrom": 13980,
+   "colors": [
+    {
+     "id": "sandia",
+     "name": "Sandia",
+     "swatch": {
+      "type": "image",
+      "image": "0f8e74c6a1e202e9"
+     },
+     "sku": "19305",
+     "price": 13980,
+     "sizes": [
+      "54"
+     ],
+     "images": [
+      "0f8e74c6a1e202e9",
+      "eeae6f17aa89983b"
+     ]
+    }
+   ],
+   "images": [],
+   "order": 133
+  },
+  {
    "id": "atrevida-19303-5857dc",
    "slug": "conjunto-plus-size-basico-reforcado-com-base-19303",
    "name": "CONJUNTO PLUS SIZE BÁSICO REFORÇADO COM BASE DE ESPUMA E CALCINHA TANGA DE PALA",
@@ -40394,7 +40408,7 @@
     "611b58c6216a72a3",
     "3b3f417dd259982e"
    ],
-   "order": 133
+   "order": 134
   },
   {
    "id": "atrevida-19325-89feaa",
@@ -40427,7 +40441,7 @@
     }
    ],
    "images": [],
-   "order": 134
+   "order": 135
   },
   {
    "id": "atrevida-19322-65bac7",
@@ -40479,7 +40493,7 @@
     "5967d1a89e8937c7",
     "0c71c0e7312223d3"
    ],
-   "order": 135
+   "order": 136
   },
   {
    "id": "atrevida-19211-c53d97",
@@ -40520,7 +40534,7 @@
     }
    ],
    "images": [],
-   "order": 136
+   "order": 137
   },
   {
    "id": "atrevida-19115-771fa2",
@@ -40561,7 +40575,7 @@
     }
    ],
    "images": [],
-   "order": 137
+   "order": 138
   },
   {
    "id": "atrevida-19287-3abb8d",
@@ -40613,7 +40627,7 @@
    "images": [
     "71a4d5221b85369f"
    ],
-   "order": 138
+   "order": 139
   }
  ]
 }
